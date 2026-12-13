@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1C2470; font-family: "Montserrat", sans-serif; }
+    #b4-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .b4-t { position: absolute; left: 120px; right: 192px; top: 305px; text-align: center; font-weight: 900; line-height: 1.05; color: #F4F1EA; font-size: 60px; }
+    #b4-t1 b { color: #00E5FF; }
+    #b4-t2 b { color: #3DDC84; }
+  </style>
+  <div id="root" data-composition-id="b4-cuerpo" data-width="1080" data-height="1920">
+    <svg id="b4-art" viewBox="0 0 1080 1920">
+      <circle id="b4-glow" cx="540" cy="800" r="260" fill="#3DDC84" opacity="0"/>
+      <g fill="#F4F1EA"><circle cx="540" cy="610" r="70"/><rect x="440" y="700" width="200" height="300" rx="80"/></g>
+      <g id="b4-in"><path d="M150 800 H380" stroke="#FFD23F" stroke-width="14" stroke-linecap="round"/><path d="M360 775 L395 800 L360 825" fill="none" stroke="#FFD23F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="200" cy="760" r="20" fill="#FFD23F"/><text x="200" y="769" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="24" fill="#0B1026">K</text></g>
+      <g id="b4-out"><path d="M700 880 H920" stroke="#FF6B4A" stroke-width="14" stroke-linecap="round"/><path d="M900 855 L935 880 L900 905" fill="none" stroke="#FF6B4A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="880" cy="840" r="20" fill="#FF6B4A"/><text x="880" y="849" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="24" fill="#0B1026">K</text></g>
+    </svg>
+    <div id="b4-t1" class="b4-t">TU CUERPO LO MANTIENE <b>ESTABLE</b></div>
+    <div id="b4-t2" class="b4-t">TÚ TAMBIÉN ERES UN POQUITO <b>RADIACTIVO</b></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#b4-t1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.3);
+      // "mantiene su potasio estable"
+      tl.fromTo("#b4-in", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0.8);
+      // "y elimina el que sobra"
+      tl.fromTo("#b4-out", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 2.25);
+      // "tú también eres un poquito radiactivo"
+      tl.to(["#b4-t1", "#b4-in", "#b4-out"], { opacity: 0, duration: 0.2 }, 4.3);
+      tl.fromTo("#b4-t2", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 4.55);
+      tl.fromTo("#b4-glow", { opacity: 0, scale: 0.6, svgOrigin: "540 800" }, { opacity: 0.45, scale: 1, svgOrigin: "540 800", duration: 0.6, ease: "power2.out" }, 6.0);
+      tl.to("#b4-glow", { opacity: 0.25, duration: 0.3, yoyo: true, repeat: 1 }, 6.6);
+      window.__timelines["b4-cuerpo"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #2A1F5C; font-family: "Montserrat", sans-serif; }
+    #v4-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #v4-n { position: absolute; left: 120px; right: 192px; top: 305px; text-align: center; font-weight: 900; font-size: 92px; color: #FFD23F; white-space: nowrap; }
+    #v4-s { position: absolute; left: 120px; right: 192px; top: 415px; text-align: center; font-weight: 900; font-size: 48px; color: #F4F1EA; white-space: nowrap; }
+    #v4-r { position: absolute; left: 120px; right: 192px; top: 960px; text-align: center; font-weight: 900; font-size: 58px; color: #0B1026; white-space: nowrap; }
+    #v4-r span { background: #00E5FF; padding: 2px 18px; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="v4-terron" data-width="1080" data-height="1920">
+    <svg id="v4-art" viewBox="0 0 1080 1920">
+      <g id="v4-crowd" fill="#F4F1EA"></g>
+      <g transform="translate(540 780)"><g id="v4-cube" opacity="0">
+        <polygon points="0,-90 90,-45 0,0 -90,-45" fill="#FFFFFF"/>
+        <polygon points="-90,-45 0,0 0,100 -90,55" fill="#DCD7CC"/>
+        <polygon points="90,-45 0,0 0,100 90,55" fill="#C2BCAF"/>
+      </g></g>
+    </svg>
+    <div id="v4-n">8.000 MILLONES</div>
+    <div id="v4-s">DE PERSONAS, SIN VACÍO</div>
+    <div id="v4-r"><span>= UN TERRÓN DE AZÚCAR</span></div>
+  </div>
+  <script>
+    (function () {
+      const g = document.getElementById("v4-crowd");
+      let i = 0;
+      for (let r = 0; r < 7; r++) for (let c = 0; c < 9; c++) {
+        const x = 220 + c * 80, y = 560 + r * 62;
+        g.insertAdjacentHTML("beforeend", `<g class="v4-p"><circle cx="${x}" cy="${y}" r="12"/><rect x="${x - 13}" y="${y + 15}" width="26" height="28" rx="10"/></g>`);
+        i++;
+      }
+      const tl = gsap.timeline({ paused: true });
+      // "8 mil millones de personas"
+      tl.fromTo(".v4-p", { opacity: 0, scale: 0, svgOrigin: "540 750" }, { opacity: 1, scale: 1, svgOrigin: "540 750", duration: 0.5, stagger: 0.008, ease: "back.out(1.5)" }, 2.3);
+      tl.fromTo("#v4-n", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 2.35);
+      tl.fromTo("#v4-s", { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: 0.3 }, 3.6);
+      // "toda la humanidad cabría"
+      tl.to("#v4-crowd", { scale: 0.05, opacity: 0, svgOrigin: "540 780", duration: 0.9, ease: "power3.in" }, 5.4);
+      // "terrón de azúcar"
+      tl.fromTo("#v4-cube", { scale: 0, opacity: 1 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2.5)" }, 6.2);
+      tl.fromTo("#v4-r", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 6.3);
+      window.__timelines["v4-terron"] = tl;
+    })();
+  </script>
+</template>

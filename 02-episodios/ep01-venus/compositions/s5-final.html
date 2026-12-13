@@ -1,0 +1,80 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #E9A23B; font-family: "Montserrat", sans-serif; }
+    #s5-sky { position: absolute; inset: 0; background: linear-gradient(180deg, #F2B54A 0%, #E9A23B 35%, #C76A26 70%, #B8561F 100%); }
+    #s5-ridge { position: absolute; left: 0; top: 1020px; width: 1080px; height: 140px; }
+    #s5-ground { position: absolute; left: 0; right: 0; top: 1120px; bottom: 0; background: #7A3415; }
+    #s5-ring { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    #s5-cake { position: absolute; left: 310px; top: 640px; width: 460px; height: 430px; }
+    #s5-kicker { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 800; font-size: 44px; letter-spacing: .14em; color: #0B1026; }
+    #s5-gap { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 900; font-size: 76px; line-height: 1; letter-spacing: -0.02em; color: #0B1026; white-space: nowrap; }
+    #s5-gap span { color: #0B1026; background: #FFD23F; padding: 2px 16px; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="s5-final" data-width="1080" data-height="1920">
+    <div id="s5-sky"></div>
+    <svg id="s5-ridge" viewBox="0 0 1080 140" preserveAspectRatio="none">
+      <path d="M0 140 L0 70 L120 40 L230 85 L360 30 L480 90 L620 50 L760 95 L880 35 L1000 75 L1080 55 L1080 140 Z" fill="#5A250E"/>
+    </svg>
+    <div id="s5-ground"></div>
+    <svg id="s5-ring" viewBox="0 0 1080 1920">
+      <circle cx="540" cy="800" r="330" fill="none" stroke="#0B1026" stroke-width="22" opacity=".18"/>
+      <circle id="s5-arc" cx="540" cy="800" r="330" fill="none" stroke="#00E5FF" stroke-width="22" stroke-linecap="round" transform="rotate(-90 540 800)"/>
+      <circle id="s5-miss" cx="540" cy="800" r="330" fill="none" stroke="#FFD23F" stroke-width="34" transform="rotate(-90 540 800)"/>
+      <circle id="s5-dot" cx="540" cy="470" r="22" fill="#F4F1EA" stroke="#0B1026" stroke-width="6"/>
+    </svg>
+    <svg id="s5-cake" viewBox="0 0 600 560">
+      <ellipse cx="300" cy="520" rx="290" ry="34" fill="#000" opacity=".25"/>
+      <ellipse cx="300" cy="500" rx="280" ry="38" fill="#F4F1EA"/>
+      <rect x="70" y="300" width="460" height="200" rx="26" fill="#FFE7C2"/>
+      <path d="M70 326 Q70 300 96 300 L504 300 Q530 300 530 326 L530 350 Q505 380 480 350 Q455 395 425 350 Q395 385 365 350 Q335 400 300 350 Q265 385 235 350 Q205 395 175 350 Q145 380 120 350 Q95 390 70 350 Z" fill="#F48FB1"/>
+      <rect x="150" y="170" width="300" height="140" rx="22" fill="#FFE7C2"/>
+      <path d="M150 192 Q150 170 172 170 L428 170 Q450 170 450 192 L450 210 Q430 240 410 210 Q385 250 360 210 Q330 245 300 210 Q270 250 240 210 Q215 240 190 210 Q170 245 150 210 Z" fill="#F48FB1"/>
+      <rect x="196" y="92" width="18" height="80" rx="6" fill="#00E5FF"/>
+      <rect x="246" y="92" width="18" height="80" rx="6" fill="#F4F1EA"/>
+      <rect x="291" y="92" width="18" height="80" rx="6" fill="#00E5FF"/>
+      <rect x="336" y="92" width="18" height="80" rx="6" fill="#F4F1EA"/>
+      <rect x="386" y="92" width="18" height="80" rx="6" fill="#00E5FF"/>
+      <g id="s5-flames" fill="#FFD23F">
+        <path class="s5-fl" d="M205 40 C 220 62, 218 84, 205 88 C 192 84, 190 62, 205 40 Z"/>
+        <path class="s5-fl" d="M255 40 C 270 62, 268 84, 255 88 C 242 84, 240 62, 255 40 Z"/>
+        <path class="s5-fl" d="M300 40 C 315 62, 313 84, 300 88 C 287 84, 285 62, 300 40 Z"/>
+        <path class="s5-fl" d="M345 40 C 360 62, 358 84, 345 88 C 332 84, 330 62, 345 40 Z"/>
+        <path class="s5-fl" d="M395 40 C 410 62, 408 84, 395 88 C 382 84, 380 62, 395 40 Z"/>
+      </g>
+    </svg>
+    <div id="s5-kicker">UN GIRO DE VENUS</div>
+    <div id="s5-gap">FALTAN <span>18 DÍAS</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const C = 2 * Math.PI * 330;
+      const arc = document.getElementById("s5-arc");
+      const miss = document.getElementById("s5-miss");
+      arc.setAttribute("stroke-dasharray", C);
+      const done = C * (225 / 243);
+      // the gap that is left: from 225/243 of the way round to the top
+      miss.setAttribute("stroke-dasharray", "0 " + done + " " + (C - done) + " 0");
+
+      // shot in: the cake comes back from the previous shot's sunrise
+      tl.fromTo("#s5-cake", { scale: 0.85, y: 40, transformOrigin: "50% 100%" }, { scale: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0);
+      tl.fromTo("#s5-kicker", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 0.3);
+      // the planet's turn draws round the cake ...
+      tl.fromTo(arc, { strokeDashoffset: C }, { strokeDashoffset: C - done, duration: 4.2, ease: "power1.inOut" }, 0.3);
+      const dot = { a: 0 };
+      const dotEl = document.getElementById("s5-dot");
+      tl.fromTo(dot, { a: 0 }, { a: 225 / 243, duration: 4.2, ease: "power1.inOut", onUpdate: () => {
+        const t = dot.a * 2 * Math.PI - Math.PI / 2;
+        dotEl.setAttribute("cx", 540 + 330 * Math.cos(t));
+        dotEl.setAttribute("cy", 800 + 330 * Math.sin(t));
+      } }, 0.3);
+      // ... and the candles light: the birthday arrives first ("cumpleaños")
+      tl.fromTo(".s5-fl", { scale: 0, transformOrigin: "50% 100%" }, { scale: 1, duration: 0.25, ease: "back.out(1.6)", stagger: 0.06 }, 1.6);
+      // "giro": the year is done, the turn is not
+      tl.fromTo(miss, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 4.5);
+      tl.fromTo("#s5-kicker", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "power2.in", immediateRender: false }, 4.4);
+      tl.fromTo("#s5-gap", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 4.5);
+      window.__timelines["s5-final"] = tl;
+    })();
+  </script>
+</template>

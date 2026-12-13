@@ -1,0 +1,6 @@
+{
+ "scenes": [["a1-mercurio",0,8.0],["a2-marte",8.0,4.9],["a3-neptuno",12.9,12.3],["a4-nadie",25.2,2.5],["s6-pregunta",27.7,5.0],["s7-outro",32.7,3.5]],
+ "fixes": {},
+ "sfx": [["impact",2.45],["sparkle",2.2],["sparkle",4.4],["pop",6.45],["pop",10.15],["swish",11.75],["pop",12.3],["pop",13.0],["pop",15.3],["pop2",19.1],["whoosh",19.3],["pop",21.9],["impact",24.0],["swish",25.8],["swish",26.5],["pop",28.75],["pop",29.0],["pop",29.25],["sparkle",30.15],["pop",31.36]],
+ "s6": {"bg":"#FFD23F","l1":"¿EN QUÉ PLANETA","l1size":70,"l2":"CELEBRARÍAS?","l2size":80,"bubble":3.66,"chips":[{"text":"MERCURIO","bg":"#A7A9B8","color":"#0B1026","t":1.05},{"text":"MARTE","bg":"#D9542B","color":"#F4F1EA","t":1.3},{"text":"NEPTUNO","bg":"#3D7BFF","color":"#F4F1EA","t":1.55}],"planet":["#3D7BFF","#D9542B"]}
+}

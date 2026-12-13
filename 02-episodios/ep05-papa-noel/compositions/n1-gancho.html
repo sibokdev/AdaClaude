@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #1B1F5A 0%, #0B1026 70%); font-family: "Montserrat", sans-serif; }
+    #n1-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .n1-line { position: absolute; left: 120px; right: 192px; text-align: center; font-weight: 900; line-height: 1; letter-spacing: -0.02em; color: #F4F1EA; }
+    #n1-l1 { top: 310px; font-size: 62px; }
+    #n1-l2 { top: 405px; font-size: 108px; }
+    #n1-l2 span { background: #D7263D; padding: 0 20px; border-radius: 16px; }
+  </style>
+  <div id="root" data-composition-id="n1-gancho" data-width="1080" data-height="1920">
+    <svg id="n1-art" viewBox="0 0 1080 1920">
+      <g fill="#F4F1EA">
+        <circle cx="140" cy="620" r="4"/><circle cx="300" cy="560" r="3"/><circle cx="860" cy="600" r="5"/><circle cx="960" cy="900" r="3"/><circle cx="210" cy="1000" r="4"/><circle cx="620" cy="1080" r="3"/><circle cx="420" cy="640" r="2"/><circle cx="760" cy="1180" r="4"/>
+      </g>
+      <circle cx="860" cy="1150" r="90" fill="#F4F1EA" opacity=".9"/><circle cx="895" cy="1125" r="80" fill="#1A1E55"/>
+      <g transform="translate(330 700)"><g id="n1-sleigh">
+        <g id="n1-lines" stroke="#FFD23F" stroke-width="8" stroke-linecap="round" opacity=".8">
+          <path d="M-40 50 H-200"/><path d="M-20 85 H-260"/><path d="M-40 120 H-180"/>
+        </g>
+        <rect x="110" y="0" width="70" height="55" rx="6" fill="#FFD23F"/><rect x="138" y="0" width="14" height="55" fill="#D7263D"/>
+        <path d="M30 40 H230 Q270 40 275 85 V105 H60 Q30 105 30 75 Z" fill="#D7263D"/>
+        <path d="M40 140 H260 Q300 140 296 105" stroke="#FFD23F" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M90 105 V140 M220 105 V140" stroke="#FFD23F" stroke-width="8"/>
+      </g></g>
+    </svg>
+    <div id="n1-l1" class="n1-line">¿QUÉ TAN RÁPIDO VA</div>
+    <div id="n1-l2" class="n1-line"><span>PAPÁ NOEL?</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#n1-sleigh", { x: -120, y: 30 }, { x: 140, y: -20, duration: 3.55, ease: "none" }, 0);
+      tl.fromTo("#n1-lines", { opacity: 0.4 }, { opacity: 0.9, duration: 0.3, ease: "power1.inOut", yoyo: true, repeat: 9 }, 0);
+      // "Papá Noel en Nochebuena"
+      tl.fromTo("#n1-l2", { scale: 1 }, { scale: 1.08, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, 1.5);
+      window.__timelines["n1-gancho"] = tl;
+    })();
+  </script>
+</template>

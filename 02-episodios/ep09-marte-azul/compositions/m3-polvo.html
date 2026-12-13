@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #A8603E 0%, #C98A5E 60%, #6B3420 100%); font-family: "Montserrat", sans-serif; }
+    #m3-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .m3-t { position: absolute; left: 120px; right: 192px; top: 305px; text-align: center; font-weight: 900; line-height: 1.05; color: #F4F1EA; font-size: 66px; }
+    #m3-t1 span { background: #0B1026; padding: 2px 16px 6px; border-radius: 12px; }
+    #m3-t2 { font-size: 58px; } #m3-t2 b { color: #0B1026; background: #9EDCFF; padding: 0 12px; border-radius: 10px; }
+    #m3-t3 { font-size: 58px; } #m3-t3 b { color: #0B1026; background: #9EDCFF; padding: 0 12px; border-radius: 10px; }
+  </style>
+  <div id="root" data-composition-id="m3-polvo" data-width="1080" data-height="1920">
+    <svg id="m3-art" viewBox="0 0 1080 1920">
+      <circle id="m3-halo" cx="540" cy="760" r="220" fill="#9EDCFF" opacity="0"/>
+      <circle cx="540" cy="760" r="56" fill="#FFF6E0"/>
+      <g id="m3-dust" fill="#F4E3CF" opacity="0"></g>
+      <g id="m3-red" stroke="#FF4D2E" stroke-width="10" stroke-linecap="round" fill="none" opacity="0">
+        <path d="M600 790 L700 860 L860 830"/><path d="M480 790 L380 870 L230 840"/>
+      </g>
+      <path id="m3-blue" d="M540 820 V1080" stroke="#4D8BFF" stroke-width="16" stroke-linecap="round" opacity="0"/>
+      <path d="M0 1120 Q260 1070 540 1110 T1080 1100 V1920 H0 Z" fill="#6B3420"/>
+    </svg>
+    <div id="m3-t1" class="m3-t">EN MARTE: <span>POLVO MUY FINO</span></div>
+    <div id="m3-t2" class="m3-t">DEJA PASAR MEJOR LA LUZ <b>AZUL</b></div>
+    <div id="m3-t3" class="m3-t"><b>AZUL</b> ALREDEDOR DEL SOL</div>
+  </div>
+  <script>
+    (function () {
+      const g = document.getElementById("m3-dust");
+      for (let i = 0; i < 70; i++) {
+        const x = 140 + ((i * 137) % 800), y = 520 + ((i * 89) % 560), r = 3 + (i % 3);
+        g.insertAdjacentHTML("beforeend", `<circle cx="${x}" cy="${y}" r="${r}"/>`);
+      }
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#m3-t1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 0.4);
+      // "el polvo es tan fino"
+      tl.fromTo("#m3-dust", { opacity: 0 }, { opacity: 0.9, duration: 0.6 }, 1.3);
+      tl.fromTo("#m3-dust", { y: -15 }, { y: 15, duration: 7.4, ease: "none" }, 0);
+      // "deja pasar la luz azul mejor que la roja"
+      tl.to("#m3-t1", { opacity: 0, duration: 0.12 }, 2.75);
+      tl.fromTo("#m3-t2", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 2.85);
+      tl.fromTo("#m3-blue", { opacity: 0, scaleY: 0, svgOrigin: "540 820" }, { opacity: 1, scaleY: 1, svgOrigin: "540 820", duration: 0.5, ease: "power3.out" }, 3.6);
+      tl.fromTo("#m3-red", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 4.8);
+      // "y la concentra alrededor del Sol"
+      tl.to("#m3-t2", { opacity: 0, duration: 0.12 }, 5.7);
+      tl.fromTo("#m3-t3", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 5.8);
+      tl.to(["#m3-red", "#m3-blue"], { opacity: 0, duration: 0.3 }, 5.8);
+      tl.fromTo("#m3-halo", { opacity: 0, scale: 0.4, svgOrigin: "540 760" }, { opacity: 0.75, scale: 1, svgOrigin: "540 760", duration: 1.2, ease: "power2.out" }, 5.9);
+      window.__timelines["m3-polvo"] = tl;
+    })();
+  </script>
+</template>

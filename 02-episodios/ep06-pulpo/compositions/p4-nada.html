@@ -1,0 +1,61 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #0E6E8C 0%, #0B3A5E 70%, #0B1026 100%); font-family: "Montserrat", sans-serif; }
+    #p4-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p4-k { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 800; font-size: 44px; letter-spacing: .14em; color: #FFD23F; }
+    .p4-b { position: absolute; left: 120px; right: 192px; top: 370px; text-align: center; font-weight: 900; font-size: 60px; line-height: 1; color: #F4F1EA; white-space: nowrap; }
+    #p4-b2 span { background: #FF3D6E; padding: 4px 18px 8px; border-radius: 14px; }
+    #p4-b3 span { background: #FFD23F; color: #0B1026; padding: 4px 18px 8px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="p4-nada" data-width="1080" data-height="1920">
+    <svg id="p4-art" viewBox="0 0 1080 1920">
+      <rect x="0" y="1010" width="1080" height="910" fill="#C9A66B"/><g data-layout-allow-overflow>
+      <path d="M0 1010 Q120 990 240 1010 T480 1010 T720 1010 T960 1010 L1080 1010" fill="none" stroke="#B08F55" stroke-width="10"/></g>
+      <g transform="translate(330 720) scale(.55)"><g id="p4-octo">
+        <g stroke="#FF7A59" stroke-width="34" stroke-linecap="round" fill="none">
+          <path d="M-100 10 Q-190 110 -150 190 Q-130 230 -175 255"/>
+          <path d="M-60 30 Q-110 140 -80 220 Q-70 260 -105 285"/>
+          <path d="M-20 40 Q-40 160 -20 240 Q-10 280 -40 300"/>
+          <path d="M20 40 Q40 160 20 240 Q10 280 40 300"/>
+          <path d="M60 30 Q110 140 80 220 Q70 260 105 285"/>
+          <path d="M100 10 Q190 110 150 190 Q130 230 175 255"/>
+        </g>
+        <ellipse cx="0" cy="-90" rx="125" ry="145" fill="#FF7A59"/>
+        <ellipse cx="-40" cy="-150" rx="30" ry="40" fill="#FF9C80"/>
+        <circle cx="-48" cy="-30" r="24" fill="#F4F1EA"/><circle cx="48" cy="-30" r="24" fill="#F4F1EA"/>
+        <circle cx="-44" cy="-26" r="11" fill="#0B1026"/><circle cx="52" cy="-26" r="11" fill="#0B1026"/>
+      </g></g>
+      <g id="p4-heart"><path id="p4-hp" d="M770 640 c-80 -60 -62 -132 0 -88 c62 -44 80 28 0 88 z" fill="#FF3D6E"/></g>
+      <path id="p4-ecg" d="M620 760 H690 L710 720 L730 800 L750 700 L770 760 H900" fill="none" stroke="#00E5FF" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="p4-flat" d="M620 760 H900" fill="none" stroke="#FF3D6E" stroke-width="8" stroke-linecap="round" opacity="0"/>
+    </svg>
+    <div id="p4-k">LO MÁS RARO</div>
+    <div id="p4-b1" class="p4-b">CUANDO NADA…</div>
+    <div id="p4-b2" class="p4-b"><span>¡SE DETIENE!</span></div>
+    <div id="p4-b3" class="p4-b"><span>MEJOR SE ARRASTRA</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p4-k", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.7)" }, 0.05);
+      tl.fromTo("#p4-heart", { scale: 1, svgOrigin: "770 600" }, { scale: 1.12, svgOrigin: "770 600", duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: 9 }, 0.2);
+      // "cuando el pulpo nada"
+      tl.fromTo("#p4-b1", { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: 0.25 }, 2.2);
+      tl.fromTo("#p4-octo", { y: 0, scaleY: 1, svgOrigin: "0 0" }, { y: -180, scaleY: 1.15, svgOrigin: "0 0", duration: 0.6, ease: "power2.out" }, 2.4);
+      tl.to("#p4-octo", { y: -200, scaleY: 1, svgOrigin: "0 0", duration: 1.6, ease: "sine.inOut" }, 3.0);
+      // "ese tercer corazón se detiene"
+      tl.to("#p4-b1", { opacity: 0, duration: 0.12 }, 4.75);
+      tl.fromTo("#p4-b2", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 4.85);
+      tl.to("#p4-hp", { fill: "#6B7280", duration: 0.2 }, 4.9);
+      tl.to("#p4-ecg", { opacity: 0, duration: 0.1 }, 4.9);
+      tl.to("#p4-flat", { opacity: 1, duration: 0.1 }, 4.9);
+      // "por eso prefiere arrastrarse"
+      tl.to("#p4-octo", { y: 300, duration: 0.9, ease: "power2.in" }, 5.7);
+      tl.to("#p4-b2", { opacity: 0, duration: 0.12 }, 6.55);
+      tl.fromTo("#p4-b3", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 6.65);
+      tl.to("#p4-octo", { x: 500, duration: 2.7, ease: "none" }, 6.6);
+      tl.fromTo("#p4-octo", { rotation: -3, svgOrigin: "0 0" }, { rotation: 3, svgOrigin: "0 0", duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 8 }, 6.6);
+      window.__timelines["p4-nada"] = tl;
+    })();
+  </script>
+</template>

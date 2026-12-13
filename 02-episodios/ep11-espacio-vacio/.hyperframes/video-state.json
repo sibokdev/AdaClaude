@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "historyId": "009973df-6b85-4e46-a26a-d9d40ee8d177",
+  "currentRevision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+  "pendingChanges": false,
+  "files": {
+    ".media/manifest.jsonl": {
+      "hash": "e21b544c5b2f8c154ef320aae1cfb64c71d0dc0c8a5ff405b4d896c9fbe5e216",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\e2\\e21b544c5b2f8c154ef320aae1cfb64c71d0dc0c8a5ff405b4d896c9fbe5e216"
+    },
+    "AGENTS.md": {
+      "hash": "41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\41\\41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00"
+    },
+    "CLAUDE.md": {
+      "hash": "a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\a5\\a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812"
+    },
+    "assets/brand/logo.svg": {
+      "hash": "339c2ad13f2c65e27dff70e49eb282fcc7cc185f0be58b2e34495e1700197cfe",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\33\\339c2ad13f2c65e27dff70e49eb282fcc7cc185f0be58b2e34495e1700197cfe"
+    },
+    "assets/sfx/impact-bass-1.mp3": {
+      "hash": "634d5eda5eb7b501aca98393a64f3815eccf24157cd1d95df55aaec1b5000bd7",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\63\\634d5eda5eb7b501aca98393a64f3815eccf24157cd1d95df55aaec1b5000bd7"
+    },
+    "assets/sfx/pop.mp3": {
+      "hash": "19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\19\\19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352"
+    },
+    "assets/sfx/riser.mp3": {
+      "hash": "d2f29d49f27dee7d3b25af22ffe5bebc39390cc5d5fb3b3e1c433499c77f3d1d",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\d2\\d2f29d49f27dee7d3b25af22ffe5bebc39390cc5d5fb3b3e1c433499c77f3d1d"
+    },
+    "assets/sfx/sparkle.mp3": {
+      "hash": "a66b2829a307bcb5b1f6551d7cdc72fe45bbe9a91abfb994d28db8d5e4e42ea8",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\a6\\a66b2829a307bcb5b1f6551d7cdc72fe45bbe9a91abfb994d28db8d5e4e42ea8"
+    },
+    "assets/sfx/whoosh-cinematic.mp3": {
+      "hash": "0a0f3505856fdfa84ac6b86b3c55ccd0ef1eb4ff0907d7b6934002218a73404e",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\0a\\0a0f3505856fdfa84ac6b86b3c55ccd0ef1eb4ff0907d7b6934002218a73404e"
+    },
+    "assets/sfx/whoosh-short.mp3": {
+      "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\c2\\c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/sfx/whoosh.mp3": {
+      "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\c2\\c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/voice/narracion.words.json": {
+      "hash": "ea5910744b0004a7fc5d291f687c5e8bd6afe9ebd9868285b307f34a24cdce02",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\ea\\ea5910744b0004a7fc5d291f687c5e8bd6afe9ebd9868285b307f34a24cdce02"
+    },
+    "audio_meta.json": {
+      "hash": "8cd0c3b691526f3aa996aff082aa142692a003e8553e74e572523ea47c8540cc",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\8c\\8cd0c3b691526f3aa996aff082aa142692a003e8553e74e572523ea47c8540cc"
+    },
+    "audio_request.json": {
+      "hash": "7a1c6801ff4bb65ff22bb68ff4fd883c6110b02c7bd74b29cf03be1a8a0e08b0",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\7a\\7a1c6801ff4bb65ff22bb68ff4fd883c6110b02c7bd74b29cf03be1a8a0e08b0"
+    },
+    "build.json": {
+      "hash": "2467d8c89cafd75f4813b022762d66043bf6b4a1e21bd7ec10798f93c33f26f1",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\24\\2467d8c89cafd75f4813b022762d66043bf6b4a1e21bd7ec10798f93c33f26f1"
+    },
+    "compositions/captions.html": {
+      "hash": "35d19b250aee1bf86a385364a136d3b51cf8955a6e33c0c8b21fa6c0bf05811a",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\35\\35d19b250aee1bf86a385364a136d3b51cf8955a6e33c0c8b21fa6c0bf05811a"
+    },
+    "compositions/s6-pregunta.html": {
+      "hash": "0036f9311cbccbc0a5987fb36743021dcfa9bfce9ec29cbae6fb18871d226b8e",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\00\\0036f9311cbccbc0a5987fb36743021dcfa9bfce9ec29cbae6fb18871d226b8e"
+    },
+    "compositions/s7-outro.html": {
+      "hash": "c73b27b29c33ad027c8a48821da576126cdcd4521a7634bde07bf683826941c5",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\c7\\c73b27b29c33ad027c8a48821da576126cdcd4521a7634bde07bf683826941c5"
+    },
+    "compositions/v1-gancho.html": {
+      "hash": "c965d1218bccd033719b2d8d24c22d1d71c7425eca58ecdc6d8d056a683d5330",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\c9\\c965d1218bccd033719b2d8d24c22d1d71c7425eca58ecdc6d8d056a683d5330"
+    },
+    "compositions/v2-atomo.html": {
+      "hash": "a52d82f7f4616bc091605b5e0292ad531f1bbd7e6813ba4495465eeca2473e60",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\a5\\a52d82f7f4616bc091605b5e0292ad531f1bbd7e6813ba4495465eeca2473e60"
+    },
+    "compositions/v3-estadio.html": {
+      "hash": "f83558073013d783a5dcefa3305f9d3dbf69dc73811613c8aab8c15fbb058f14",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\f8\\f83558073013d783a5dcefa3305f9d3dbf69dc73811613c8aab8c15fbb058f14"
+    },
+    "compositions/v4-terron.html": {
+      "hash": "db8143053042f9796cee45a7bf76a22a9808389e2321fdbc169327ef8341f236",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\db\\db8143053042f9796cee45a7bf76a22a9808389e2321fdbc169327ef8341f236"
+    },
+    "compositions/v5-paredes.html": {
+      "hash": "bb7648fe1ac62de5cdd0bd49aa0dfd98a91d85243618cfd5578016c33e4ab118",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\bb\\bb7648fe1ac62de5cdd0bd49aa0dfd98a91d85243618cfd5578016c33e4ab118"
+    },
+    "guion.txt": {
+      "hash": "56778c78b0e20e6bb68637897a265745a03c13cdd28b2972e680c8daf456a584",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\56\\56778c78b0e20e6bb68637897a265745a03c13cdd28b2972e680c8daf456a584"
+    },
+    "hyperframes.json": {
+      "hash": "3ce7be09e36d2a48a8b8133e3248689f452a1e06eb2bb9afb0dc1d333e53ad18",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\3c\\3ce7be09e36d2a48a8b8133e3248689f452a1e06eb2bb9afb0dc1d333e53ad18"
+    },
+    "index.html": {
+      "hash": "66cc15bd5fb345e91bc429df7322b9c0866641718176803544d23b1c5558738c",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\66\\66cc15bd5fb345e91bc429df7322b9c0866641718176803544d23b1c5558738c"
+    },
+    "meta.json": {
+      "hash": "1d227e5c2fb220a693c2b8650f6a9e24442df5b06678f4a84610b2685ab03228",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\1d\\1d227e5c2fb220a693c2b8650f6a9e24442df5b06678f4a84610b2685ab03228"
+    },
+    "package.json": {
+      "hash": "bead8aecbed1e61fad863d7ce0033a435ea13161c4e399f82ecfe67f9e979e9e",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\be\\bead8aecbed1e61fad863d7ce0033a435ea13161c4e399f82ecfe67f9e979e9e"
+    },
+    "tts.log": {
+      "hash": "61d2ac9f418ff68041591f6c77659673719f4b01006094eba1804ee5e2775559",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\61\\61d2ac9f418ff68041591f6c77659673719f4b01006094eba1804ee5e2775559"
+    },
+    "assets/bgm/music.mp3": {
+      "hash": "32e59d1772b62f55d743a2a09605d8625a1d28cda0ee87582e421e44225830b4",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\32\\32e59d1772b62f55d743a2a09605d8625a1d28cda0ee87582e421e44225830b4"
+    },
+    "assets/bgm/track.mp3": {
+      "hash": "83a7065557361d36113a53f26367932014b3ff0bdf8bd0ac7b34d07cb58abacf",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\83\\83a7065557361d36113a53f26367932014b3ff0bdf8bd0ac7b34d07cb58abacf"
+    },
+    "assets/voice/narracion.wav": {
+      "hash": "960a337bfa5473f16fe97bed7af61e2703325704b7774cac2557f7d23797dc3c",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\96\\960a337bfa5473f16fe97bed7af61e2703325704b7774cac2557f7d23797dc3c"
+    }
+  },
+  "revisions": {
+    "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797186665881,
+      "endedAt": 1797186665889,
+      "files": {
+        "compositions/v4-terron.html": {
+          "before": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\18\\187c5620a946250a89d3012fca03baa43ff85c9f6049986c7b47b95e3a226d35",
+          "after": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\db\\db8143053042f9796cee45a7bf76a22a9808389e2321fdbc169327ef8341f236"
+        },
+        "compositions/v5-paredes.html": {
+          "before": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\ef\\ef7178a42465ddf51f06d3992a2d1ee0e8fe671489eb68e2c443002a97dc9703",
+          "after": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\009973df-6b85-4e46-a26a-d9d40ee8d177\\blobs\\bb\\bb7648fe1ac62de5cdd0bd49aa0dfd98a91d85243618cfd5578016c33e4ab118"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+      "id": "e86aa98b-b729-4a2c-92b7-3ec1a02a3808"
+    },
+    "revisions": {
+      "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf": [
+        {
+          "id": "e86aa98b-b729-4a2c-92b7-3ec1a02a3808",
+          "scope": "project",
+          "report": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\checks\\e86aa98b-b729-4a2c-92b7-3ec1a02a3808.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797186674887,
+          "contentHash": "7aba8fe308e030bf1818ef447b5f0588d8ba590c7541e303c8c6561d3b629eda",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "475af979-c4ce-4a24-a94f-6be7b27ce132",
+        "scope": "project",
+        "report": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\checks\\475af979-c4ce-4a24-a94f-6be7b27ce132.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797186630480,
+        "contentHash": "a3f27570e973ebfdf658be26182eb85d798e31dc0f5df47d06220b97b7ddc719",
+        "revision": null,
+        "inputFingerprint": "7e04ce8680d550b6f84e009ee20969f78e78c42e7c7409c1c3d7efb8f65583d0",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+      "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-12"
+    },
+    "revisions": {
+      "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf": [
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-0",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-00-at-0.5s.png",
+          "time": 0.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689370,
+          "contentHash": "7506596ebd5cac611679820f0f31e226348fa50e28ddb4d009c9cf5564fb019c",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-1",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-01-at-2.5s.png",
+          "time": 2.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689370,
+          "contentHash": "2f141a59a572884354bc039a1ed03db6b5f51534c1784d70e603adfa0d26a70a",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-2",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-02-at-6s.png",
+          "time": 6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689370,
+          "contentHash": "6ee39923783556993f4378709527660d25ca6e8da4f7a8d1d30b0488cf16ff27",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-3",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-03-at-9.5s.png",
+          "time": 9.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689371,
+          "contentHash": "77ba92aceb6479ee4338b6b3bd7110e4ee0a785acd0b67ce09a2e2582963cb7e",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-4",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-04-at-12.5s.png",
+          "time": 12.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689371,
+          "contentHash": "6b21f90525217d39bb60f8730fd0948cf2bdcd36f7420da519546412917956b8",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-5",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-05-at-15.2s.png",
+          "time": 15.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689371,
+          "contentHash": "33ed7896f3f9b26ba0a3e599c2c54296bb37b4106622abc4e9dff0e135d3cf4d",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-6",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-06-at-19.5s.png",
+          "time": 19.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689371,
+          "contentHash": "d325dd12361e3d3501d55816bafe822d62d97c6c9ee0cd385946309f8f3f3faa",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-7",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-07-at-23.3s.png",
+          "time": 23.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689372,
+          "contentHash": "b5859ee5a9494dba3cfead0a7b4dd52c6243b47c68d9df4b179fca3398ffb598",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-8",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-08-at-26.8s.png",
+          "time": 26.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689372,
+          "contentHash": "0f5b313f088cd07ea815fb65e83ff4685c00c5617ecde55fa876e5a195ef1911",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-9",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-09-at-28.5s.png",
+          "time": 28.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689372,
+          "contentHash": "63ec7888f77c9fce32f651ac81ab4b784bf3738ab9c793d9c61a7e4825c06f04",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-10",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-10-at-30.2s.png",
+          "time": 30.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689373,
+          "contentHash": "c82f763f4c7fbbd99eaac9d591fae9befa21e66a1a630713a1bef1d838ad41d6",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-11",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-11-at-33s.png",
+          "time": 33,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689373,
+          "contentHash": "9cc018b640a53d4bf2d1b388766245998f5d0ba473935be106f009c755ad8015",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f91b695c-6346-4d33-bcc8-913a3671d9f0-12",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\.hyperframes\\artifacts\\snapshots\\f86737e7-e74b-4d24-88eb-d840282ccc94\\frame-12-at-34.55s.png",
+          "time": 34.55,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797186689374,
+          "contentHash": "9cc018b640a53d4bf2d1b388766245998f5d0ba473935be106f009c755ad8015",
+          "revision": "f3e1286f-b318-44c7-a5ba-08cf4c97eaaf",
+          "inputFingerprint": "ed705899163a61dcd5b07e9d7381629e10e7cc748e2fef62bbcae4604a8a3ade",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}

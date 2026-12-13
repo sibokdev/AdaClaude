@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm \"c:/Users/alfre/OneDrive/Escritorio/Ada Claude/muestras-voz/transcript.json\"; echo ok)",
+      "WebSearch",
+      "Bash(node C:/Users/alfre/.claude/skills/hyperframes/scripts/plugin-cli.mjs render --quality delivery --skill=hyperframes -o \"../../03-publicar/ep03-solsticio.mp4\")",
+      "Bash(node C:/Users/alfre/.claude/skills/hyperframes/scripts/plugin-cli.mjs audio \"../../03-publicar/ep03-solsticio.mp4\" --json)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\muestras-voz"
+    ]
+  }
+}

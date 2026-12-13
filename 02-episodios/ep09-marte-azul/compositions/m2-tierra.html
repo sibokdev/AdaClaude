@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #2B2D6E 0%, #C8456B 40%, #FF8A3D 60%, #FFC46B 66%); font-family: "Montserrat", sans-serif; }
+    #m2-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .m2-t { position: absolute; left: 120px; right: 192px; top: 305px; text-align: center; font-weight: 900; line-height: 1.05; color: #F4F1EA; }
+    #m2-t1 { font-size: 60px; } #m2-t1 b { display: block; font-size: 84px; color: #FFD23F; }
+    #m2-t2 { top: 560px; font-size: 44px; }
+    #m2-t3 { top: 560px; font-size: 64px; } #m2-t3 span { background: #D7263D; padding: 2px 16px 6px; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="m2-tierra" data-width="1080" data-height="1920">
+    <svg id="m2-art" viewBox="0 0 1080 1920">
+      <circle cx="540" cy="1170" r="200" fill="#FFB35C" opacity=".5"/>
+      <circle id="m2-sun" cx="540" cy="1170" r="70" fill="#FF6B2E"/>
+      <g id="m2-blue" stroke="#4D8BFF" stroke-width="10" stroke-linecap="round">
+        <path d="M540 1080 L420 930"/><path d="M590 1090 L700 920"/><path d="M500 1100 L330 1010"/><path d="M600 1110 L770 1020"/>
+      </g>
+      <path d="M0 1230 Q270 1190 540 1225 T1080 1215 V1920 H0 Z" fill="#2E3A2A"/>
+    </svg>
+    <div id="m2-t1" class="m2-t">EN LA TIERRA<b>AL REVÉS</b></div>
+    <div id="m2-t2" class="m2-t">EL AIRE DISPERSA EL AZUL</div>
+    <div id="m2-t3" class="m2-t"><span>ATARDECER ROJO</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#m2-t1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.3);
+      tl.fromTo("#m2-sun", { y: -60 }, { y: 20, duration: 5.4, ease: "none" }, 0);
+      // "el aire dispersa la luz azul"
+      tl.fromTo("#m2-t2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 2.0);
+      tl.fromTo("#m2-blue", { opacity: 0, scale: 0.3, svgOrigin: "540 1170" }, { opacity: 1, scale: 1.2, svgOrigin: "540 1170", duration: 1.2, ease: "power2.out" }, 2.3);
+      tl.to("#m2-blue", { opacity: 0, duration: 0.4 }, 3.6);
+      // "y el atardecer se ve rojo"
+      tl.to("#m2-t2", { opacity: 0, duration: 0.12 }, 4.3);
+      tl.fromTo("#m2-t3", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 4.45);
+      window.__timelines["m2-tierra"] = tl;
+    })();
+  </script>
+</template>

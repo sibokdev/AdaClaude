@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0E3B2E; font-family: "Montserrat", sans-serif; }
+    #v3-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #v3-t { position: absolute; left: 120px; right: 192px; top: 305px; text-align: center; font-weight: 900; font-size: 56px; color: #F4F1EA; white-space: nowrap; }
+    #v3-t2 { position: absolute; left: 120px; right: 192px; top: 380px; text-align: center; font-weight: 900; font-size: 76px; color: #FFD23F; white-space: nowrap; }
+    #v3-tag { position: absolute; left: 600px; top: 640px; font-weight: 900; font-size: 40px; padding: 8px 16px; border-radius: 10px; background: #FF6B4A; color: #0B1026; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="v3-estadio" data-width="1080" data-height="1920">
+    <svg id="v3-art" viewBox="0 0 1080 1920">
+      <g id="v3-stad">
+        <ellipse cx="540" cy="780" rx="380" ry="230" fill="#2E6B4F" stroke="#F4F1EA" stroke-width="6"/>
+        <ellipse cx="540" cy="780" rx="300" ry="170" fill="#3C8A5E" stroke="#F4F1EA" stroke-width="4"/>
+        <line x1="540" y1="610" x2="540" y2="950" stroke="#F4F1EA" stroke-width="4"/>
+        <circle cx="540" cy="780" r="60" fill="none" stroke="#F4F1EA" stroke-width="4"/>
+      </g>
+      <g id="v3-ring" opacity="0"><circle cx="540" cy="780" r="40" fill="none" stroke="#FFD23F" stroke-width="5"/></g>
+      <circle id="v3-marble" cx="540" cy="780" r="9" fill="#FF6B4A"/>
+    </svg>
+    <div id="v3-t">SI UN ÁTOMO FUERA</div>
+    <div id="v3-t2">UN ESTADIO…</div>
+    <div id="v3-tag">NÚCLEO = CANICA</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#v3-t", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 0.1);
+      // "estadio de fútbol"
+      tl.fromTo("#v3-stad", { scale: 0.5, opacity: 0, svgOrigin: "540 780" }, { scale: 1, opacity: 1, svgOrigin: "540 780", duration: 0.6, ease: "back.out(1.4)" }, 1.9);
+      tl.fromTo("#v3-t2", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 1.95);
+      // "el núcleo sería una canica"
+      tl.fromTo("#v3-marble", { scale: 0, svgOrigin: "540 780" }, { scale: 1, svgOrigin: "540 780", duration: 0.35, ease: "back.out(3)" }, 4.0);
+      tl.set("#v3-ring", { opacity: 1 }, 4.1);
+      tl.fromTo("#v3-ring", { scale: 1, svgOrigin: "540 780" }, { scale: 2.2, opacity: 0, svgOrigin: "540 780", duration: 0.8, ease: "power2.out" }, 4.1);
+      tl.fromTo("#v3-tag", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3 }, 4.15);
+      window.__timelines["v3-estadio"] = tl;
+    })();
+  </script>
+</template>

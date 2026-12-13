@@ -1,0 +1,6 @@
+{
+ "scenes": [["v1-gancho",0,3.1],["v2-atomo",3.1,6.8],["v3-estadio",9.9,5.8],["v4-terron",15.7,7.9],["v5-paredes",23.6,5.1],["s6-pregunta",28.7,2.6],["s7-outro",31.3,3.5]],
+ "fixes": {},
+ "sfx": [["impact",1.65],["pop",4.3],["pop",6.1],["pop2",8.3],["impact",11.85],["pop",14.1],["swish",18.0],["swish",21.1],["pop",22.3],["impact",26.1],["sparkle",27.4]],
+ "s6": {"bg":"#00E5FF","l1":"¿LO SABÍAS?","l2":"CUÉNTAME","bubble":1.06,"planet":["#0B1026","#FFD23F"]}
+}

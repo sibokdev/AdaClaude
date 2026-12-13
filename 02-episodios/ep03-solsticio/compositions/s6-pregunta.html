@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #00E5FF; font-family: "Montserrat", sans-serif; }
+    #s6-planet { position: absolute; left: 640px; top: 1350px; width: 900px; height: 900px; border-radius: 50%; background: linear-gradient(180deg, #2B4BA8 0%, #2B4BA8 50%, #FF9F1C 50%, #FF9F1C 100%); }
+    .s6-line { position: absolute; left: 120px; right: 192px; text-align: center; font-weight: 900; line-height: 1; letter-spacing: -0.02em; color: #0B1026; }
+    #s6-l1 { top: 310px; font-size: 92px; }
+    #s6-l2 { top: 425px; font-size: 100px; }
+    #s6-l2 b { background: #0B1026; color: #FFD23F; padding: 0 18px; border-radius: 14px; font-weight: 900; }
+    .s6-chip { position: absolute; top: 600px; width: 340px; height: 200px; border-radius: 28px; font-weight: 900; font-size: 64px; text-align: center; }
+    .s6-chip svg { display: block; margin: 18px auto 4px; width: 90px; height: 90px; }
+    #s6-cold { left: 140px; background: #0B1026; color: #9FE8FF; }
+    #s6-hot { left: 530px; background: #FFD23F; color: #0B1026; }
+    #s6-bubble { position: absolute; left: 210px; top: 880px; width: 480px; height: 200px; }
+  </style>
+  <div id="root" data-composition-id="s6-pregunta" data-width="1080" data-height="1920">
+    <div id="s6-planet"></div>
+    <div id="s6-l1" class="s6-line">¿EN QUÉ LADO</div>
+    <div id="s6-l2" class="s6-line"><b>VIVES?</b></div>
+    <div id="s6-cold" class="s6-chip">
+      <svg viewBox="0 0 90 90"><g stroke="#9FE8FF" stroke-width="8" stroke-linecap="round" fill="none">
+        <path d="M45 8 V82 M13 26 L77 64 M13 64 L77 26"/>
+        <path d="M35 14 L45 24 L55 14 M35 76 L45 66 L55 76"/>
+      </g></svg>FRÍO
+    </div>
+    <div id="s6-hot" class="s6-chip">
+      <svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="20" fill="#FF6B1A"/>
+        <g stroke="#FF6B1A" stroke-width="8" stroke-linecap="round"><path d="M45 4 V14 M45 76 V86 M4 45 H14 M76 45 H86 M16 16 L23 23 M67 67 L74 74 M16 74 L23 67 M67 23 L74 16"/></g>
+      </svg>CALOR
+    </div>
+    <svg id="s6-bubble" viewBox="0 0 480 200">
+      <path d="M40 10 H440 Q470 10 470 40 V130 Q470 160 440 160 H170 L110 195 L120 160 H40 Q10 160 10 130 V40 Q10 10 40 10 Z" fill="#0B1026"/>
+      <text x="240" y="112" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="72" fill="#FFD23F">¿Y TÚ?</text>
+    </svg>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s6-planet", { x: 200, y: 200, rotation: -30 }, { x: 0, y: 0, rotation: 0, duration: 0.7, ease: "power3.out" }, 0);
+      // "¿Tú vives en el lado..."
+      tl.fromTo("#s6-l1", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.1);
+      tl.fromTo("#s6-l2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, 0.45);
+      // "del frío" / "o del calor"
+      tl.fromTo("#s6-cold", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 1.36);
+      tl.fromTo("#s6-hot", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 2.0);
+      // "Te leo en los comentarios"
+      tl.fromTo("#s6-bubble", { scale: 0, transformOrigin: "25% 100%" }, { scale: 1, duration: 0.35, ease: "back.out(1.6)" }, 2.66);
+      window.__timelines["s6-pregunta"] = tl;
+    })();
+  </script>
+</template>

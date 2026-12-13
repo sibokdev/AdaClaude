@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #00E5FF; font-family: "Montserrat", sans-serif; }
+    #a4-t { position: absolute; left: 120px; right: 192px; top: 310px; text-align: center; font-weight: 900; font-size: 64px; line-height: 1.05; color: #0B1026; }
+    .a4-row { position: absolute; left: 120px; width: 768px; }
+    .a4-lab { font-weight: 900; font-size: 40px; color: #0B1026; margin-bottom: 10px; }
+    .a4-bar { height: 76px; border-radius: 12px; transform-origin: 0% 50%; display: flex; align-items: center; justify-content: flex-end; padding-right: 18px; font-weight: 900; font-size: 42px; }
+    #a4-r1 { top: 560px; } #a4-r1 .a4-bar { width: 340px; background: #0B1026; color: #F4F1EA; }
+    #a4-r2 { top: 740px; } #a4-r2 .a4-bar { width: 768px; background: #2D6BFF; color: #F4F1EA; }
+  </style>
+  <div id="root" data-composition-id="a4-nadie" data-width="1080" data-height="1920">
+    <div id="a4-t">NADIE HA VIVIDO UN AÑO EN NEPTUNO</div>
+    <div id="a4-r1" class="a4-row"><div class="a4-lab">UNA VIDA HUMANA</div><div class="a4-bar">~73</div></div>
+    <div id="a4-r2" class="a4-row"><div class="a4-lab">1 AÑO EN NEPTUNO</div><div class="a4-bar">165 AÑOS</div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#a4-t", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.05);
+      tl.fromTo("#a4-r1 .a4-lab", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.5);
+      tl.fromTo("#a4-r1 .a4-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 0.55);
+      tl.fromTo("#a4-r2 .a4-lab", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 1.2);
+      tl.fromTo("#a4-r2 .a4-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power3.out" }, 1.25);
+      window.__timelines["a4-nadie"] = tl;
+    })();
+  </script>
+</template>

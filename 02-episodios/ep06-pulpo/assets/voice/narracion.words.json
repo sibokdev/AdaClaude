@@ -1,0 +1,377 @@
+[
+ {
+  "text": "El",
+  "start": 0,
+  "end": 0.24
+ },
+ {
+  "text": "pulpo",
+  "start": 0.24,
+  "end": 0.8
+ },
+ {
+  "text": "tiene",
+  "start": 0.8,
+  "end": 1.12
+ },
+ {
+  "text": "tres",
+  "start": 1.12,
+  "end": 1.44
+ },
+ {
+  "text": "corazones",
+  "start": 1.44,
+  "end": 2.24
+ },
+ {
+  "text": "y",
+  "start": 2.32,
+  "end": 2.56
+ },
+ {
+  "text": "la",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "text": "sangre",
+  "start": 2.72,
+  "end": 3.36
+ },
+ {
+  "text": "azul.",
+  "start": 3.36,
+  "end": 4
+ },
+ {
+  "text": "Dos",
+  "start": 4,
+  "end": 4.24
+ },
+ {
+  "text": "corazones",
+  "start": 4.24,
+  "end": 4.8
+ },
+ {
+  "text": "bombean",
+  "start": 4.8,
+  "end": 5.44
+ },
+ {
+  "text": "la",
+  "start": 5.44,
+  "end": 5.6
+ },
+ {
+  "text": "sangre",
+  "start": 5.6,
+  "end": 6
+ },
+ {
+  "text": "a",
+  "start": 6,
+  "end": 6.04
+ },
+ {
+  "text": "las",
+  "start": 6.04,
+  "end": 6.08
+ },
+ {
+  "text": "branquias",
+  "start": 6.08,
+  "end": 6.56
+ },
+ {
+  "text": "y",
+  "start": 6.64,
+  "end": 6.8
+ },
+ {
+  "text": "el",
+  "start": 6.8,
+  "end": 6.96
+ },
+ {
+  "text": "tercero",
+  "start": 6.96,
+  "end": 7.44
+ },
+ {
+  "text": "la",
+  "start": 7.44,
+  "end": 7.6
+ },
+ {
+  "text": "reparte",
+  "start": 7.6,
+  "end": 8.32
+ },
+ {
+  "text": "por",
+  "start": 8.32,
+  "end": 8.56
+ },
+ {
+  "text": "todo",
+  "start": 8.56,
+  "end": 8.8
+ },
+ {
+  "text": "el",
+  "start": 8.8,
+  "end": 8.96
+ },
+ {
+  "text": "cuerpo.",
+  "start": 8.96,
+  "end": 9.68
+ },
+ {
+  "text": "Su",
+  "start": 9.68,
+  "end": 10
+ },
+ {
+  "text": "sangre",
+  "start": 10,
+  "end": 10.56
+ },
+ {
+  "text": "es",
+  "start": 10.56,
+  "end": 10.8
+ },
+ {
+  "text": "azul",
+  "start": 10.8,
+  "end": 11.04
+ },
+ {
+  "text": "porque",
+  "start": 11.04,
+  "end": 11.36
+ },
+ {
+  "text": "usa",
+  "start": 11.36,
+  "end": 11.68
+ },
+ {
+  "text": "cobre",
+  "start": 11.68,
+  "end": 12.24
+ },
+ {
+  "text": "en",
+  "start": 12.24,
+  "end": 12.4
+ },
+ {
+  "text": "lugar",
+  "start": 12.4,
+  "end": 12.72
+ },
+ {
+  "text": "de",
+  "start": 12.72,
+  "end": 12.88
+ },
+ {
+  "text": "hierro",
+  "start": 12.88,
+  "end": 13.28
+ },
+ {
+  "text": "para",
+  "start": 13.36,
+  "end": 13.6
+ },
+ {
+  "text": "transportar",
+  "start": 13.6,
+  "end": 14.08
+ },
+ {
+  "text": "el",
+  "start": 14.08,
+  "end": 14.24
+ },
+ {
+  "text": "oxígeno.",
+  "start": 14.24,
+  "end": 15.28
+ },
+ {
+  "text": "Y",
+  "start": 15.28,
+  "end": 15.52
+ },
+ {
+  "text": "aquí",
+  "start": 15.52,
+  "end": 15.84
+ },
+ {
+  "text": "viene",
+  "start": 15.84,
+  "end": 16.16
+ },
+ {
+  "text": "lo",
+  "start": 16.16,
+  "end": 16.4
+ },
+ {
+  "text": "más",
+  "start": 16.4,
+  "end": 16.64
+ },
+ {
+  "text": "raro.",
+  "start": 16.64,
+  "end": 17.44
+ },
+ {
+  "text": "Cuando",
+  "start": 17.44,
+  "end": 17.68
+ },
+ {
+  "text": "el",
+  "start": 17.68,
+  "end": 17.84
+ },
+ {
+  "text": "pulpo",
+  "start": 17.84,
+  "end": 18.32
+ },
+ {
+  "text": "nada,",
+  "start": 18.32,
+  "end": 18.72
+ },
+ {
+  "text": "ese",
+  "start": 18.88,
+  "end": 19.12
+ },
+ {
+  "text": "tercer",
+  "start": 19.12,
+  "end": 19.52
+ },
+ {
+  "text": "corazón",
+  "start": 19.52,
+  "end": 20
+ },
+ {
+  "text": "se",
+  "start": 20,
+  "end": 20.16
+ },
+ {
+  "text": "detiene.",
+  "start": 20.16,
+  "end": 20.8
+ },
+ {
+  "text": "Por",
+  "start": 20.96,
+  "end": 21.2
+ },
+ {
+  "text": "eso",
+  "start": 21.2,
+  "end": 21.44
+ },
+ {
+  "text": "prefiere",
+  "start": 21.44,
+  "end": 22
+ },
+ {
+  "text": "arrastrarse.",
+  "start": 22,
+  "end": 22.96
+ },
+ {
+  "text": "Nadar",
+  "start": 22.96,
+  "end": 23.52
+ },
+ {
+  "text": "lo",
+  "start": 23.52,
+  "end": 23.76
+ },
+ {
+  "text": "agota.",
+  "start": 23.76,
+  "end": 24.72
+ },
+ {
+  "text": "¿Qué",
+  "start": 24.72,
+  "end": 25.12
+ },
+ {
+  "text": "otro",
+  "start": 25.12,
+  "end": 25.36
+ },
+ {
+  "text": "animal",
+  "start": 25.36,
+  "end": 25.76
+ },
+ {
+  "text": "raro",
+  "start": 25.76,
+  "end": 26.08
+ },
+ {
+  "text": "quieres",
+  "start": 26.08,
+  "end": 26.4
+ },
+ {
+  "text": "que",
+  "start": 26.4,
+  "end": 26.56
+ },
+ {
+  "text": "expliquemos?",
+  "start": 26.56,
+  "end": 27.36
+ },
+ {
+  "text": "Te",
+  "start": 27.36,
+  "end": 27.6
+ },
+ {
+  "text": "leo",
+  "start": 27.6,
+  "end": 28
+ },
+ {
+  "text": "en",
+  "start": 28,
+  "end": 28.08
+ },
+ {
+  "text": "los",
+  "start": 28.08,
+  "end": 28.16
+ },
+ {
+  "text": "comentarios.",
+  "start": 28.16,
+  "end": 28.56
+ }
+]

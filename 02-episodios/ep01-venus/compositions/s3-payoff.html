@@ -1,0 +1,29 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #C75A1E; font-family: "Montserrat", sans-serif; }
+    #s3-band { position: absolute; left: -200px; right: -200px; top: 1300px; height: 900px; background: #A4461A; border-radius: 50% 50% 0 0; }
+    .s3-lab { position: absolute; left: 120px; right: 120px; text-align: center; font-weight: 800; font-size: 56px; letter-spacing: .12em; color: #0B1026; }
+    .s3-num { position: absolute; left: 0; right: 0; text-align: center; font-weight: 900; line-height: 1; letter-spacing: -0.04em; color: #F4F1EA; }
+    #s3-gt { position: absolute; left: 0; right: 0; top: 700px; text-align: center; font-weight: 900; font-size: 170px; line-height: 1; color: #0B1026; }
+  </style>
+  <div id="root" data-composition-id="s3-payoff" data-width="1080" data-height="1920">
+    <div id="s3-band"></div>
+    <div id="s3-l1" class="s3-lab" style="top:310px">1 DÍA</div>
+    <div id="s3-n1" class="s3-num" style="top:370px;font-size:300px">243</div>
+    <div id="s3-gt">&gt;</div>
+    <div id="s3-l2" class="s3-lab" style="top:890px">1 AÑO</div>
+    <div id="s3-n2" class="s3-num" style="top:945px;font-size:150px;opacity:.9">225</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // slam: the day lands first and heavy, then the comparison
+      tl.fromTo("#s3-n1", { scale: 1.6, opacity: 0, transformOrigin: "50% 60%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.out" }, 0.02);
+      tl.fromTo("#s3-l1", { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power2.out" }, 0.12);
+      tl.fromTo("#s3-n1", { y: 0 }, { y: 10, duration: 0.05, ease: "power1.inOut", yoyo: true, repeat: 3 }, 0.24);
+      tl.fromTo("#s3-gt", { scale: 0, rotation: -30 }, { scale: 1, rotation: 0, duration: 0.35, ease: "back.out(1.6)" }, 0.55);
+      tl.fromTo(["#s3-l2", "#s3-n2"], { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", stagger: 0.08 }, 0.8);
+      window.__timelines["s3-payoff"] = tl;
+    })();
+  </script>
+</template>

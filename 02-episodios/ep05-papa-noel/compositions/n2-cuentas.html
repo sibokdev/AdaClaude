@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0E5A3A; font-family: "Montserrat", sans-serif; }
+    .n2-row { position: absolute; left: 120px; width: 768px; height: 190px; display: flex; align-items: center; gap: 30px; }
+    .n2-row svg { width: 150px; height: 150px; flex: none; }
+    .n2-txt { font-weight: 900; color: #F4F1EA; line-height: 1; }
+    .n2-txt b { display: block; font-size: 60px; white-space: nowrap; color: #FFD23F; letter-spacing: -0.02em; }
+    .n2-txt small { display: block; font-size: 36px; margin-top: 8px; }
+    #n2-r1 { top: 320px; } #n2-r2 { top: 525px; }
+    #n2-r3 { position: absolute; left: 120px; width: 768px; top: 745px; height: 200px; border-radius: 28px; background: #FFD23F; color: #0B1026; text-align: center; font-weight: 900; }
+    #n2-r3 b { display: block; font-size: 96px; line-height: 1; padding-top: 22px; letter-spacing: -0.02em; }
+    #n2-r3 small { display: block; font-size: 40px; margin-top: 10px; }
+  </style>
+  <div id="root" data-composition-id="n2-cuentas" data-width="1080" data-height="1920">
+    <div id="n2-r1" class="n2-row">
+      <svg viewBox="0 0 150 150"><path d="M15 75 L75 20 L135 75 V135 H15 Z" fill="#F4F1EA"/><rect x="60" y="90" width="30" height="45" fill="#D7263D"/><path d="M5 80 L75 15 L145 80" stroke="#D7263D" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="n2-txt"><b>1.000 MILLONES</b><small>DE CASAS (SUPONGAMOS)</small></div>
+    </div>
+    <div id="n2-r2" class="n2-row">
+      <svg viewBox="0 0 150 150"><circle cx="75" cy="75" r="62" fill="#F4F1EA"/><circle cx="75" cy="75" r="62" fill="none" stroke="#D7263D" stroke-width="10"/><path id="n2-hand" d="M75 75 V30" stroke="#0B1026" stroke-width="10" stroke-linecap="round"/><path d="M75 75 L105 90" stroke="#0B1026" stroke-width="10" stroke-linecap="round"/></svg>
+      <div class="n2-txt"><b>32 HORAS</b><small>DE NOCHE, POR LOS HUSOS</small></div>
+    </div>
+    <div id="n2-r3"><b>≈ 9.000</b><small>CASAS POR SEGUNDO</small></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // "mil millones de casas"
+      tl.fromTo("#n2-r1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 1.35);
+      // "treinta y dos horas de noche"
+      tl.fromTo("#n2-r2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 5.55);
+      tl.fromTo("#n2-hand", { rotation: 0, svgOrigin: "75 75" }, { rotation: 720, svgOrigin: "75 75", duration: 3, ease: "power1.inOut" }, 5.6);
+      // "casi nueve mil casas por segundo"
+      tl.fromTo("#n2-r3", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 8.05);
+      window.__timelines["n2-cuentas"] = tl;
+    })();
+  </script>
+</template>

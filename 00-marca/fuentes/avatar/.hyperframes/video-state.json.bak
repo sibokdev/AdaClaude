@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "historyId": "28550db2-328f-4119-9216-d41f0533abf9",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/logo.svg": {
+      "hash": "339c2ad13f2c65e27dff70e49eb282fcc7cc185f0be58b2e34495e1700197cfe",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\28550db2-328f-4119-9216-d41f0533abf9\\blobs\\33\\339c2ad13f2c65e27dff70e49eb282fcc7cc185f0be58b2e34495e1700197cfe"
+    },
+    "index.html": {
+      "hash": "4f89df5bd6778a2409c8a2efe544a4581c71f9d27ff5b028312eaf779573dcd4",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\28550db2-328f-4119-9216-d41f0533abf9\\blobs\\4f\\4f89df5bd6778a2409c8a2efe544a4581c71f9d27ff5b028312eaf779573dcd4"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "6aa09438-9059-49ba-9aa7-20a7718d57d5-1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "6aa09438-9059-49ba-9aa7-20a7718d57d5-0",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\marca\\avatar\\.hyperframes\\artifacts\\snapshots\\6a3def01-02a8-490d-9184-903160cf88bf\\frame-00-at-0s.png",
+        "time": 0,
+        "metadata": {
+          "width": 1080,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797106056176,
+        "contentHash": "661e94744bd96608c7e6ce5d2a91f6ca18ebb5d34a3d033a12b7da547f119233",
+        "revision": null,
+        "inputFingerprint": "9668310adfe188a13d6530ed29b52402577e63de15565a896de2d6d482e5722a",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "6aa09438-9059-49ba-9aa7-20a7718d57d5-1",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\marca\\avatar\\.hyperframes\\artifacts\\snapshots\\6a3def01-02a8-490d-9184-903160cf88bf\\frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1080,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797106056176,
+        "contentHash": "661e94744bd96608c7e6ce5d2a91f6ca18ebb5d34a3d033a12b7da547f119233",
+        "revision": null,
+        "inputFingerprint": "9668310adfe188a13d6530ed29b52402577e63de15565a896de2d6d482e5722a",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}

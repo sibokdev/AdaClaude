@@ -1,0 +1,19 @@
+{
+ "provider": "gemini",
+ "voice": "Alnilam",
+ "lang": "es",
+ "style": "Narrador de documentales de ciencia en español latino neutro: voz grave, cálida y segura, ritmo ágil, con asombro contenido.",
+ "lines": [
+  {
+   "id": "narracion",
+   "text": "¿Qué tan rápido tendría que ir Papá Noel en Nochebuena? Supongamos que visita mil millones de casas. Gracias a los husos horarios, tiene unas treinta y dos horas de noche. Eso son casi nueve mil casas por segundo. Si entre casa y casa hubiera solo un kilómetro, viajaría a casi nueve mil kilómetros por segundo: unas veinticinco mil veces la velocidad del sonido. A esa velocidad, el roce con el aire convertiría el trineo en una bola de fuego. Así que sí: Papá Noel necesita magia. ¿Tú le dejas galletas o leche? Te leo en los comentarios."
+  },
+  {
+   "id": "gancho-b",
+   "text": "Papá Noel tendría que viajar a nueve mil kilómetros por segundo."
+  }
+ ],
+ "bgm": {
+  "mode": "none"
+ }
+}

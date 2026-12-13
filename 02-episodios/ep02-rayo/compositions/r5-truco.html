@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #00E5FF; font-family: "Montserrat", sans-serif; }
+    #r5-chip { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; }
+    #r5-chip span { display: inline-block; font-weight: 900; font-size: 52px; letter-spacing: .12em; color: #FFD23F; background: #0B1026; padding: 10px 28px; border-radius: 14px; }
+    #r5-watch { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #r5-sec { position: absolute; left: 304px; top: 500px; width: 300px; text-align: center; font-weight: 900; font-size: 150px; line-height: 1; color: #0B1026; }
+    #r5-sec small { display: block; font-size: 40px; letter-spacing: .1em; margin-top: 4px; }
+    #r5-row { position: absolute; left: 120px; right: 192px; top: 830px; display: flex; justify-content: center; gap: 22px; font-weight: 900; font-size: 92px; line-height: 1; color: #0B1026; white-space: nowrap; }
+    #r5-km span { background: #0B1026; color: #FFD23F; padding: 0 16px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="r5-truco" data-width="1080" data-height="1920">
+    <div id="r5-chip"><span>TRUCO</span></div>
+    <svg id="r5-watch" viewBox="0 0 1080 1920">
+      <rect x="424" y="372" width="60" height="40" rx="8" fill="#0B1026"/>
+      <circle cx="454" cy="590" r="180" fill="#F4F1EA" stroke="#0B1026" stroke-width="16"/>
+      <circle id="r5-prog" cx="454" cy="590" r="150" fill="none" stroke="#FFD23F" stroke-width="26" transform="rotate(-90 454 590)"/>
+      <path id="r5-bolt" d="M 690 420 L 660 500 L 700 512 L 668 600" fill="none" stroke="#0B1026" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+    </svg>
+    <div id="r5-sec"><span id="r5-n">0</span><small>SEGUNDOS</small></div>
+    <div id="r5-row"><span id="r5-a">6 s</span><span id="r5-b">÷ 3</span><span id="r5-km"><span>= 2 km</span></span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const n = document.getElementById("r5-n");
+      const prog = document.getElementById("r5-prog");
+      const C = 2 * Math.PI * 150;
+      prog.setAttribute("stroke-dasharray", C);
+      const c = { v: 0 };
+      tl.fromTo("#r5-chip", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 0.1);
+      // "rayo": a flash marks the start; the watch counts to 6 ("trueno")
+      tl.fromTo("#r5-bolt", { opacity: 0 }, { opacity: 1, duration: 0.05 }, 2.4);
+      tl.to("#r5-bolt", { opacity: 0, duration: 0.4, ease: "power2.in" }, 2.9);
+      tl.fromTo(c, { v: 0 }, { v: 6, duration: 1.0, ease: "none", onUpdate: () => { n.textContent = Math.floor(c.v); } }, 2.45);
+      tl.fromTo(prog, { strokeDashoffset: C }, { strokeDashoffset: 0, duration: 1.0, ease: "none" }, 2.45);
+      // "divide entre tres ... kilómetros"
+      tl.fromTo("#r5-a", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }, 3.5);
+      tl.fromTo("#r5-b", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }, 4.15);
+      tl.fromTo("#r5-km", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 5.5);
+      window.__timelines["r5-truco"] = tl;
+    })();
+  </script>
+</template>

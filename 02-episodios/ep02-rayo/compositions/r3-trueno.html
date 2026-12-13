@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1B1F4A; font-family: "Montserrat", sans-serif; }
+    #r3-world { position: absolute; inset: 0; }
+    #r3-sky { position: absolute; inset: 0; background: linear-gradient(180deg, #2A2E5E 0%, #1B1F4A 55%, #12153A 100%); }
+    #r3-flash { position: absolute; inset: 0; background: #DDF9FF; opacity: 0; }
+    #r3-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    #r3-kicker { position: absolute; left: 120px; right: 192px; top: 292px; text-align: center; font-weight: 800; font-size: 46px; letter-spacing: .16em; color: #F4F1EA; }
+    #r3-word { position: absolute; left: 120px; right: 192px; top: 392px; text-align: center; font-weight: 900; font-size: 150px; line-height: 1; letter-spacing: -0.02em; color: #0B1026; }
+    #r3-word span { background: #FFD23F; padding: 0 26px; border-radius: 18px; }
+  </style>
+  <div id="root" data-composition-id="r3-trueno" data-width="1080" data-height="1920">
+    <div id="r3-world">
+      <div id="r3-sky"></div>
+      <svg id="r3-art" viewBox="0 0 1080 1920">
+        <path d="M0 1920 L0 1470 L160 1420 L330 1490 L520 1430 L700 1495 L880 1425 L1080 1480 L1080 1920 Z" fill="#0E1030"/>
+        <!-- the heated air around the channel: rings that expand -->
+        <g id="r3-rings" fill="none" stroke="#00E5FF" stroke-width="14">
+          <ellipse class="r3-ring" cx="460" cy="1000" rx="90" ry="260"/>
+          <ellipse class="r3-ring" cx="460" cy="1000" rx="90" ry="260"/>
+          <ellipse class="r3-ring" cx="460" cy="1000" rx="90" ry="260"/>
+        </g>
+        <g id="r3-bolt" fill="none" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M 470 560 L 410 760 L 520 800 L 430 1030 L 560 1070 L 470 1300 L 540 1330 L 500 1450" stroke="#00E5FF" stroke-width="60" opacity=".35"/>
+          <path d="M 470 560 L 410 760 L 520 800 L 430 1030 L 560 1070 L 470 1300 L 540 1330 L 500 1450" stroke="#FFFFFF" stroke-width="22"/>
+        </g>
+        <!-- air particles pushed outwards -->
+        <g id="r3-air" fill="#F4F1EA">
+          <circle class="r3-p" cx="380" cy="820" r="12"/><circle class="r3-p" cx="560" cy="900" r="12"/>
+          <circle class="r3-p" cx="360" cy="1100" r="12"/><circle class="r3-p" cx="580" cy="1180" r="12"/>
+          <circle class="r3-p" cx="400" cy="1300" r="12"/><circle class="r3-p" cx="540" cy="700" r="12"/>
+        </g>
+      </svg>
+      <div id="r3-flash"></div>
+    </div>
+    <div id="r3-kicker">ESE ESTALLIDO ES EL</div>
+    <div id="r3-word"><span>TRUENO</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // air sits next to the bolt ("el aire")
+      tl.fromTo(".r3-p", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.25, ease: "back.out(1.6)", stagger: 0.05 }, 1.1);
+      // "se expanda tan rápido": the air is pushed out, the rings grow
+      const dirs = [[-1, -1], [1, -1], [-1, 1], [1, 1], [-1, 1], [1, -1]];
+      document.querySelectorAll(".r3-p").forEach((p, i) => {
+        tl.fromTo(p, { x: 0, y: 0 }, { x: dirs[i][0] * 420, y: dirs[i][1] * 160, duration: 1.2, ease: "power3.in" }, 1.7);
+      });
+      document.querySelectorAll(".r3-ring").forEach((r, i) => {
+        tl.fromTo(r, { scale: 0.3, opacity: 0, transformOrigin: "460px 1000px" }, { scale: 4, opacity: 1, duration: 1.2, ease: "power2.in" }, 1.7 + i * 0.18);
+        tl.to(r, { opacity: 0, duration: 0.2, ease: "power2.in" }, 2.9 + i * 0.18);
+      });
+      // "explota": flash and a hard shake
+      tl.set("#r3-flash", { opacity: 0.8 }, 2.94);
+      tl.to("#r3-flash", { opacity: 0, duration: 0.4, ease: "power2.out" }, 2.98);
+      tl.fromTo("#r3-world", { x: 0 }, { x: 22, duration: 0.05, ease: "none", yoyo: true, repeat: 7 }, 2.94);
+      // "Ese estallido es el trueno"
+      tl.fromTo("#r3-kicker", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 4.0);
+      tl.fromTo("#r3-word", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.out" }, 5.5);
+      tl.fromTo("#r3-world", { y: 0 }, { y: 18, duration: 0.05, ease: "none", yoyo: true, repeat: 5, immediateRender: false }, 5.55);
+      window.__timelines["r3-trueno"] = tl;
+    })();
+  </script>
+</template>

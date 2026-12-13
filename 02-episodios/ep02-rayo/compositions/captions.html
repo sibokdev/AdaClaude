@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .cap-group { position: absolute; left: 120px; width: 660px; bottom: 680px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 6px 4px; opacity: 0; visibility: hidden; overflow: visible; }
+    .cap-word { position: relative; isolation: isolate; display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; letter-spacing: .01em; padding: 6px 12px 8px; color: #F4F1EA; -webkit-text-stroke: 12px #0B1026; paint-order: stroke fill; }
+    .cap-bg { position: absolute; inset: 0; background: #FFD23F; border-radius: 10px; opacity: 0; transform: scaleX(0); transform-origin: 0% 50%; z-index: -1; }
+    .cap-txt { position: relative; z-index: 1; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-container"></div>
+  </div>
+  <script>
+    (function () {
+      // word timings from the HeyGen voiceover (assets/voice/narracion.words.json)
+      const WORDS = [{"text":"Esto","start":0,"end":0.32},{"text":"dura","start":0.32,"end":0.8},{"text":"menos","start":0.8,"end":1.04},{"text":"de","start":1.04,"end":1.2},{"text":"un","start":1.2,"end":1.36},{"text":"segundo","start":1.36,"end":1.84},{"text":"y","start":1.92,"end":2.16},{"text":"es","start":2.16,"end":2.4},{"text":"cinco","start":2.4,"end":2.88},{"text":"veces","start":2.88,"end":3.36},{"text":"más","start":3.36,"end":3.6},{"text":"caliente","start":3.6,"end":4.16},{"text":"que","start":4.16,"end":4.4},{"text":"el","start":4.4,"end":4.64},{"text":"Sol.","start":4.64,"end":5.28},{"text":"Un","start":5.28,"end":5.52},{"text":"rayo","start":5.52,"end":5.92},{"text":"calienta","start":5.92,"end":6.4},{"text":"el","start":6.4,"end":6.56},{"text":"aire","start":6.56,"end":6.88},{"text":"su","start":6.88,"end":6.96},{"text":"paso","start":6.96,"end":7.28},{"text":"hasta","start":7.28,"end":7.6},{"text":"unos","start":7.6,"end":7.92},{"text":"30.000","start":7.92,"end":8.56},{"text":"grados.","start":8.72,"end":9.68},{"text":"La","start":9.68,"end":9.92},{"text":"superficie","start":9.92,"end":10.48},{"text":"del","start":10.48,"end":10.64},{"text":"Sol","start":10.64,"end":10.72},{"text":"ronda","start":10.88,"end":11.36},{"text":"los","start":11.36,"end":11.52},{"text":"5.500.","start":11.52,"end":13.04},{"text":"Ese","start":13.04,"end":13.36},{"text":"calor","start":13.36,"end":13.68},{"text":"hace","start":13.68,"end":13.92},{"text":"que","start":13.92,"end":14},{"text":"el","start":14,"end":14.16},{"text":"aire","start":14.16,"end":14.48},{"text":"se","start":14.48,"end":14.56},{"text":"expanda","start":14.56,"end":14.96},{"text":"tan","start":15.04,"end":15.2},{"text":"rápido","start":15.2,"end":15.6},{"text":"que","start":15.6,"end":15.84},{"text":"explota.","start":15.84,"end":16.88},{"text":"Ese","start":16.88,"end":17.28},{"text":"estallido","start":17.28,"end":18.08},{"text":"es","start":18.08,"end":18.24},{"text":"el","start":18.24,"end":18.4},{"text":"trueno.","start":18.4,"end":19.12},{"text":"Así","start":19.36,"end":19.68},{"text":"que","start":19.68,"end":19.92},{"text":"cada","start":19.92,"end":20.16},{"text":"trueno","start":20.16,"end":20.64},{"text":"que","start":20.64,"end":20.8},{"text":"oyes","start":20.8,"end":21.28},{"text":"es","start":21.28,"end":21.52},{"text":"aire","start":21.52,"end":21.92},{"text":"más","start":21.92,"end":22.08},{"text":"caliente","start":22.08,"end":22.64},{"text":"que","start":22.64,"end":22.8},{"text":"el","start":22.8,"end":23.04},{"text":"Sol.","start":23.04,"end":23.76},{"text":"Un","start":23.76,"end":24},{"text":"truco.","start":24,"end":24.72},{"text":"Cuenta","start":24.72,"end":25.04},{"text":"los","start":25.28,"end":25.44},{"text":"segundos","start":25.44,"end":25.76},{"text":"entre","start":25.76,"end":25.92},{"text":"el","start":25.92,"end":26.08},{"text":"rayo","start":26.08,"end":26.32},{"text":"y","start":26.32,"end":26.4},{"text":"el","start":26.4,"end":26.56},{"text":"trueno.","start":26.56,"end":27.12},{"text":"Divide","start":27.12,"end":27.6},{"text":"entre","start":27.6,"end":27.84},{"text":"tres","start":27.84,"end":28.08},{"text":"y","start":28.16,"end":28.32},{"text":"sabrás","start":28.32,"end":28.8},{"text":"a","start":28.8,"end":28.96},{"text":"cuántos","start":28.96,"end":29.2},{"text":"kilómetros","start":29.2,"end":29.76},{"text":"cayó.","start":29.76,"end":30.56},{"text":"¿Cuál","start":30.56,"end":30.96},{"text":"es","start":30.96,"end":31.04},{"text":"el","start":31.04,"end":31.2},{"text":"rayo","start":31.2,"end":31.68},{"text":"más","start":31.68,"end":31.84},{"text":"cercano","start":31.84,"end":32.24},{"text":"que","start":32.24,"end":32.4},{"text":"has","start":32.4,"end":32.56},{"text":"visto?","start":32.56,"end":33.12},{"text":"Te","start":33.12,"end":33.36},{"text":"leo","start":33.36,"end":33.68},{"text":"en","start":33.68,"end":33.84},{"text":"los","start":33.84,"end":33.92},{"text":"comentarios.","start":33.92,"end":34.4}];
+      const RAW_GROUPS = [[0,2],[3,5],[6,8],[9,11],[12,14],[15,17],[18,20],[21,23],[24,24],[25,25],[26,28],[29,29],[30,32],[33,35],[36,38],[39,41],[42,44],[45,47],[48,49],[50,52],[53,55],[56,58],[59,61],[62,62],[63,64],[65,65],[66,68],[69,71],[72,73],[74,76],[77,79],[80,82],[83,85],[86,88],[89,91],[92,94],[95,96]];
+      const canvas = document.createElement("canvas"); const ctx = canvas.getContext("2d");
+      function fit(text) { let s = 68; while (s > 44) { ctx.font = "800 " + s + "px Montserrat"; if (ctx.measureText(text).width + 60 <= 640) return s; s -= 2; } return 44; }
+      const container = document.getElementById("cap-container");
+      const tl = gsap.timeline({ paused: true });
+      RAW_GROUPS.forEach(([a, b], gi) => {
+        const nextStart = gi + 1 < RAW_GROUPS.length ? WORDS[RAW_GROUPS[gi + 1][0]].start : Infinity;
+        const gStart = Math.max(0.1, WORDS[a].start - 0.05);
+        const gEnd = Math.min(WORDS[b].end + 0.4, nextStart - 0.06);
+        const words = WORDS.slice(a, b + 1);
+        const size = fit(words.map(w => w.text.toUpperCase()).join(" "));
+        const grp = document.createElement("div"); grp.className = "cap-group"; grp.id = "cap-g" + gi;
+        words.forEach((w, k) => {
+          const wi = a + k;
+          const el = document.createElement("span"); el.className = "cap-word"; el.id = "cap-w" + wi; el.style.fontSize = size + "px";
+          const bg = document.createElement("span"); bg.className = "cap-bg"; bg.id = "cap-b" + wi;
+          const tx = document.createElement("span"); tx.className = "cap-txt"; tx.textContent = w.text.toUpperCase();
+          el.appendChild(bg); el.appendChild(tx); grp.appendChild(el);
+        });
+        container.appendChild(grp);
+        tl.set(grp, { visibility: "visible" }, gStart);
+        tl.fromTo(grp, { opacity: 0, scale: 0.92, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.12, ease: "power2.out" }, gStart);
+        words.forEach((w, k) => {
+          const wi = a + k;
+          const bg = document.getElementById("cap-b" + wi), el = document.getElementById("cap-w" + wi);
+          tl.to(bg, { opacity: 1, scaleX: 1, duration: Math.min(0.12, w.end - w.start), ease: "power2.out" }, w.start);
+          tl.to(el, { color: "#0B1026", webkitTextStrokeColor: "#FFD23F", duration: 0.06 }, w.start);
+          tl.to(bg, { opacity: 0, duration: 0.08, ease: "power2.in" }, Math.max(w.start + 0.13, Math.min(w.end, gEnd - 0.1)));
+          tl.to(el, { color: "#F4F1EA", webkitTextStrokeColor: "#0B1026", duration: 0.06 }, Math.max(w.start + 0.13, Math.min(w.end, gEnd - 0.1)));
+        });
+        tl.to(grp, { opacity: 0, duration: 0.08, ease: "power2.in" }, gEnd - 0.08);
+        tl.set(grp, { opacity: 0, visibility: "hidden" }, gEnd);
+      });
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

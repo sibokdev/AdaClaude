@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .cap-group { position: absolute; left: 120px; width: 660px; bottom: 680px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 6px 4px; opacity: 0; visibility: hidden; overflow: visible; }
+    .cap-word { position: relative; isolation: isolate; display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; letter-spacing: .01em; padding: 6px 12px 8px; color: #F4F1EA; -webkit-text-stroke: 12px #0B1026; paint-order: stroke fill; }
+    .cap-bg { position: absolute; inset: 0; background: #FFD23F; border-radius: 10px; opacity: 0; transform: scaleX(0); transform-origin: 0% 50%; z-index: -1; }
+    .cap-txt { position: relative; z-index: 1; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-container"></div>
+  </div>
+  <script>
+    (function () {
+      // word timings from the HeyGen voiceover (assets/voice/narracion.words.json)
+      const WORDS = [{"text":"En","start":0,"end":0.16},{"text":"Mercurio","start":0.16,"end":0.8},{"text":"celebrarías","start":0.96,"end":1.76},{"text":"el","start":1.76,"end":1.84},{"text":"año","start":1.84,"end":2.08},{"text":"nuevo","start":2.08,"end":2.48},{"text":"más","start":2.48,"end":2.72},{"text":"de","start":2.72,"end":2.88},{"text":"cuatro","start":2.88,"end":3.36},{"text":"veces","start":3.36,"end":3.76},{"text":"al","start":3.76,"end":4.08},{"text":"año.","start":4.08,"end":4.64},{"text":"Allí,","start":4.64,"end":5.28},{"text":"un","start":5.28,"end":5.52},{"text":"año","start":5.52,"end":5.84},{"text":"dura","start":5.84,"end":6.24},{"text":"solo","start":6.24,"end":6.32},{"text":"88","start":6.48,"end":7.36},{"text":"días.","start":7.36,"end":8.16},{"text":"En","start":8.16,"end":8.4},{"text":"Marte","start":8.4,"end":8.88},{"text":"tendrías","start":9.04,"end":9.52},{"text":"que","start":9.52,"end":9.68},{"text":"esperar","start":9.68,"end":10.16},{"text":"687","start":10.16,"end":11.36},{"text":"días","start":11.36,"end":11.68},{"text":"para","start":11.68,"end":11.84},{"text":"volver","start":11.84,"end":12.16},{"text":"a","start":12.16,"end":12.32},{"text":"brindar.","start":12.32,"end":13.04},{"text":"¿Y","start":13.04,"end":13.2},{"text":"en","start":13.36,"end":13.52},{"text":"Neptuno?","start":13.52,"end":14.16},{"text":"Un","start":14.32,"end":14.56},{"text":"año","start":14.56,"end":14.88},{"text":"dura","start":14.88,"end":15.36},{"text":"165","start":15.36,"end":16.48},{"text":"años","start":16.48,"end":16.88},{"text":"terrestres.","start":16.88,"end":17.76},{"text":"Desde","start":17.76,"end":18.08},{"text":"que","start":18.08,"end":18.24},{"text":"lo","start":18.24,"end":18.4},{"text":"descubrimos","start":18.4,"end":19.04},{"text":"en","start":19.04,"end":19.2},{"text":"1846","start":19.2,"end":20.64},{"text":"solo","start":20.8,"end":20.96},{"text":"ha","start":21.12,"end":21.28},{"text":"dado","start":21.28,"end":21.6},{"text":"una","start":21.6,"end":21.92},{"text":"vuelta","start":21.92,"end":22.32},{"text":"al","start":22.32,"end":22.56},{"text":"Sol.","start":22.56,"end":23.04},{"text":"La","start":23.04,"end":23.28},{"text":"completó","start":23.28,"end":23.84},{"text":"en","start":23.84,"end":24},{"text":"2011.","start":24,"end":24.96},{"text":"Nadie","start":25.28,"end":25.76},{"text":"ha","start":25.76,"end":25.92},{"text":"vivido","start":25.92,"end":26.32},{"text":"un","start":26.32,"end":26.4},{"text":"año","start":26.4,"end":26.64},{"text":"entero","start":26.64,"end":26.88},{"text":"en","start":26.88,"end":27.04},{"text":"Neptuno.","start":27.04,"end":27.76},{"text":"¿En","start":27.76,"end":28},{"text":"qué","start":28.08,"end":28.24},{"text":"planeta","start":28.24,"end":28.64},{"text":"te","start":28.64,"end":28.8},{"text":"gustaría","start":28.8,"end":29.28},{"text":"celebrar?","start":29.28,"end":30.08},{"text":"Feliz","start":30.16,"end":30.64},{"text":"año","start":30.64,"end":30.88},{"text":"nuevo.","start":30.88,"end":31.2},{"text":"Te","start":31.36,"end":31.6},{"text":"leo","start":31.6,"end":31.92},{"text":"en","start":31.92,"end":32},{"text":"los","start":32,"end":32.08},{"text":"comentarios.","start":32.08,"end":32.48}];
+      const RAW_GROUPS = [[0,1],[2,4],[5,7],[8,10],[11,11],[12,12],[13,15],[16,16],[17,18],[19,20],[21,23],[24,26],[27,29],[30,30],[31,32],[33,35],[36,38],[39,41],[42,44],[45,45],[46,48],[49,51],[52,54],[55,55],[56,58],[59,61],[62,63],[64,66],[67,69],[70,72],[73,75],[76,77]];
+      const canvas = document.createElement("canvas"); const ctx = canvas.getContext("2d");
+      function fit(text) { let s = 68; while (s > 44) { ctx.font = "800 " + s + "px Montserrat"; if (ctx.measureText(text).width + 60 <= 640) return s; s -= 2; } return 44; }
+      const container = document.getElementById("cap-container");
+      const tl = gsap.timeline({ paused: true });
+      RAW_GROUPS.forEach(([a, b], gi) => {
+        const nextStart = gi + 1 < RAW_GROUPS.length ? WORDS[RAW_GROUPS[gi + 1][0]].start : Infinity;
+        const gStart = Math.max(0.1, WORDS[a].start - 0.05);
+        const gEnd = Math.min(WORDS[b].end + 0.4, nextStart - 0.06);
+        const words = WORDS.slice(a, b + 1);
+        const size = fit(words.map(w => w.text.toUpperCase()).join(" "));
+        const grp = document.createElement("div"); grp.className = "cap-group"; grp.id = "cap-g" + gi;
+        words.forEach((w, k) => {
+          const wi = a + k;
+          const el = document.createElement("span"); el.className = "cap-word"; el.id = "cap-w" + wi; el.style.fontSize = size + "px";
+          const bg = document.createElement("span"); bg.className = "cap-bg"; bg.id = "cap-b" + wi;
+          const tx = document.createElement("span"); tx.className = "cap-txt"; tx.textContent = w.text.toUpperCase();
+          el.appendChild(bg); el.appendChild(tx); grp.appendChild(el);
+        });
+        container.appendChild(grp);
+        tl.set(grp, { visibility: "visible" }, gStart);
+        tl.fromTo(grp, { opacity: 0, scale: 0.92, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.12, ease: "power2.out" }, gStart);
+        words.forEach((w, k) => {
+          const wi = a + k;
+          const bg = document.getElementById("cap-b" + wi), el = document.getElementById("cap-w" + wi);
+          tl.to(bg, { opacity: 1, scaleX: 1, duration: Math.min(0.12, w.end - w.start), ease: "power2.out" }, w.start);
+          tl.to(el, { color: "#0B1026", webkitTextStrokeColor: "#FFD23F", duration: 0.06 }, w.start);
+          tl.to(bg, { opacity: 0, duration: 0.08, ease: "power2.in" }, Math.max(w.start + 0.13, Math.min(w.end, gEnd - 0.1)));
+          tl.to(el, { color: "#F4F1EA", webkitTextStrokeColor: "#0B1026", duration: 0.06 }, Math.max(w.start + 0.13, Math.min(w.end, gEnd - 0.1)));
+        });
+        tl.to(grp, { opacity: 0, duration: 0.08, ease: "power2.in" }, gEnd - 0.08);
+        tl.set(grp, { opacity: 0, visibility: "hidden" }, gEnd);
+      });
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

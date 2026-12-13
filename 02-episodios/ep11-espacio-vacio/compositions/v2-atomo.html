@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #141A44; font-family: "Montserrat", sans-serif; }
+    #v2-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #v2-t { position: absolute; left: 120px; right: 192px; top: 305px; text-align: center; font-weight: 900; font-size: 64px; color: #F4F1EA; }
+    .v2-tag { position: absolute; font-weight: 900; font-size: 38px; padding: 8px 14px; border-radius: 10px; }
+    #v2-n { left: 560px; top: 820px; background: #FF6B4A; color: #0B1026; }
+    #v2-e { left: 120px; top: 500px; background: #00E5FF; color: #0B1026; }
+    #v2-v { left: 300px; top: 1010px; background: #F4F1EA; color: #0B1026; }
+  </style>
+  <div id="root" data-composition-id="v2-atomo" data-width="1080" data-height="1920">
+    <svg id="v2-art" viewBox="0 0 1080 1920">
+      <g fill="none" stroke="#3A4A9A" stroke-width="4">
+        <ellipse cx="540" cy="780" rx="300" ry="110"/><ellipse cx="540" cy="780" rx="300" ry="110" transform="rotate(60 540 780)"/><ellipse cx="540" cy="780" rx="300" ry="110" transform="rotate(-60 540 780)"/>
+      </g>
+      <circle id="v2-nuc" cx="540" cy="780" r="16" fill="#FF6B4A"/>
+      <circle id="v2-e1" cx="840" cy="780" r="14" fill="#00E5FF"/>
+      <circle id="v2-e2" cx="390" cy="520" r="14" fill="#00E5FF"/>
+      <circle id="v2-e3" cx="390" cy="1040" r="14" fill="#00E5FF"/>
+    </svg>
+    <div id="v2-t">CADA ÁTOMO</div>
+    <div id="v2-n" class="v2-tag">NÚCLEO DIMINUTO</div>
+    <div id="v2-e" class="v2-tag">ELECTRONES</div>
+    <div id="v2-v" class="v2-tag">¡VACÍO!</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const orb = (id, rot, phase) => { const el = document.getElementById(id), o = { a: phase }; const c = Math.cos(rot), s = Math.sin(rot);
+        tl.fromTo(o, { a: phase }, { a: phase + Math.PI * 4, duration: 6.8, ease: "none", onUpdate: () => {
+          const x = 300 * Math.cos(o.a), y = 110 * Math.sin(o.a);
+          el.setAttribute("cx", 540 + x * c - y * s); el.setAttribute("cy", 780 + x * s + y * c); } }, 0); };
+      orb("v2-e1", 0, 0); orb("v2-e2", Math.PI / 3, 2); orb("v2-e3", -Math.PI / 3, 4);
+      tl.fromTo("#v2-t", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 0.1);
+      // "un núcleo diminuto"
+      tl.fromTo("#v2-nuc", { scale: 3, svgOrigin: "540 780" }, { scale: 1, svgOrigin: "540 780", duration: 0.5, ease: "power3.out" }, 1.2);
+      tl.fromTo("#v2-n", { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: 0.25 }, 1.25);
+      // "rodeado de electrones"
+      tl.fromTo("#v2-e", { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: 0.25 }, 3.0);
+      // "muchísimo espacio"
+      tl.fromTo("#v2-v", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 5.2);
+      window.__timelines["v2-atomo"] = tl;
+    })();
+  </script>
+</template>

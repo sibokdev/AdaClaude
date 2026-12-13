@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #4A1F2A; font-family: "Montserrat", sans-serif; }
+    #s4-sky { position: absolute; inset: 0; background: linear-gradient(180deg, #3B1A30 0%, #6E2E2A 55%, #A4461A 100%); }
+    #s4-dawn { position: absolute; inset: 0; background: linear-gradient(180deg, #E9A23B 0%, #F2B54A 50%, #FFD9A0 100%); opacity: 0; }
+    #s4-sun { position: absolute; left: 70px; top: 0; width: 300px; height: 300px; border-radius: 50%; background: #FFD23F; box-shadow: 0 0 0 26px rgba(255, 210, 63, .28); }
+    #s4-ridge { position: absolute; left: 0; top: 1000px; width: 1080px; height: 120px; }
+    #s4-ground { position: absolute; left: 0; right: 0; top: 1100px; bottom: 0; background: #7A3415; }
+    #s4-arrow { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    .s4-card { position: absolute; top: 905px; font-weight: 900; font-size: 84px; line-height: 1; color: #F4F1EA; }
+    #s4-o { left: 170px; }
+    #s4-e { left: 700px; }
+    #s4-word { position: absolute; left: 120px; top: 905px; width: 400px; font-weight: 900; font-size: 84px; line-height: 1; color: #FFD23F; text-align: left; }
+    #s4-word span { color: #0B1026; background: #FFD23F; padding: 4px 18px; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="s4-oeste" data-width="1080" data-height="1920">
+    <div id="s4-sky"></div>
+    <div id="s4-dawn"></div>
+    <div id="s4-sun"></div>
+    <svg id="s4-ridge" viewBox="0 0 1080 120" preserveAspectRatio="none">
+      <path d="M0 120 L0 60 L150 30 L280 75 L420 25 L560 80 L700 40 L840 85 L960 35 L1080 65 L1080 120 Z" fill="#5A250E"/>
+    </svg>
+    <div id="s4-ground"></div>
+    <svg id="s4-arrow" viewBox="0 0 1080 1920">
+      <path id="s4-arc" d="M 900 760 C 760 380, 320 380, 180 760" fill="none" stroke="#00E5FF" stroke-width="30" stroke-linecap="round"/>
+      <path id="s4-head" d="M 120 690 L 180 790 L 270 715" fill="none" stroke="#00E5FF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div id="s4-o" class="s4-card">O</div>
+    <div id="s4-e" class="s4-card">E</div>
+    <div id="s4-word"><span>OESTE</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const arc = document.getElementById("s4-arc");
+      const L = 1000;
+      arc.setAttribute("stroke-dasharray", L);
+      // "gira al revés": the arrow sweeps from E to O
+      tl.fromTo(arc, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, 0.9);
+      tl.fromTo("#s4-head", { opacity: 0, scale: 0.4, transformOrigin: "180px 790px" }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.6)" }, 1.55);
+      tl.fromTo("#s4-arrow", { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "power2.in", immediateRender: false }, 2.5);
+      // "el Sol sale": the Sun rises over O, the sky turns to day
+      tl.fromTo("#s4-sun", { y: 1150 }, { y: 600, duration: 1.4, ease: "power2.out" }, 2.85);
+      tl.fromTo("#s4-dawn", { opacity: 0 }, { opacity: 1, duration: 1.4, ease: "power1.inOut" }, 2.9);
+      tl.fromTo(["#s4-o", "#s4-e"], { color: "#F4F1EA" }, { color: "#0B1026", duration: 0.8, ease: "none" }, 3.2);
+      // "oeste": the O becomes the word
+      tl.fromTo("#s4-o", { opacity: 1 }, { opacity: 0, duration: 0.1, ease: "power2.in", immediateRender: false }, 3.8);
+      tl.fromTo("#s4-word", { opacity: 0, scale: 0.6, transformOrigin: "20% 50%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 3.85);
+      window.__timelines["s4-oeste"] = tl;
+    })();
+  </script>
+</template>

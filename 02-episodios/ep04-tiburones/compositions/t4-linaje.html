@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #00E5FF; font-family: "Montserrat", sans-serif; }
+    #t4-ojo { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 900; font-size: 84px; line-height: 1; color: #0B1026; }
+    #t4-ojo span { background: #0B1026; color: #FFD23F; padding: 2px 22px; border-radius: 14px; }
+    #t4-sub { position: absolute; left: 120px; right: 192px; top: 400px; text-align: center; font-weight: 800; font-size: 34px; letter-spacing: .08em; color: #0B1026; }
+    .t4-row { position: absolute; left: 120px; width: 700px; }
+    .t4-lab { font-weight: 900; font-size: 40px; color: #0B1026; margin-bottom: 10px; }
+    .t4-bar { height: 70px; border-radius: 12px; transform-origin: 0% 50%; display: flex; align-items: center; justify-content: flex-end; padding-right: 18px; font-weight: 900; font-size: 40px; }
+    #t4-r1 { top: 500px; } #t4-r1 .t4-bar { width: 286px; background: #7FA3C9; color: #0B1026; }
+    #t4-r2 { top: 670px; } #t4-r2 .t4-bar { width: 660px; background: #0B1026; color: #00E5FF; }
+    #t4-r3 { top: 840px; } #t4-r3 .t4-bar { width: 565px; background: #2F9E55; color: #F4F1EA; }
+  </style>
+  <div id="root" data-composition-id="t4-linaje" data-width="1080" data-height="1920">
+    <div id="t4-ojo"><span>OJO</span></div>
+    <div id="t4-sub">MILLONES DE AÑOS DE ANTIGÜEDAD</div>
+    <div id="t4-r1" class="t4-row"><div class="t4-lab">TIBURONES DE HOY</div><div class="t4-bar">~195</div></div>
+    <div id="t4-r2" class="t4-row"><div class="t4-lab">SU LINAJE</div><div class="t4-bar">~450</div></div>
+    <div id="t4-r3" class="t4-row"><div class="t4-lab">BOSQUES</div><div class="t4-bar">~385</div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // "Ojo"
+      tl.fromTo("#t4-ojo", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 0.15);
+      tl.fromTo("#t4-sub", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.6);
+      // "los tiburones de hoy son más jóvenes"
+      tl.fromTo("#t4-r1 .t4-lab", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 1.0);
+      tl.fromTo("#t4-r1 .t4-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, 1.1);
+      // "pero su linaje"
+      tl.fromTo("#t4-r2 .t4-lab", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 3.4);
+      tl.fromTo("#t4-r2 .t4-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power3.out" }, 3.5);
+      // "que cualquier bosque"
+      tl.fromTo("#t4-r3 .t4-lab", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 5.1);
+      tl.fromTo("#t4-r3 .t4-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power3.out" }, 5.2);
+      window.__timelines["t4-linaje"] = tl;
+    })();
+  </script>
+</template>

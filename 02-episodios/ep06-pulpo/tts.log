@@ -1,0 +1,6 @@
+· tts: gemini · voice Alnilam · 1 line(s)
+  voice narracion: assets/voice/narracion.wav (28.63s, 71 words)
+✓ audio engine → C:\Users\alfre\OneDrive\Escritorio\Ada Claude\02-episodios\ep06-pulpo\audio_meta.json
+  tts: gemini  ·  heygen credential: yes  ·  ran: tts
+  voices: 1  ·  bgm: none  ·  sfx: 0
+  total voice duration: 28.63s

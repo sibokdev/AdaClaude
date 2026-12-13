@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(circle at 50% 45%, #1C2470 0%, #0B1026 65%); font-family: "Montserrat", sans-serif; }
+    #e1-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .e1-line { position: absolute; left: 120px; right: 192px; text-align: center; font-weight: 900; line-height: 1; color: #F4F1EA; }
+    #e1-l1 { top: 305px; font-size: 54px; }
+    #e1-l2 { top: 372px; font-size: 52px; white-space: nowrap; color: #00E5FF; }
+    #e1-w { position: absolute; left: 120px; right: 192px; top: 470px; text-align: center; font-weight: 900; line-height: 1; color: #0B1026; }
+    #e1-w b { display: inline-block; font-size: 80px; white-space: nowrap; background: #FFD23F; padding: 6px 22px 10px; border-radius: 16px; }
+    #e1-w small { display: block; font-size: 42px; color: #F4F1EA; margin-top: 12px; }
+  </style>
+  <div id="root" data-composition-id="e1-cubo" data-width="1080" data-height="1920">
+    <svg id="e1-art" viewBox="0 0 1080 1920">
+      <circle id="e1-glow" cx="540" cy="820" r="200" fill="#00E5FF" opacity=".18"/>
+      <g id="e1-slab"><rect x="300" y="930" width="480" height="40" rx="8" fill="#5B6396"/>
+        <path id="e1-crack" d="M540 930 L520 950 L550 958 L530 970 M470 930 L480 950 M610 930 L600 948 L620 970" stroke="#0B1026" stroke-width="6" fill="none" opacity="0"/></g>
+      <g id="e1-cube">
+        <polygon points="540,700 650,760 540,820 430,760" fill="#9FF4FF"/>
+        <polygon points="430,760 540,820 540,935 430,875" fill="#00B8D4"/>
+        <polygon points="650,760 540,820 540,935 650,875" fill="#00E5FF"/>
+      </g>
+    </svg>
+    <div id="e1-l1" class="e1-line">UN CUBITO DE</div>
+    <div id="e1-l2" class="e1-line">ESTRELLA DE NEUTRONES</div>
+    <div id="e1-w"><b>1.000 MILLONES</b><small>DE TONELADAS</small></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#e1-glow", { scale: 0.9, svgOrigin: "540 820" }, { scale: 1.15, svgOrigin: "540 820", duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0);
+      tl.fromTo("#e1-cube", { y: -10 }, { y: 10, duration: 1.4, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+      // "mil millones de toneladas"
+      tl.fromTo("#e1-w", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 4.1);
+      tl.to("#e1-cube", { y: 25, duration: 0.15, ease: "power3.in" }, 5.3);
+      tl.to("#e1-crack", { opacity: 1, duration: 0.05 }, 5.45);
+      tl.to("#e1-slab", { y: 20, rotation: 2, svgOrigin: "540 950", duration: 0.2, ease: "power2.out" }, 5.45);
+      window.__timelines["e1-cubo"] = tl;
+    })();
+  </script>
+</template>

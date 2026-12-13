@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <title>Dato Cuántico</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#1A2350"/>
+      <stop offset="1" stop-color="#0B1026"/>
+    </radialGradient>
+    <radialGradient id="nucleus" cx="40%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#FFF6C9"/>
+      <stop offset="0.45" stop-color="#FFD23F"/>
+      <stop offset="1" stop-color="#FF9F1C"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- fondo -->
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+
+  <!-- órbitas atómicas tenues -->
+  <g fill="none" stroke="#00E5FF" stroke-width="10" opacity="0.28">
+    <ellipse cx="540" cy="540" rx="420" ry="150" transform="rotate(-28 540 540)"/>
+    <ellipse cx="540" cy="540" rx="420" ry="150" transform="rotate(28 540 540)"/>
+  </g>
+
+  <!-- signo de interrogación = órbita del electrón -->
+  <path id="q" d="M 372 430 A 168 168 0 1 1 626 574 Q 540 612 540 700"
+        fill="none" stroke="#00E5FF" stroke-width="78" stroke-linecap="round" filter="url(#softglow)"/>
+
+  <!-- electrón sobre la órbita -->
+  <circle cx="372" cy="430" r="30" fill="#FFFFFF" filter="url(#softglow)"/>
+  <!-- electrones en las órbitas tenues -->
+  <circle cx="911" cy="343" r="18" fill="#00E5FF" opacity="0.9"/>
+  <circle cx="169" cy="343" r="18" fill="#00E5FF" opacity="0.9"/>
+
+  <!-- núcleo = punto del "?" -->
+  <circle cx="540" cy="830" r="62" fill="url(#nucleus)" filter="url(#glow)"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+ "scenes": [["p1-gancho",0,3.9],["p2-corazones",3.9,5.7],["p3-cobre",9.6,5.6],["p4-nada",15.2,9.4],["s6-pregunta",24.6,4.2],["s7-outro",28.8,3.5]],
+ "fixes": {"sangul.": "sangre azul.", "las": "a las", "azul": "es azul", "rares": "raro quieres"},
+ "sfx": [["pop",1.1],["pop",2.7],["pop",4.25],["pop2",4.85],["pop",6.95],["pop",11.6],["pop",12.8],["swish",13.5],["pop",15.25],["whoosh",17.6],["impact",20.1],["whoosh",20.9],["pop",21.85],["pop",27.36]],
+ "s6": {"bg":"#FFD23F","l1":"¿QUÉ ANIMAL","l2":"RARO SIGUE?","l2size":84,"bubble":2.76,"planet":["#FF7A59","#2D6BFF"]}
+}

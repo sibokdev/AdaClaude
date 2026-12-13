@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0B1026; font-family: "Montserrat", sans-serif; }
+    #e3-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .e3-t { position: absolute; left: 120px; right: 192px; top: 310px; text-align: center; font-weight: 900; font-size: 72px; line-height: 1.05; color: #F4F1EA; }
+    #e3-t2 span { background: #FF6B1A; color: #0B1026; padding: 2px 18px 6px; border-radius: 14px; }
+    #e3-t4 b { color: #00E5FF; font-size: 110px; }
+    #e3-t5 span { color: #FFD23F; }
+  </style>
+  <div id="root" data-composition-id="e3-estrella" data-width="1080" data-height="1920">
+    <svg id="e3-art" viewBox="0 0 1080 1920">
+      <g fill="#F4F1EA" opacity=".5"><circle cx="150" cy="600" r="3"/><circle cx="900" cy="560" r="4"/><circle cx="820" cy="1100" r="3"/><circle cx="200" cy="1050" r="4"/><circle cx="640" cy="480" r="2"/></g>
+      <circle id="e3-giant" cx="540" cy="760" r="270" fill="#FF6B4A"/>
+      <circle id="e3-ring" cx="540" cy="760" r="120" fill="none" stroke="#FFD23F" stroke-width="30" opacity="0"/>
+      <circle id="e3-flash" cx="540" cy="760" r="300" fill="#FFB020" opacity="0"/>
+      <circle id="e3-core" cx="540" cy="760" r="110" fill="#9FF4FF" opacity="0"/>
+      <g id="e3-city" fill="#3A4170">
+        <rect x="250" y="900" width="70" height="120"/><rect x="330" y="860" width="60" height="160"/><rect x="400" y="920" width="80" height="100"/><rect x="490" y="840" width="60" height="180"/><rect x="560" y="890" width="90" height="130"/><rect x="660" y="870" width="60" height="150"/><rect x="730" y="930" width="70" height="90"/>
+      </g>
+      <path id="e3-span" d="M250 1060 H800 M250 1040 V1080 M800 1040 V1080" stroke="#00E5FF" stroke-width="8" stroke-linecap="round" opacity="0"/>
+      <circle id="e3-sun" cx="1080" cy="760" r="330" fill="#FFD23F" opacity="0"/>
+    </svg>
+    <div id="e3-t1" class="e3-t">ESTRELLA GIGANTE</div>
+    <div id="e3-t2" class="e3-t"><span>¡EXPLOTA!</span></div>
+    <div id="e3-t3" class="e3-t">SU NÚCLEO SE APLASTA</div>
+    <div id="e3-t4" class="e3-t"><b>20 KM</b></div>
+    <div id="e3-t5" class="e3-t">MÁS MASA QUE <span>EL SOL</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const swap = (out, inn, t) => { if (out) tl.to(out, { opacity: 0, duration: 0.12 }, t - 0.12); tl.fromTo(inn, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.7)" }, t); };
+      tl.fromTo("#e3-giant", { scale: 0.6, svgOrigin: "540 760" }, { scale: 1, svgOrigin: "540 760", duration: 3.6, ease: "power1.inOut" }, 0);
+      tl.fromTo("#e3-giant", { fill: "#FF6B4A" }, { fill: "#FF3D2E", duration: 3.6, ease: "none" }, 0);
+      swap(null, "#e3-t1", 2.85);
+      // "explota"
+      swap("#e3-t1", "#e3-t2", 3.75);
+      tl.set("#e3-flash", { opacity: 1 }, 3.8);
+      tl.to("#e3-flash", { opacity: 0, duration: 0.6, ease: "power2.out" }, 3.82);
+      tl.set("#e3-giant", { opacity: 0 }, 3.8);
+      tl.set("#e3-ring", { opacity: 1 }, 3.8);
+      tl.to("#e3-ring", { scale: 6, opacity: 0, svgOrigin: "540 760", duration: 1.2, ease: "power2.out" }, 3.82);
+      tl.set("#e3-core", { opacity: 1 }, 3.8);
+      // "su núcleo se aplasta"
+      swap("#e3-t2", "#e3-t3", 4.85);
+      tl.to("#e3-core", { scale: 0.13, svgOrigin: "540 760", duration: 1.0, ease: "power3.in" }, 5.5);
+      // "unos veinte kilómetros, el tamaño de una ciudad"
+      swap("#e3-t3", "#e3-t4", 6.8);
+      tl.fromTo("#e3-city", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 7.0);
+      tl.fromTo("#e3-span", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 8.9);
+      // "pero con más masa que el Sol"
+      swap("#e3-t4", "#e3-t5", 10.2);
+      tl.to(["#e3-city", "#e3-span"], { opacity: 0, duration: 0.3 }, 10.0);
+      tl.fromTo("#e3-sun", { opacity: 0, x: 200 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 11.1);
+      window.__timelines["e3-estrella"] = tl;
+    })();
+  </script>
+</template>

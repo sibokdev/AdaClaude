@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      html, body { margin: 0; width: 1640px; height: 624px; overflow: hidden; background: #0B1026; }
+      #root { position: relative; width: 1640px; height: 624px; overflow: hidden; font-family: "Montserrat", sans-serif; background: radial-gradient(circle at 50% 50%, #1A2350 0%, #0B1026 70%); }
+      #venus { position: absolute; left: 1330px; top: 150px; width: 560px; height: 560px; }
+      #bolt { position: absolute; left: 0; top: 0; width: 1640px; height: 624px; }
+      #row { position: absolute; left: 0; right: 0; top: 120px; display: flex; justify-content: center; align-items: center; gap: 26px; }
+      #icon { width: 230px; height: 230px; }
+      #name { font-weight: 900; font-size: 112px; line-height: .95; letter-spacing: -0.02em; color: #F4F1EA; }
+      #name span { display: block; color: #00E5FF; }
+      #tag { position: absolute; left: 0; right: 0; top: 388px; text-align: center; font-weight: 800; font-size: 40px; color: #F4F1EA; }
+      #tag b { color: #FFD23F; }
+      #days { position: absolute; left: 0; right: 0; top: 462px; display: flex; justify-content: center; gap: 16px; }
+      #days span { font-weight: 900; font-size: 30px; letter-spacing: .1em; color: #0B1026; background: #FFD23F; padding: 10px 22px; border-radius: 12px; }
+      #days span.h { background: transparent; color: #00E5FF; border: 4px solid #00E5FF; padding: 6px 18px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="portada" data-start="0" data-duration="1" data-width="1640" data-height="624" data-no-timeline>
+      <svg id="venus" viewBox="0 0 560 560">
+        <defs><clipPath id="vc"><circle cx="280" cy="280" r="278"/></clipPath></defs>
+        <circle cx="280" cy="280" r="278" fill="#E9A23B"/>
+        <g clip-path="url(#vc)" fill="none" stroke-linecap="round">
+          <path d="M-20 140 C 150 110, 330 190, 600 140" stroke="#FFF1CF" stroke-width="26" opacity=".55"/>
+          <path d="M-20 250 C 160 290, 380 210, 600 260" stroke="#C9752B" stroke-width="34" opacity=".6"/>
+          <path d="M-20 370 C 200 340, 380 410, 600 360" stroke="#FFF1CF" stroke-width="20" opacity=".45"/>
+          <ellipse cx="420" cy="460" rx="340" ry="260" fill="#5A250E" opacity=".3"/>
+        </g>
+      </svg>
+      <svg id="bolt" viewBox="0 0 1640 624">
+        <path d="M 150 -10 L 110 150 L 190 175 L 120 360 L 210 385 L 150 640" fill="none" stroke="#00E5FF" stroke-width="44" opacity=".3" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M 150 -10 L 110 150 L 190 175 L 120 360 L 210 385 L 150 640" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <div id="row">
+        <img id="icon" src="assets/logo.svg" alt="" />
+        <div id="name">DATO<span>CUÁNTICO</span></div>
+      </div>
+      <div id="tag">Ciencia que <b>no sabías</b> que necesitabas saber</div>
+      <div id="days"><span>MAR</span><span>JUE</span><span>SÁB</span><span class="h">@dato_cuantico</span></div>
+    </div>
+  </body>
+</html>

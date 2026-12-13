@@ -1,0 +1,62 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #2A1250 0%, #0B1026 75%); font-family: "Montserrat", sans-serif; }
+    #n4-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .n4-t { position: absolute; left: 120px; right: 192px; top: 310px; text-align: center; font-weight: 900; line-height: 1; }
+    #n4-t1 { font-size: 76px; color: #F4F1EA; }
+    #n4-t2 { font-size: 74px; color: #0B1026; }
+    #n4-t2 span { background: #FF6B1A; padding: 4px 20px 8px; border-radius: 16px; }
+    #n4-t3 { font-size: 74px; color: #0B1026; }
+    #n4-t3 small { display: block; font-size: 52px; color: #F4F1EA; margin-bottom: 16px; }
+    #n4-t3 span { background: #FFD23F; padding: 4px 20px 8px; border-radius: 16px; }
+  </style>
+  <div id="root" data-composition-id="n4-fuego" data-width="1080" data-height="1920">
+    <svg id="n4-art" viewBox="0 0 1080 1920">
+      <g transform="translate(400 640)"><g id="n4-sleigh">
+        <rect x="110" y="0" width="70" height="55" rx="6" fill="#FFD23F"/><rect x="138" y="0" width="14" height="55" fill="#D7263D"/>
+        <path d="M30 40 H230 Q270 40 275 85 V105 H60 Q30 105 30 75 Z" fill="#D7263D"/>
+        <path d="M40 140 H260 Q300 140 296 105" stroke="#FFD23F" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M90 105 V140 M220 105 V140" stroke="#FFD23F" stroke-width="8"/>
+      </g></g>
+      <g id="n4-heat" opacity="0">
+        <path d="M400 740 Q300 700 140 720 Q300 760 400 790 Z" fill="#FF6B1A"/>
+        <path d="M400 760 Q320 740 220 750 Q320 775 400 785 Z" fill="#FFD23F"/>
+      </g>
+      <g id="n4-fire" opacity="0">
+        <circle cx="550" cy="710" r="210" fill="#FF6B1A"/>
+        <circle cx="565" cy="700" r="150" fill="#FFB020"/>
+        <circle cx="575" cy="695" r="90" fill="#FFE27A"/>
+        <path d="M350 760 Q200 740 60 800 Q220 800 360 820 Z" fill="#FF6B1A"/>
+      </g>
+      <g id="n4-stars" fill="#FFD23F">
+        <path d="M300 560 l12 28 28 12 -28 12 -12 28 -12 -28 -28 -12 28 -12 z"/>
+        <path d="M780 600 l9 21 21 9 -21 9 -9 21 -9 -21 -21 -9 21 -9 z"/>
+        <path d="M720 840 l12 28 28 12 -28 12 -12 28 -12 -28 -28 -12 28 -12 z"/>
+        <path d="M350 860 l8 18 18 8 -18 8 -8 18 -8 -18 -18 -8 18 -8 z"/>
+      </g>
+    </svg>
+    <div id="n4-t1" class="n4-t">EL ROCE CON EL AIRE…</div>
+    <div id="n4-t2" class="n4-t"><span>¡BOLA DE FUEGO!</span></div>
+    <div id="n4-t3" class="n4-t"><small>PAPÁ NOEL</small><span>NECESITA MAGIA</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#n4-sleigh", { x: -60 }, { x: 30, duration: 5, ease: "none" }, 0);
+      tl.fromTo("#n4-sleigh", { y: 0 }, { y: -10, duration: 0.08, ease: "none", yoyo: true, repeat: 30 }, 1.4);
+      // "el roce con el aire"
+      tl.fromTo("#n4-t1", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 1.35);
+      tl.fromTo("#n4-heat", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.in" }, 1.6);
+      // "una bola de fuego"
+      tl.to("#n4-t1", { opacity: 0, duration: 0.12 }, 3.75);
+      tl.fromTo("#n4-fire", { opacity: 0, scale: 0.2, svgOrigin: "550 710" }, { opacity: 1, scale: 1, svgOrigin: "550 710", duration: 0.4, ease: "back.out(1.5)" }, 3.85);
+      tl.fromTo("#n4-t2", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 3.9);
+      // "Así que sí... necesita magia"
+      tl.to(["#n4-fire", "#n4-heat", "#n4-t2"], { opacity: 0, duration: 0.3, ease: "power2.in" }, 5.6);
+      tl.fromTo("#n4-stars", { opacity: 0, scale: 0.3, svgOrigin: "550 720" }, { opacity: 1, scale: 1, svgOrigin: "550 720", duration: 0.6, ease: "back.out(1.6)" }, 6.4);
+      tl.fromTo("#n4-t3", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 6.45);
+      tl.fromTo("#n4-t3 span", { scale: 0.7 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 7.95);
+      window.__timelines["n4-fuego"] = tl;
+    })();
+  </script>
+</template>

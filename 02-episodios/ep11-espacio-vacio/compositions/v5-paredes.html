@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0B1026; font-family: "Montserrat", sans-serif; }
+    #v5-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #v5-q { position: absolute; left: 120px; right: 192px; top: 305px; text-align: center; font-weight: 900; font-size: 46px; color: #F4F1EA; white-space: nowrap; }
+    #v5-a { position: absolute; left: 120px; right: 192px; top: 960px; text-align: center; font-weight: 900; font-size: 50px; color: #0B1026; white-space: nowrap; }
+    #v5-a span { background: #FFD23F; padding: 2px 16px; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="v5-paredes" data-width="1080" data-height="1920">
+    <svg id="v5-art" viewBox="0 0 1080 1920">
+      <rect x="600" y="470" width="200" height="440" fill="#FF6B4A"/>
+      <g stroke="#B84A32" stroke-width="5">
+        <line x1="600" y1="580" x2="800" y2="580"/><line x1="600" y1="690" x2="800" y2="690"/><line x1="600" y1="800" x2="800" y2="800"/>
+        <line x1="700" y1="470" x2="700" y2="580"/><line x1="650" y1="580" x2="650" y2="690"/><line x1="750" y1="580" x2="750" y2="690"/><line x1="700" y1="690" x2="700" y2="800"/><line x1="650" y1="800" x2="650" y2="910"/><line x1="750" y1="800" x2="750" y2="910"/>
+      </g>
+      <g transform="translate(330 690)"><g id="v5-hand">
+        <rect x="-150" y="-50" width="190" height="100" rx="40" fill="#F4C9A0"/>
+        <rect x="20" y="-60" width="120" height="30" rx="15" fill="#F4C9A0"/><rect x="20" y="-26" width="135" height="30" rx="15" fill="#F4C9A0"/>
+        <rect x="20" y="8" width="128" height="30" rx="15" fill="#F4C9A0"/><rect x="20" y="42" width="108" height="26" rx="13" fill="#F4C9A0"/>
+      </g></g>
+      <g id="v5-sparks" fill="#00E5FF" opacity="0">
+        <circle cx="560" cy="640" r="12"/><circle cx="560" cy="700" r="12"/><circle cx="560" cy="760" r="12"/>
+        <circle cx="580" cy="610" r="10"/><circle cx="580" cy="670" r="10"/><circle cx="580" cy="730" r="10"/>
+        <text x="520" y="600" font-size="44" font-weight="900" fill="#00E5FF" font-family="Montserrat">−</text>
+        <text x="575" y="590" font-size="44" font-weight="900" fill="#00E5FF" font-family="Montserrat">−</text>
+      </g>
+    </svg>
+    <div id="v5-q">¿POR QUÉ NO ATRAVIESAS?</div>
+    <div id="v5-a"><span>LOS ELECTRONES SE REPELEN</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#v5-q", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 0.15);
+      // hand approaches the wall, "paredes"
+      tl.fromTo("#v5-hand", { x: -120 }, { x: 70, duration: 1.6, ease: "power2.in" }, 0.9);
+      // bounce on "Porque"
+      tl.to("#v5-hand", { x: 20, duration: 0.35, ease: "power2.out" }, 2.5);
+      tl.set("#v5-sparks", { opacity: 1 }, 2.5);
+      tl.fromTo("#v5-sparks", { scale: 0.6, svgOrigin: "570 690" }, { scale: 1.2, svgOrigin: "570 690", duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, 2.5);
+      // "se repelen"
+      tl.fromTo("#v5-a", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 3.35);
+      window.__timelines["v5-paredes"] = tl;
+    })();
+  </script>
+</template>

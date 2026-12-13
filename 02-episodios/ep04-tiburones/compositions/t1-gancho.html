@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #0F4C8A 0%, #0B2A5A 55%, #0B1026 100%); font-family: "Montserrat", sans-serif; }
+    #t1-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .t1-line { position: absolute; left: 120px; right: 192px; text-align: center; font-weight: 900; line-height: 1; color: #F4F1EA; letter-spacing: -0.02em; }
+    #t1-l1 { top: 320px; font-size: 110px; color: #00E5FF; }
+    #t1-l2 { top: 440px; font-size: 64px; }
+    #t1-l3 { top: 525px; font-size: 96px; }
+    #t1-l3 span { background: #FFD23F; color: #0B1026; padding: 0 18px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="t1-gancho" data-width="1080" data-height="1920">
+    <svg id="t1-art" viewBox="0 0 1080 1920">
+      <g fill="#F4F1EA" opacity=".12"><circle cx="160" cy="1500" r="10"/><circle cx="200" cy="1420" r="6"/><circle cx="880" cy="760" r="8"/><circle cx="920" cy="690" r="5"/></g>
+      <g transform="translate(640 690)"><g id="t1-tree">
+        <rect x="-16" y="40" width="32" height="120" rx="8" fill="#8A5A2B"/>
+        <circle cx="0" cy="10" r="70" fill="#3DBE6B"/><circle cx="-55" cy="45" r="48" fill="#34A85D"/><circle cx="55" cy="45" r="48" fill="#34A85D"/>
+      </g></g>
+      <g transform="translate(230 760)"><g id="t1-shark">
+        <path d="M400 88 Q370 62 300 55 L250 50 L215 0 L205 50 Q130 55 60 78 L5 25 L30 88 L5 150 L60 100 Q120 118 190 120 L215 150 L235 120 Q330 118 400 88 Z" fill="#9FB8D6"/>
+        <path d="M400 88 Q330 118 235 120 L215 150 L190 120 Q120 118 60 100 L60 92 Q200 100 400 88 Z" fill="#E8F0F8"/>
+        <circle cx="352" cy="76" r="6" fill="#0B1026"/>
+        <path d="M290 70 Q284 85 290 100 M275 72 Q269 87 275 102 M260 74 Q254 89 260 104" stroke="#5E7FA6" stroke-width="5" fill="none" stroke-linecap="round"/>
+      </g></g>
+    </svg>
+    <div id="t1-l1" class="t1-line">TIBURONES</div>
+    <div id="t1-l2" class="t1-line">MÁS ANTIGUOS QUE</div>
+    <div id="t1-l3" class="t1-line"><span>LOS ÁRBOLES</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#t1-shark", { x: -40 }, { x: 60, duration: 3.5, ease: "none" }, 0);
+      tl.fromTo("#t1-shark", { y: 0 }, { y: -18, duration: 1.75, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+      // "más antiguos que"
+      tl.fromTo("#t1-l2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }, 1.3);
+      // "los árboles"
+      tl.fromTo("#t1-l3", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.7)" }, 2.5);
+      tl.fromTo("#t1-tree", { scale: 0, svgOrigin: "0 160" }, { scale: 1, svgOrigin: "0 160", duration: 0.4, ease: "back.out(1.6)" }, 2.55);
+      window.__timelines["t1-gancho"] = tl;
+    })();
+  </script>
+</template>

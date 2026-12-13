@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #141A44; font-family: "Montserrat", sans-serif; }
+    #e4-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .e4-t { position: absolute; left: 120px; right: 192px; top: 310px; text-align: center; font-weight: 900; font-size: 70px; line-height: 1.05; color: #F4F1EA; }
+    #e4-t2 span { color: #00E5FF; }
+    #e4-t3 span { background: #FFD23F; color: #0B1026; padding: 0 16px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="e4-atomos" data-width="1080" data-height="1920">
+    <svg id="e4-art" viewBox="0 0 1080 1920">
+      <g id="e4-atoms" fill="none" stroke="#00E5FF" stroke-width="5">
+        <g><ellipse cx="270" cy="760" rx="110" ry="40"/><ellipse cx="270" cy="760" rx="110" ry="40" transform="rotate(60 270 760)"/><ellipse cx="270" cy="760" rx="110" ry="40" transform="rotate(-60 270 760)"/><circle cx="270" cy="760" r="12" fill="#FF6B4A" stroke="none"/></g>
+        <g><ellipse cx="540" cy="760" rx="110" ry="40"/><ellipse cx="540" cy="760" rx="110" ry="40" transform="rotate(60 540 760)"/><ellipse cx="540" cy="760" rx="110" ry="40" transform="rotate(-60 540 760)"/><circle cx="540" cy="760" r="12" fill="#FF6B4A" stroke="none"/></g>
+        <g><ellipse cx="810" cy="760" rx="110" ry="40"/><ellipse cx="810" cy="760" rx="110" ry="40" transform="rotate(60 810 760)"/><ellipse cx="810" cy="760" rx="110" ry="40" transform="rotate(-60 810 760)"/><circle cx="810" cy="760" r="12" fill="#FF6B4A" stroke="none"/></g>
+      </g>
+      <g id="e4-ball"></g>
+    </svg>
+    <div id="e4-t1" class="e4-t">LOS ÁTOMOS SE COMPRIMEN</div>
+    <div id="e4-t2" class="e4-t">SOLO QUEDAN <span>NEUTRONES</span></div>
+    <div id="e4-t3" class="e4-t">LO MÁS DENSO DEL <span>UNIVERSO</span></div>
+  </div>
+  <script>
+    (function () {
+      const g = document.getElementById("e4-ball");
+      for (let r = 0; r < 6; r++) for (let c = 0; c < 7; c++) {
+        const x = 330 + c * 70 + (r % 2) * 35, y = 590 + r * 62;
+        g.insertAdjacentHTML("beforeend", `<circle cx="${x}" cy="${y}" r="34" fill="#8A93B8" stroke="#0B1026" stroke-width="4"/><circle cx="${x - 10}" cy="${y - 10}" r="9" fill="#C9CEE6"/>`);
+      }
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#e4-t1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 0.2);
+      tl.fromTo("#e4-atoms", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.1);
+      // "se comprimen tanto"
+      tl.to("#e4-atoms", { scaleX: 0.25, scaleY: 0.6, svgOrigin: "540 760", duration: 1.2, ease: "power3.in" }, 0.95);
+      tl.to("#e4-atoms", { opacity: 0, duration: 0.2 }, 2.1);
+      // "que solo quedan neutrones, pegados unos a otros"
+      tl.to("#e4-t1", { opacity: 0, duration: 0.12 }, 2.2);
+      tl.fromTo("#e4-t2", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.7)" }, 2.6);
+      tl.fromTo("#e4-ball", { scale: 1.8, opacity: 0, svgOrigin: "560 745" }, { scale: 1, opacity: 1, svgOrigin: "560 745", duration: 1.4, ease: "power3.out" }, 2.25);
+      // "Es lo más denso que podemos observar en el universo"
+      tl.to("#e4-t2", { opacity: 0, duration: 0.12 }, 5.95);
+      tl.fromTo("#e4-t3", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.7)" }, 6.05);
+      tl.to("#e4-ball", { scale: 0.92, svgOrigin: "560 745", duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 5 }, 6.1);
+      window.__timelines["e4-atomos"] = tl;
+    })();
+  </script>
+</template>

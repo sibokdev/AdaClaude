@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "historyId": "c3dffcaa-0ca4-42bb-826b-3c5cbab44dcc",
+  "currentRevision": "0c3b52b9-8c20-49be-a9e8-7c4b32322e03",
+  "pendingChanges": false,
+  "files": {
+    "assets/logo.svg": {
+      "hash": "ed0d52e682626d4ccaff2f42c526e79a9040c30a69d2d11440f72e4a7e55675c",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\c3dffcaa-0ca4-42bb-826b-3c5cbab44dcc\\blobs\\ed\\ed0d52e682626d4ccaff2f42c526e79a9040c30a69d2d11440f72e4a7e55675c"
+    },
+    "index.html": {
+      "hash": "355836f497e800cf231a2d97cfeabeba53a5861d86aa4383e3e0643c830d5bc3",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\c3dffcaa-0ca4-42bb-826b-3c5cbab44dcc\\blobs\\35\\355836f497e800cf231a2d97cfeabeba53a5861d86aa4383e3e0643c830d5bc3"
+    }
+  },
+  "revisions": {
+    "0c3b52b9-8c20-49be-a9e8-7c4b32322e03": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797106066551,
+      "endedAt": 1797106066553,
+      "files": {
+        "assets/logo.svg": {
+          "before": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\c3dffcaa-0ca4-42bb-826b-3c5cbab44dcc\\blobs\\33\\339c2ad13f2c65e27dff70e49eb282fcc7cc185f0be58b2e34495e1700197cfe",
+          "after": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\c3dffcaa-0ca4-42bb-826b-3c5cbab44dcc\\blobs\\ed\\ed0d52e682626d4ccaff2f42c526e79a9040c30a69d2d11440f72e4a7e55675c"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "0c3b52b9-8c20-49be-a9e8-7c4b32322e03",
+      "id": "1384ca6d-d0d2-413b-b462-9ab6ee70cd34-1"
+    },
+    "revisions": {
+      "0c3b52b9-8c20-49be-a9e8-7c4b32322e03": [
+        {
+          "scope": "full",
+          "id": "1384ca6d-d0d2-413b-b462-9ab6ee70cd34-0",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\marca\\portada\\.hyperframes\\artifacts\\snapshots\\8b36ed40-d725-4c29-8ea3-5f84221d3725\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1640,
+            "height": 624,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797106069880,
+          "contentHash": "e9318a1d9796c698917231f8dbf678b0ceb7fbec0dd7a01c17db8282ce52396c",
+          "revision": "0c3b52b9-8c20-49be-a9e8-7c4b32322e03",
+          "inputFingerprint": "c7c4e897e408d3bcf69ca84a4f51b4bd27fca83179e922ab41e59364414ce58d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "1384ca6d-d0d2-413b-b462-9ab6ee70cd34-1",
+          "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\marca\\portada\\.hyperframes\\artifacts\\snapshots\\8b36ed40-d725-4c29-8ea3-5f84221d3725\\frame-01-at-0.95s.png",
+          "time": 0.95,
+          "metadata": {
+            "width": 1640,
+            "height": 624,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797106069880,
+          "contentHash": "e9318a1d9796c698917231f8dbf678b0ceb7fbec0dd7a01c17db8282ce52396c",
+          "revision": "0c3b52b9-8c20-49be-a9e8-7c4b32322e03",
+          "inputFingerprint": "c7c4e897e408d3bcf69ca84a4f51b4bd27fca83179e922ab41e59364414ce58d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "d639c7b3-6fd4-421c-990d-58c868d2bf32-0",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\marca\\portada\\.hyperframes\\artifacts\\snapshots\\a38ae41e-fef0-4edb-907e-8561dc2f18d5\\frame-00-at-0s.png",
+        "time": 0,
+        "metadata": {
+          "width": 1640,
+          "height": 624,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797106050980,
+        "contentHash": "bb1449f0d3bd4ee25300a73b74cca4ae9073746fca41bd5e05fc150862502f26",
+        "revision": null,
+        "inputFingerprint": "c47c17e180e3578e4c04fe918f575e54e66a57bf89f1eaa19c83a9cdc9fbe6d5",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "d639c7b3-6fd4-421c-990d-58c868d2bf32-1",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\marca\\portada\\.hyperframes\\artifacts\\snapshots\\a38ae41e-fef0-4edb-907e-8561dc2f18d5\\frame-01-at-0.95s.png",
+        "time": 0.95,
+        "metadata": {
+          "width": 1640,
+          "height": 624,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797106050980,
+        "contentHash": "bb1449f0d3bd4ee25300a73b74cca4ae9073746fca41bd5e05fc150862502f26",
+        "revision": null,
+        "inputFingerprint": "c47c17e180e3578e4c04fe918f575e54e66a57bf89f1eaa19c83a9cdc9fbe6d5",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}

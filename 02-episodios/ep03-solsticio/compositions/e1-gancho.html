@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #141A44; font-family: "Montserrat", sans-serif; }
+    #e1-bg { position: absolute; inset: 0; background: radial-gradient(circle at 50% 0%, #3A2F6E 0%, #141A44 55%, #0E1236 100%); }
+    #e1-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+    #e1-kicker { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 800; font-size: 46px; letter-spacing: .16em; color: #F4F1EA; }
+    #e1-head { position: absolute; left: 120px; right: 192px; top: 360px; text-align: center; font-weight: 900; font-size: 96px; line-height: 1; letter-spacing: -0.02em; color: #F4F1EA; }
+    #e1-head .acc { color: #0B1026; background: #FFD23F; padding: 0 16px; border-radius: 14px; }
+    #e1-cold { position: absolute; left: 120px; right: 192px; top: 520px; text-align: center; white-space: nowrap; font-weight: 900; font-size: 70px; line-height: 1; color: #0B1026; }
+    #e1-cold span { background: #9FE8FF; padding: 0 18px; border-radius: 14px; }
+    .e1-lab { position: absolute; font-weight: 800; font-size: 38px; letter-spacing: .06em; color: #F4F1EA; }
+    .e1-lab b { color: #FFD23F; font-weight: 900; }
+  </style>
+  <div id="root" data-composition-id="e1-gancho" data-width="1080" data-height="1920">
+    <div id="e1-bg"></div>
+    <svg id="e1-art" viewBox="0 0 1080 1920">
+      <defs>
+        <radialGradient id="e1-sun" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#FFF6C9"/><stop offset=".6" stop-color="#FFD23F"/><stop offset="1" stop-color="#FF9F1C"/>
+        </radialGradient>
+        <clipPath id="e1-ec"><circle cx="380" cy="820" r="150"/></clipPath>
+      </defs>
+      <!-- the Sun, cropped at the top -->
+      <circle cx="540" cy="-330" r="560" fill="url(#e1-sun)"/>
+      <!-- distance lines -->
+      <line x1="380" y1="580" x2="380" y2="660" stroke="#FFD23F" stroke-width="6" stroke-dasharray="14 14"/>
+      <line x1="800" y1="580" x2="800" y2="1060" stroke="#F4F1EA" stroke-width="6" stroke-dasharray="14 14" opacity=".5"/>
+      <!-- Earth in December: closer -->
+      <g id="e1-earth">
+        <circle cx="380" cy="820" r="150" fill="#1BA3C6"/>
+        <g clip-path="url(#e1-ec)" fill="#3DBE6B">
+          <path d="M 270 720 C 320 690, 380 700, 400 740 C 420 790, 350 800, 330 850 C 300 880, 250 840, 260 790 Z"/>
+          <path d="M 420 820 C 470 800, 520 830, 510 880 C 500 930, 440 950, 420 910 Z"/>
+        </g>
+        <path id="e1-snow" d="M 230 820 A 150 150 0 0 1 530 820 Z" fill="#E6F9FF" opacity="0"/>
+      </g>
+      <!-- Earth in July: farther, faded -->
+      <circle cx="800" cy="1100" r="110" fill="none" stroke="#F4F1EA" stroke-width="6" stroke-dasharray="12 12" opacity=".55"/>
+    </svg>
+    <div class="e1-lab" style="left:560px;top:690px;width:220px;text-align:left">DIC<br><b>147 M km</b></div>
+    <div class="e1-lab" style="left:560px;top:1050px;width:110px;text-align:right;opacity:.75">JUL<br><b style="color:#F4F1EA">152</b></div>
+    <div id="e1-kicker">EN DICIEMBRE</div>
+    <div id="e1-head">MÁS <span class="acc">CERCA</span> DEL SOL</div>
+    <div id="e1-cold"><span>¿Y HACE FRÍO?</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // hold the thumbnail, then a slow push toward the near Earth
+      tl.fromTo("#e1-art", { scale: 1, transformOrigin: "380px 820px" }, { scale: 1.05, duration: 6.9, ease: "power1.inOut" }, 0);
+      // "en medio planeta hace frío": the northern half frosts over
+      tl.fromTo("#e1-snow", { opacity: 0 }, { opacity: 0.85, duration: 0.5, ease: "power2.out" }, 4.9);
+      tl.fromTo("#e1-head", { y: 0 }, { y: -60, duration: 0.35, ease: "power3.inOut" }, 4.8);
+      tl.fromTo("#e1-kicker", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "power2.in" }, 4.8);
+      tl.fromTo("#e1-cold", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 5.9);
+      window.__timelines["e1-gancho"] = tl;
+    })();
+  </script>
+</template>

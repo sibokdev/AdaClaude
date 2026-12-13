@@ -1,0 +1,7 @@
+· tts: gemini · voice Alnilam · 2 line(s)
+  voice narracion: assets/voice/narracion.wav (36.32s, 90 words)
+  voice gancho-b: assets/voice/gancho-b.wav (4.52s, 10 words)
+✓ audio engine → C:\Users\alfre\OneDrive\Escritorio\Ada Claude\02-episodios\ep05-papa-noel\audio_meta.json
+  tts: gemini  ·  heygen credential: yes  ·  ran: tts
+  voices: 2  ·  bgm: none  ·  sfx: 0
+  total voice duration: 40.84s

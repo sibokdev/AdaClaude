@@ -1,0 +1,271 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "negative_z_index",
+        "severity": "warning",
+        "message": "`z-index: -1` paints the element behind its nearest stacking context's own content. With no stacking-context ancestor that context is the composition root itself, so an opaque background there hides it entirely: in the DOM, laid out, and absent from the picture. A transparent root leaves it visible. Siblings at `z-index: 0` or above are unaffected.",
+        "selector": ".cap-bg",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep11-espacio-vacio\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Give the element's parent a stacking context - `isolation: isolate` is the cheapest, and `transform`, `filter`, `opacity` below 1, `contain: paint` and `will-change` all work too. The negative-z child then paints above that parent's background and renders normally. Or express paint order through DOM order - an earlier sibling paints behind a later one - and raise the elements that should sit in front rather than lowering this one."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 2,
+    "findings": [
+      {
+        "selector": "#v2-n",
+        "dataAttributes": {},
+        "sourceFile": "compositions/v2-atomo.html",
+        "bbox": {
+          "x": 574,
+          "y": 828,
+          "width": 391.72,
+          "height": 47
+        },
+        "time": 5.8,
+        "rect": {
+          "left": 574,
+          "top": 828,
+          "right": 965.72,
+          "bottom": 875,
+          "width": 391.72,
+          "height": 47
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "NÚCLEO DIMINUTO",
+        "message": "<div> \"NÚCLEO DIMINUTO\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.8,
+        "lastSeen": 9.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.8,
+          9.667
+        ]
+      },
+      {
+        "selector": "#v4-n",
+        "dataAttributes": {},
+        "sourceFile": "compositions/v4-terron.html",
+        "bbox": {
+          "x": 120,
+          "y": 305,
+          "width": 815.41,
+          "height": 112
+        },
+        "time": 21.267,
+        "rect": {
+          "left": 120,
+          "top": 305,
+          "right": 935.41,
+          "bottom": 417,
+          "width": 815.41,
+          "height": 112
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "8.000 MILLONES",
+        "message": "<div> \"8.000 MILLONES\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.267,
+        "lastSeen": 21.267,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 29,
+        "selector": "#s6-planet",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 636.92,
+          "top": 1346.92,
+          "right": 1585.73,
+          "bottom": 2295.73,
+          "width": 948.82,
+          "height": 948.82
+        },
+        "containerSelector": "#s6-pregunta > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 505.73,
+          "bottom": 375.73
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6-pregunta.html",
+        "bbox": {
+          "x": 636.92,
+          "y": 1346.92,
+          "width": 948.82,
+          "height": 948.82
+        },
+        "firstSeen": 29,
+        "lastSeen": 29,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 29,
+        "selector": "#s6-planet",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 636.92,
+          "top": 1346.92,
+          "right": 1585.73,
+          "bottom": 2295.73,
+          "width": 948.82,
+          "height": 948.82
+        },
+        "containerSelector": "#s6-pregunta > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6-pregunta.html",
+        "bbox": {
+          "x": 636.92,
+          "y": 1346.92,
+          "width": 948.82,
+          "height": 948.82
+        },
+        "firstSeen": 29,
+        "lastSeen": 29,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29
+        ]
+      }
+    ],
+    "duration": 34.8,
+    "samples": [
+      1.933,
+      5.8,
+      9.667,
+      13.533,
+      17.4,
+      21.267,
+      25.133,
+      29,
+      32.867,
+      34.767
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.933,
+      9.667,
+      17.4,
+      25.133,
+      32.867
+    ],
+    "checked": 22,
+    "passed": 22
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 279
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -1,0 +1,94 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0B1026; font-family: "Montserrat", sans-serif; }
+    #s1-space { position: absolute; inset: 0; background: radial-gradient(circle at 50% 120%, #1D2A66 0%, #0B1026 60%); }
+    .s1-star { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: #F4F1EA; opacity: .55; }
+    #s1-venus { position: absolute; left: 90px; top: 520px; width: 900px; height: 900px; }
+    #s1-world { position: absolute; inset: 0; clip-path: circle(150% at 540px 1060px); }
+    #s1-sky { position: absolute; inset: 0; background: linear-gradient(180deg, #F2B54A 0%, #E9A23B 35%, #C76A26 70%, #B8561F 100%); }
+    #s1-haze { position: absolute; left: -100px; right: -100px; top: 380px; height: 260px; background: #FFD9A0; opacity: .35; border-radius: 50%; }
+    #s1-ground { position: absolute; left: 0; right: 0; top: 1250px; bottom: 0; background: #7A3415; }
+    #s1-ridge { position: absolute; left: 0; top: 1150px; width: 1080px; height: 140px; }
+    #s1-cake { position: absolute; left: 240px; top: 760px; width: 600px; height: 560px; }
+    #s1-kicker { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 800; font-size: 44px; letter-spacing: .18em; color: #0B1026; }
+    #s1-head { position: absolute; left: 120px; right: 192px; top: 360px; text-align: center; font-weight: 900; font-size: 96px; line-height: 1; letter-spacing: -0.02em; color: #0B1026; }
+    #s1-head .acc { color: #F4F1EA; background: #0B1026; padding: 0 18px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="s1-cumple" data-width="1080" data-height="1920">
+    <div id="s1-space">
+      <div class="s1-star" style="left:120px;top:340px"></div>
+      <div class="s1-star" style="left:860px;top:300px"></div>
+      <div class="s1-star" style="left:960px;top:620px"></div>
+      <div class="s1-star" style="left:70px;top:900px"></div>
+      <div class="s1-star" style="left:700px;top:180px"></div>
+      <div class="s1-star" style="left:300px;top:1600px"></div>
+      <div class="s1-star" style="left:980px;top:1500px"></div>
+    </div>
+    <svg id="s1-venus" viewBox="0 0 900 900">
+      <defs>
+        <radialGradient id="s1-vg" cx="38%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#FFE0A3"/><stop offset=".45" stop-color="#E9A23B"/><stop offset="1" stop-color="#8E3F16"/>
+        </radialGradient>
+        <clipPath id="s1-vclip"><circle cx="450" cy="450" r="440"/></clipPath>
+      </defs>
+      <circle cx="450" cy="450" r="440" fill="url(#s1-vg)"/>
+      <g clip-path="url(#s1-vclip)" fill="none" stroke-linecap="round">
+        <path d="M-50 260 C 200 200, 500 320, 950 240" stroke="#FFF1CF" stroke-width="34" opacity=".55"/>
+        <path d="M-50 420 C 250 470, 600 360, 950 430" stroke="#C9752B" stroke-width="46" opacity=".6"/>
+        <path d="M-50 600 C 300 560, 600 660, 950 590" stroke="#FFF1CF" stroke-width="26" opacity=".45"/>
+        <path d="M-50 740 C 250 780, 650 700, 950 760" stroke="#A4501C" stroke-width="40" opacity=".55"/>
+        <circle cx="620" cy="620" r="440" fill="#5A250E" opacity=".28" transform="translate(140 120)"/>
+      </g>
+    </svg>
+    <div id="s1-world">
+      <div id="s1-sky"></div>
+      <div id="s1-haze"></div>
+      <svg id="s1-ridge" viewBox="0 0 1080 140" preserveAspectRatio="none">
+        <path d="M0 140 L0 70 L120 40 L230 85 L360 30 L480 90 L620 50 L760 95 L880 35 L1000 75 L1080 55 L1080 140 Z" fill="#5A250E"/>
+      </svg>
+      <div id="s1-ground"></div>
+      <svg id="s1-cake" viewBox="0 0 600 560">
+        <ellipse cx="300" cy="520" rx="290" ry="34" fill="#000" opacity=".25"/>
+        <ellipse cx="300" cy="500" rx="280" ry="38" fill="#F4F1EA"/>
+        <rect x="70" y="300" width="460" height="200" rx="26" fill="#FFE7C2"/>
+        <path d="M70 326 Q70 300 96 300 L504 300 Q530 300 530 326 L530 350 Q505 380 480 350 Q455 395 425 350 Q395 385 365 350 Q335 400 300 350 Q265 385 235 350 Q205 395 175 350 Q145 380 120 350 Q95 390 70 350 Z" fill="#F48FB1"/>
+        <rect x="150" y="170" width="300" height="140" rx="22" fill="#FFE7C2"/>
+        <path d="M150 192 Q150 170 172 170 L428 170 Q450 170 450 192 L450 210 Q430 240 410 210 Q385 250 360 210 Q330 245 300 210 Q270 250 240 210 Q215 240 190 210 Q170 245 150 210 Z" fill="#F48FB1"/>
+        <g id="s1-candles">
+          <rect x="196" y="92" width="18" height="80" rx="6" fill="#00E5FF"/>
+          <rect x="246" y="92" width="18" height="80" rx="6" fill="#F4F1EA"/>
+          <rect x="291" y="92" width="18" height="80" rx="6" fill="#00E5FF"/>
+          <rect x="336" y="92" width="18" height="80" rx="6" fill="#F4F1EA"/>
+          <rect x="386" y="92" width="18" height="80" rx="6" fill="#00E5FF"/>
+        </g>
+        <g id="s1-flames" fill="#FFD23F">
+          <path class="s1-fl" d="M205 40 C 220 62, 218 84, 205 88 C 192 84, 190 62, 205 40 Z"/>
+          <path class="s1-fl" d="M255 40 C 270 62, 268 84, 255 88 C 242 84, 240 62, 255 40 Z"/>
+          <path class="s1-fl" d="M300 40 C 315 62, 313 84, 300 88 C 287 84, 285 62, 300 40 Z"/>
+          <path class="s1-fl" d="M345 40 C 360 62, 358 84, 345 88 C 332 84, 330 62, 345 40 Z"/>
+          <path class="s1-fl" d="M395 40 C 410 62, 408 84, 395 88 C 382 84, 380 62, 395 40 Z"/>
+        </g>
+      </svg>
+      <div id="s1-kicker">EN VENUS</div>
+      <div id="s1-head">UN DÍA DURA <span class="acc">MÁS</span> QUE UN AÑO</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // flames: deterministic flicker
+      document.querySelectorAll("#s1-flames .s1-fl").forEach((el, i) => {
+        tl.fromTo(el, { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 0.82, duration: 0.18 + i * 0.03, ease: "sine.inOut", yoyo: true, repeat: 15 }, 0);
+      });
+      // camera: slow push on the cake while the hook is read
+      tl.fromTo("#s1-cake", { scale: 1, transformOrigin: "50% 100%" }, { scale: 1.06, duration: 3.5, ease: "power1.inOut" }, 0);
+      // 3.6 "En Venus": the cake world closes into a circle that lands on the globe
+      tl.fromTo("#s1-world", { clipPath: "circle(150% at 540px 1060px)" }, { clipPath: "circle(60px at 540px 1060px)", duration: 1.3, ease: "expo.inOut" }, 3.4);
+      tl.to("#s1-world", { opacity: 0, duration: 0.25, ease: "power2.in" }, 4.8);
+      tl.fromTo("#s1-venus", { scale: 1.25, transformOrigin: "50% 50%" }, { scale: 1, duration: 1.6, ease: "expo.out" }, 3.75);
+      // hold, then slow drift of the globe until the cut
+      tl.fromTo("#s1-venus", { rotation: 0 }, { rotation: -4, duration: 1.3, ease: "none" }, 4.1);
+      window.__timelines["s1-cumple"] = tl;
+    })();
+  </script>
+</template>

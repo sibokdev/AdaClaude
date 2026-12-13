@@ -1,0 +1,6 @@
+{
+ "scenes": [["b1-gancho",0,5.6],["b2-potasio",5.6,5.7],["b3-dosis",11.3,7.5],["b4-cuerpo",18.8,6.9],["s6-pregunta",25.7,3.8],["s7-outro",29.5,3.5]],
+ "fixes": {"Mito": "¿Mito", "realidad.": "realidad?"},
+ "sfx": [["impact",3.0],["impact",4.7],["pop",6.2],["pop",7.5],["pop",8.6],["pop",11.8],["pop2",13.1],["pop",15.6],["whoosh",17.0],["pop",19.2],["swish",19.6],["swish",21.1],["pop",23.4],["sparkle",24.8],["pop",28.08]],
+ "s6": {"bg":"#FFD23F","l1":"¿QUÉ MITO","l2":"REVISAMOS?","bubble":2.38,"planet":["#2A1F5C","#3DDC84"]}
+}

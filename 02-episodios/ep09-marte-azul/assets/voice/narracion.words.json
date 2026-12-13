@@ -1,0 +1,367 @@
+[
+ {
+  "text": "En",
+  "start": 0,
+  "end": 0.24
+ },
+ {
+  "text": "Marte,",
+  "start": 0.24,
+  "end": 0.8
+ },
+ {
+  "text": "el",
+  "start": 0.8,
+  "end": 0.96
+ },
+ {
+  "text": "cielo",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "text": "es",
+  "start": 1.28,
+  "end": 1.36
+ },
+ {
+  "text": "rojizo",
+  "start": 1.36,
+  "end": 2.16
+ },
+ {
+  "text": "de",
+  "start": 2.16,
+  "end": 2.32
+ },
+ {
+  "text": "día",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "text": "y",
+  "start": 2.64,
+  "end": 2.8
+ },
+ {
+  "text": "los",
+  "start": 2.8,
+  "end": 2.96
+ },
+ {
+  "text": "atardeceres",
+  "start": 2.96,
+  "end": 3.92
+ },
+ {
+  "text": "son",
+  "start": 3.92,
+  "end": 4.24
+ },
+ {
+  "text": "azules.",
+  "start": 4.24,
+  "end": 5.12
+ },
+ {
+  "text": "En",
+  "start": 5.12,
+  "end": 5.28
+ },
+ {
+  "text": "la",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "text": "Tierra",
+  "start": 5.44,
+  "end": 5.84
+ },
+ {
+  "text": "pasa",
+  "start": 5.84,
+  "end": 6.08
+ },
+ {
+  "text": "al",
+  "start": 6.08,
+  "end": 6.16
+ },
+ {
+  "text": "revés.",
+  "start": 6.24,
+  "end": 6.8
+ },
+ {
+  "text": "El",
+  "start": 6.8,
+  "end": 7.04
+ },
+ {
+  "text": "aire",
+  "start": 7.04,
+  "end": 7.36
+ },
+ {
+  "text": "dispersa",
+  "start": 7.36,
+  "end": 8
+ },
+ {
+  "text": "la",
+  "start": 8,
+  "end": 8.08
+ },
+ {
+  "text": "luz",
+  "start": 8.08,
+  "end": 8.32
+ },
+ {
+  "text": "azul",
+  "start": 8.32,
+  "end": 8.64
+ },
+ {
+  "text": "y",
+  "start": 8.64,
+  "end": 8.72
+ },
+ {
+  "text": "el",
+  "start": 8.72,
+  "end": 8.88
+ },
+ {
+  "text": "atardecer",
+  "start": 8.88,
+  "end": 9.6
+ },
+ {
+  "text": "se",
+  "start": 9.6,
+  "end": 9.76
+ },
+ {
+  "text": "ve",
+  "start": 9.76,
+  "end": 9.92
+ },
+ {
+  "text": "rojo.",
+  "start": 9.92,
+  "end": 10.56
+ },
+ {
+  "text": "Pero",
+  "start": 10.56,
+  "end": 10.8
+ },
+ {
+  "text": "en",
+  "start": 10.8,
+  "end": 10.96
+ },
+ {
+  "text": "Marte,",
+  "start": 10.96,
+  "end": 11.52
+ },
+ {
+  "text": "el",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "text": "polvo",
+  "start": 11.76,
+  "end": 12.16
+ },
+ {
+  "text": "es",
+  "start": 12.16,
+  "end": 12.32
+ },
+ {
+  "text": "tan",
+  "start": 12.32,
+  "end": 12.56
+ },
+ {
+  "text": "fino",
+  "start": 12.56,
+  "end": 12.96
+ },
+ {
+  "text": "que",
+  "start": 13.04,
+  "end": 13.28
+ },
+ {
+  "text": "deja",
+  "start": 13.28,
+  "end": 13.6
+ },
+ {
+  "text": "pasar",
+  "start": 13.6,
+  "end": 13.92
+ },
+ {
+  "text": "la",
+  "start": 13.92,
+  "end": 14
+ },
+ {
+  "text": "luz",
+  "start": 14,
+  "end": 14.32
+ },
+ {
+  "text": "azul",
+  "start": 14.32,
+  "end": 14.72
+ },
+ {
+  "text": "mejor",
+  "start": 14.72,
+  "end": 14.96
+ },
+ {
+  "text": "que",
+  "start": 14.96,
+  "end": 15.12
+ },
+ {
+  "text": "la",
+  "start": 15.12,
+  "end": 15.28
+ },
+ {
+  "text": "roja,",
+  "start": 15.28,
+  "end": 15.84
+ },
+ {
+  "text": "y",
+  "start": 15.84,
+  "end": 16
+ },
+ {
+  "text": "la",
+  "start": 16,
+  "end": 16.24
+ },
+ {
+  "text": "concentra",
+  "start": 16.24,
+  "end": 16.8
+ },
+ {
+  "text": "alrededor",
+  "start": 16.8,
+  "end": 17.28
+ },
+ {
+  "text": "del",
+  "start": 17.28,
+  "end": 17.44
+ },
+ {
+  "text": "Sol.",
+  "start": 17.44,
+  "end": 17.84
+ },
+ {
+  "text": "El",
+  "start": 18.08,
+  "end": 18.24
+ },
+ {
+  "text": "rover",
+  "start": 18.24,
+  "end": 18.64
+ },
+ {
+  "text": "Curiosity",
+  "start": 18.8,
+  "end": 19.44
+ },
+ {
+  "text": "lo",
+  "start": 19.44,
+  "end": 19.6
+ },
+ {
+  "text": "fotografió",
+  "start": 19.6,
+  "end": 20.24
+ },
+ {
+  "text": "en",
+  "start": 20.24,
+  "end": 20.4
+ },
+ {
+  "text": "2015.",
+  "start": 20.4,
+  "end": 21.52
+ },
+ {
+  "text": "¿Te",
+  "start": 21.52,
+  "end": 21.76
+ },
+ {
+  "text": "imaginas",
+  "start": 21.84,
+  "end": 22.24
+ },
+ {
+  "text": "ver",
+  "start": 22.32,
+  "end": 22.48
+ },
+ {
+  "text": "un",
+  "start": 22.48,
+  "end": 22.64
+ },
+ {
+  "text": "atardecer",
+  "start": 22.64,
+  "end": 23.2
+ },
+ {
+  "text": "azul?",
+  "start": 23.2,
+  "end": 23.76
+ },
+ {
+  "text": "Te",
+  "start": 23.76,
+  "end": 23.92
+ },
+ {
+  "text": "leo",
+  "start": 23.92,
+  "end": 24.24
+ },
+ {
+  "text": "en",
+  "start": 24.24,
+  "end": 24.32
+ },
+ {
+  "text": "los",
+  "start": 24.32,
+  "end": 24.4
+ },
+ {
+  "text": "comentarios.",
+  "start": 24.4,
+  "end": 24.88
+ }
+]

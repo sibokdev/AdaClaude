@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #0E6E8C 0%, #0B3A5E 60%, #0B1026 100%); font-family: "Montserrat", sans-serif; }
+    #p1-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .p1-line { position: absolute; left: 120px; right: 192px; text-align: center; font-weight: 900; line-height: 1; color: #F4F1EA; letter-spacing: -0.02em; }
+    #p1-l1 { top: 305px; font-size: 56px; }
+    #p1-l2 { top: 375px; font-size: 86px; white-space: nowrap; color: #FFD23F; }
+    #p1-l3 { top: 495px; font-size: 80px; }
+    #p1-l3 span { background: #2D6BFF; padding: 2px 18px 6px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="p1-gancho" data-width="1080" data-height="1920">
+    <svg id="p1-art" viewBox="0 0 1080 1920">
+      <g fill="#F4F1EA" opacity=".18"><circle cx="180" cy="1180" r="12"/><circle cx="210" cy="1110" r="7"/><circle cx="880" cy="980" r="10"/><circle cx="850" cy="910" r="6"/></g>
+      <g transform="translate(470 860)"><g id="p1-octo">
+        <g stroke="#FF7A59" stroke-width="34" stroke-linecap="round" fill="none">
+          <path d="M-100 10 Q-190 110 -150 190 Q-130 230 -175 255"/>
+          <path d="M-60 30 Q-110 140 -80 220 Q-70 260 -105 285"/>
+          <path d="M-20 40 Q-40 160 -20 240 Q-10 280 -40 300"/>
+          <path d="M20 40 Q40 160 20 240 Q10 280 40 300"/>
+          <path d="M60 30 Q110 140 80 220 Q70 260 105 285"/>
+          <path d="M100 10 Q190 110 150 190 Q130 230 175 255"/>
+        </g>
+        <ellipse cx="0" cy="-90" rx="125" ry="145" fill="#FF7A59"/>
+        <ellipse cx="-40" cy="-150" rx="30" ry="40" fill="#FF9C80"/>
+        <circle cx="-48" cy="-30" r="24" fill="#F4F1EA"/><circle cx="48" cy="-30" r="24" fill="#F4F1EA"/>
+        <circle cx="-44" cy="-26" r="11" fill="#0B1026"/><circle cx="52" cy="-26" r="11" fill="#0B1026"/>
+      </g></g>
+      <g id="p1-hearts" fill="#FF3D6E">
+        <path id="p1-h1" d="M640 700 c-40 -30 -30 -65 0 -45 c30 -20 40 15 0 45 z" transform="translate(640 700) scale(1.3) translate(-640 -700)"/>
+        <path id="p1-h2" d="M740 700 c-40 -30 -30 -65 0 -45 c30 -20 40 15 0 45 z" transform="translate(740 700) scale(1.3) translate(-740 -700)"/>
+        <path id="p1-h3" d="M840 700 c-40 -30 -30 -65 0 -45 c30 -20 40 15 0 45 z" transform="translate(840 700) scale(1.3) translate(-840 -700)"/>
+      </g>
+    </svg>
+    <div id="p1-l1" class="p1-line">EL PULPO TIENE</div>
+    <div id="p1-l2" class="p1-line">3 CORAZONES</div>
+    <div id="p1-l3" class="p1-line"><span>Y SANGRE AZUL</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p1-octo", { y: 0, rotation: -4, svgOrigin: "0 0" }, { y: -30, rotation: 4, svgOrigin: "0 0", duration: 1.95, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+      // "tres corazones"
+      ["#p1-h1", "#p1-h2", "#p1-h3"].forEach((h, i) => {
+        tl.fromTo(h, { opacity: 0 }, { opacity: 1, duration: 0.15 }, 1.05 + i * 0.15);
+      });
+      tl.fromTo("#p1-hearts", { scale: 1, svgOrigin: "740 690" }, { scale: 1.12, svgOrigin: "740 690", duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 7 }, 1.6);
+      // "y la sangre azul"
+      tl.fromTo("#p1-l3", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.7)" }, 2.65);
+      window.__timelines["p1-gancho"] = tl;
+    })();
+  </script>
+</template>

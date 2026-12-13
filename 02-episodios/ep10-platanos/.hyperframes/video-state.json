@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "historyId": "5d17c661-ab7d-4a34-8ea9-c37479398fcd",
+  "currentRevision": "75ebba5d-056f-4da5-a6b2-26b103801743",
+  "pendingChanges": false,
+  "files": {
+    ".media/manifest.jsonl": {
+      "hash": "56d524308b9b0d41eab4a658701dd891cf1265103cc8059f8afb52d97590d2bc",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\56\\56d524308b9b0d41eab4a658701dd891cf1265103cc8059f8afb52d97590d2bc"
+    },
+    "AGENTS.md": {
+      "hash": "41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\41\\41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00"
+    },
+    "CLAUDE.md": {
+      "hash": "a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\a5\\a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812"
+    },
+    "assets/brand/logo.svg": {
+      "hash": "339c2ad13f2c65e27dff70e49eb282fcc7cc185f0be58b2e34495e1700197cfe",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\33\\339c2ad13f2c65e27dff70e49eb282fcc7cc185f0be58b2e34495e1700197cfe"
+    },
+    "assets/sfx/impact-bass-1.mp3": {
+      "hash": "634d5eda5eb7b501aca98393a64f3815eccf24157cd1d95df55aaec1b5000bd7",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\63\\634d5eda5eb7b501aca98393a64f3815eccf24157cd1d95df55aaec1b5000bd7"
+    },
+    "assets/sfx/pop.mp3": {
+      "hash": "19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\19\\19ab7193f626ff57fdeef60b45543bac416fcbcec803cfb417abe4b271c1b352"
+    },
+    "assets/sfx/riser.mp3": {
+      "hash": "d2f29d49f27dee7d3b25af22ffe5bebc39390cc5d5fb3b3e1c433499c77f3d1d",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\d2\\d2f29d49f27dee7d3b25af22ffe5bebc39390cc5d5fb3b3e1c433499c77f3d1d"
+    },
+    "assets/sfx/sparkle.mp3": {
+      "hash": "a66b2829a307bcb5b1f6551d7cdc72fe45bbe9a91abfb994d28db8d5e4e42ea8",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\a6\\a66b2829a307bcb5b1f6551d7cdc72fe45bbe9a91abfb994d28db8d5e4e42ea8"
+    },
+    "assets/sfx/whoosh-cinematic.mp3": {
+      "hash": "0a0f3505856fdfa84ac6b86b3c55ccd0ef1eb4ff0907d7b6934002218a73404e",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\0a\\0a0f3505856fdfa84ac6b86b3c55ccd0ef1eb4ff0907d7b6934002218a73404e"
+    },
+    "assets/sfx/whoosh-short.mp3": {
+      "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\c2\\c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/sfx/whoosh.mp3": {
+      "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\c2\\c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/voice/narracion.words.json": {
+      "hash": "6b50ab6be44090530a6532e1ef0af420970631f732ddb24a5579adc60a8a5a69",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\6b\\6b50ab6be44090530a6532e1ef0af420970631f732ddb24a5579adc60a8a5a69"
+    },
+    "audio_meta.json": {
+      "hash": "3baf52ec443a09dce1c0363320db891a40b122d187ea99b11e8c85edadb6f7cc",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\3b\\3baf52ec443a09dce1c0363320db891a40b122d187ea99b11e8c85edadb6f7cc"
+    },
+    "audio_request.json": {
+      "hash": "42c7ed0f3b9081548af93a834870690dae72382e855b8f26a93e084e065c7f53",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\42\\42c7ed0f3b9081548af93a834870690dae72382e855b8f26a93e084e065c7f53"
+    },
+    "build.json": {
+      "hash": "1671ad80caa95f3b38e2ae4330e6062b6d2bb6b2e9a5cfb05035eaf7bba1e2d1",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\16\\1671ad80caa95f3b38e2ae4330e6062b6d2bb6b2e9a5cfb05035eaf7bba1e2d1"
+    },
+    "compositions/b1-gancho.html": {
+      "hash": "f7829da026767ad456975ab2c4a2197b0e6f03f2f50f75da5f8c88d950247c25",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\f7\\f7829da026767ad456975ab2c4a2197b0e6f03f2f50f75da5f8c88d950247c25"
+    },
+    "compositions/b2-potasio.html": {
+      "hash": "1b0e1efc2f9eacf076f62b8e2dd7cb1473cd1658ffb7fb4bc264f34e21447023",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\1b\\1b0e1efc2f9eacf076f62b8e2dd7cb1473cd1658ffb7fb4bc264f34e21447023"
+    },
+    "compositions/b3-dosis.html": {
+      "hash": "e8bdecd77c8e0cb1aad060fc297c777d02052a7cec86ccd3bb2ab2fc383875ca",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\e8\\e8bdecd77c8e0cb1aad060fc297c777d02052a7cec86ccd3bb2ab2fc383875ca"
+    },
+    "compositions/b4-cuerpo.html": {
+      "hash": "1e42522887f616347b36e93efd1b2067da7b8c42261aa840ed41cc72077bda8d",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\1e\\1e42522887f616347b36e93efd1b2067da7b8c42261aa840ed41cc72077bda8d"
+    },
+    "compositions/captions.html": {
+      "hash": "d8ab3ff10025de01055b532bd8b160363d05b53e570fef6378f27b249b3c97d8",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\d8\\d8ab3ff10025de01055b532bd8b160363d05b53e570fef6378f27b249b3c97d8"
+    },
+    "compositions/s6-pregunta.html": {
+      "hash": "1d0a35cce9f6d7f3f31d2eb02465cd55bb8ea63594ad358ef8ec17e2b8584e5b",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\1d\\1d0a35cce9f6d7f3f31d2eb02465cd55bb8ea63594ad358ef8ec17e2b8584e5b"
+    },
+    "compositions/s7-outro.html": {
+      "hash": "c73b27b29c33ad027c8a48821da576126cdcd4521a7634bde07bf683826941c5",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\c7\\c73b27b29c33ad027c8a48821da576126cdcd4521a7634bde07bf683826941c5"
+    },
+    "guion.txt": {
+      "hash": "76fc1d8dc25f5d2885c9b2c628545e4229d7838f31816fe7ca4f1171ee0c1a79",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\76\\76fc1d8dc25f5d2885c9b2c628545e4229d7838f31816fe7ca4f1171ee0c1a79"
+    },
+    "hyperframes.json": {
+      "hash": "3ce7be09e36d2a48a8b8133e3248689f452a1e06eb2bb9afb0dc1d333e53ad18",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\3c\\3ce7be09e36d2a48a8b8133e3248689f452a1e06eb2bb9afb0dc1d333e53ad18"
+    },
+    "index.html": {
+      "hash": "09d91236042b66dab6bd81ab5845f4677496f0ec36e017bf71aff2289b918660",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\09\\09d91236042b66dab6bd81ab5845f4677496f0ec36e017bf71aff2289b918660"
+    },
+    "meta.json": {
+      "hash": "c98b38a21eb86cd2666f74e227fa43d770d599afc20cc743412c91cf4ca40dc8",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\c9\\c98b38a21eb86cd2666f74e227fa43d770d599afc20cc743412c91cf4ca40dc8"
+    },
+    "package.json": {
+      "hash": "bead8aecbed1e61fad863d7ce0033a435ea13161c4e399f82ecfe67f9e979e9e",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\be\\bead8aecbed1e61fad863d7ce0033a435ea13161c4e399f82ecfe67f9e979e9e"
+    },
+    "tts.log": {
+      "hash": "79e74b2f2f2de2f8a6ebcd3e05e4d15857ed3aebb59d91d72e69bbcb7b73fa35",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\79\\79e74b2f2f2de2f8a6ebcd3e05e4d15857ed3aebb59d91d72e69bbcb7b73fa35"
+    },
+    "assets/bgm/music.mp3": {
+      "hash": "32e59d1772b62f55d743a2a09605d8625a1d28cda0ee87582e421e44225830b4",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\32\\32e59d1772b62f55d743a2a09605d8625a1d28cda0ee87582e421e44225830b4"
+    },
+    "assets/bgm/track.mp3": {
+      "hash": "83a7065557361d36113a53f26367932014b3ff0bdf8bd0ac7b34d07cb58abacf",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\83\\83a7065557361d36113a53f26367932014b3ff0bdf8bd0ac7b34d07cb58abacf"
+    },
+    "assets/voice/narracion.wav": {
+      "hash": "8910ccc51180101514db8771d913d4b6e2786f9f39d21009411b3eb495ef4c99",
+      "content": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\89\\8910ccc51180101514db8771d913d4b6e2786f9f39d21009411b3eb495ef4c99"
+    }
+  },
+  "revisions": {
+    "902537a3-811a-4ee3-8314-d6a33c9cc68d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797185583884,
+      "endedAt": 1797185583919,
+      "files": {
+        "build.json": {
+          "before": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\33\\33a4d1a8625ee828b7abe3de1392919380493cce2c82157d697b7773ee3c5e74",
+          "after": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\16\\1671ad80caa95f3b38e2ae4330e6062b6d2bb6b2e9a5cfb05035eaf7bba1e2d1"
+        },
+        "compositions/b2-potasio.html": {
+          "before": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\29\\294ba2076a85d39d632786b7205109fe1ac91d4daaa3a0769b0efb8ab4ecab45",
+          "after": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\1b\\1b0e1efc2f9eacf076f62b8e2dd7cb1473cd1658ffb7fb4bc264f34e21447023"
+        },
+        "compositions/b4-cuerpo.html": {
+          "before": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\c7\\c7a33ca759d90127143e0ed6dd612359651a51674329242782d793f76e7c635e",
+          "after": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\1e\\1e42522887f616347b36e93efd1b2067da7b8c42261aa840ed41cc72077bda8d"
+        },
+        "index.html": {
+          "before": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\20\\20d377fdd2bd29e3ce35f5ebea13e0f3afc50204b2d6f775ad2a6d3a7d78bbb1",
+          "after": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\09\\09d91236042b66dab6bd81ab5845f4677496f0ec36e017bf71aff2289b918660"
+        }
+      }
+    },
+    "75ebba5d-056f-4da5-a6b2-26b103801743": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797185829059,
+      "endedAt": 1797185829061,
+      "files": {
+        "compositions/b1-gancho.html": {
+          "before": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\68\\68d6c77b573d8c79b1e6e882a43e283090651ac05879c7691a036e37e0be0612",
+          "after": "C:\\Users\\alfre\\.cache\\hyperframes\\history\\5d17c661-ab7d-4a34-8ea9-c37479398fcd\\blobs\\f7\\f7829da026767ad456975ab2c4a2197b0e6f03f2f50f75da5f8c88d950247c25"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "75ebba5d-056f-4da5-a6b2-26b103801743",
+      "id": "e68cea47-9bbd-40f3-9d3f-cb19b3e9788c"
+    },
+    "revisions": {
+      "902537a3-811a-4ee3-8314-d6a33c9cc68d": [
+        {
+          "id": "25f87329-4da4-40ff-b590-dbd9b446bbca",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797185592944,
+          "contentHash": "fd244c3a9d8c45dcd764d02c1843bdc7c510f39777d8424db387ad405545683b",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        }
+      ],
+      "75ebba5d-056f-4da5-a6b2-26b103801743": [
+        {
+          "id": "e68cea47-9bbd-40f3-9d3f-cb19b3e9788c",
+          "scope": "project",
+          "report": "c:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\checks\\e68cea47-9bbd-40f3-9d3f-cb19b3e9788c.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797185838928,
+          "contentHash": "a4b5bd19b0b2d98f2d54952b5c3c6b19eff21171a93b0c329288066146b1000a",
+          "revision": "75ebba5d-056f-4da5-a6b2-26b103801743",
+          "inputFingerprint": "430ba04242fb8788e99f7b456c8e47390f65f8cd9a73e7434e9fd396fd79d32a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "90fcf52c-8c9f-4c02-bf21-05a92606e98f",
+        "scope": "project",
+        "report": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\checks\\90fcf52c-8c9f-4c02-bf21-05a92606e98f.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797185554156,
+        "contentHash": "b8a012d7464d8ee2c01de2aac37372c6a4ffa005223432da5ab6f2935fbf5e53",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "75ebba5d-056f-4da5-a6b2-26b103801743",
+      "id": "bf7da584-c542-4f47-a8f3-c26b1008e730-1"
+    },
+    "revisions": {
+      "902537a3-811a-4ee3-8314-d6a33c9cc68d": [
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-0",
+          "time": 0,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612558,
+          "contentHash": "0f172c116a73ce98cbed17956e7f7b07faa493eeda863f9fe0c40533bf2b1e4b",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-1",
+          "time": 5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612559,
+          "contentHash": "1fc2488380504961360cb7c325b38967c0c50c2974e6ac1cda17ac9dc3384852",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-2",
+          "time": 7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612560,
+          "contentHash": "6a862acf8ae8a897f0ed24c9a90530c6039b3997dd4ce8683088ec5cbf91e60b",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-3",
+          "time": 10.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612561,
+          "contentHash": "97978ee9576c83fce0d1e563375c5a317b4d949666ad380ca330bef324fc0b6d",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-4",
+          "time": 13,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612562,
+          "contentHash": "3f7ce879c441778cb77f950b5e52583b3b1a141ae3060f91799738ddf2699a5a",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-5",
+          "time": 17.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612563,
+          "contentHash": "7232c5963fcb9e13d50f4be10d010eeada4c82cdbd2192f9bb575dda37f30cfc",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-6",
+          "time": 20,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612563,
+          "contentHash": "f960946e8edbf49e7f6e16f77566777b67b9f98cecfc2465eaa1f2a9968634ec",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-7",
+          "time": 25,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612564,
+          "contentHash": "6cdca821237fb5eff754b3b86070c67a331dd437ab733ccc5d32be0eb881de07",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-8",
+          "time": 28.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612565,
+          "contentHash": "2f784460619212c9ccbe83016c8f2abeb7a44396069b1511dc63aaab59d46297",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        },
+        {
+          "scope": "full",
+          "id": "0554cca2-2e00-4b08-9b0d-da734a988440-9",
+          "time": 32.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185612566,
+          "contentHash": "9cc018b640a53d4bf2d1b388766245998f5d0ba473935be106f009c755ad8015",
+          "revision": "902537a3-811a-4ee3-8314-d6a33c9cc68d",
+          "inputFingerprint": "4f06f1303e2377ee360ead3152feed27c8218b34c674d2fbbe0886cdfa154786",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b"
+        }
+      ],
+      "75ebba5d-056f-4da5-a6b2-26b103801743": [
+        {
+          "scope": "full",
+          "id": "bf7da584-c542-4f47-a8f3-c26b1008e730-0",
+          "image": "c:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\71fa02ca-7a15-4b2a-8d23-efcfef406915\\frame-00-at-5s.png",
+          "time": 5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185845031,
+          "contentHash": "4f47c64176b820d67b3990558ef88c8caa74c9a4625f09609ff5df85cf4665fd",
+          "revision": "75ebba5d-056f-4da5-a6b2-26b103801743",
+          "inputFingerprint": "430ba04242fb8788e99f7b456c8e47390f65f8cd9a73e7434e9fd396fd79d32a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "bf7da584-c542-4f47-a8f3-c26b1008e730-1",
+          "image": "c:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\71fa02ca-7a15-4b2a-8d23-efcfef406915\\frame-01-at-32.75s.png",
+          "time": 32.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797185845033,
+          "contentHash": "9cc018b640a53d4bf2d1b388766245998f5d0ba473935be106f009c755ad8015",
+          "revision": "75ebba5d-056f-4da5-a6b2-26b103801743",
+          "inputFingerprint": "430ba04242fb8788e99f7b456c8e47390f65f8cd9a73e7434e9fd396fd79d32a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-0",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-00-at-0s.png",
+        "time": 0,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566121,
+        "contentHash": "0f172c116a73ce98cbed17956e7f7b07faa493eeda863f9fe0c40533bf2b1e4b",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-1",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-01-at-5s.png",
+        "time": 5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566121,
+        "contentHash": "1fc2488380504961360cb7c325b38967c0c50c2974e6ac1cda17ac9dc3384852",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-2",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-02-at-7s.png",
+        "time": 7,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566121,
+        "contentHash": "0250ccb0a5d31e6b732d364e76982ebf4d377e6271bb38ebf63c55d57e7fcc6f",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-3",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-03-at-10.5s.png",
+        "time": 10.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566121,
+        "contentHash": "6cb7c60cfac6ed27d4385e80962da740080b060c1a10c8f25f870d13e6d91f7f",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-4",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-04-at-13s.png",
+        "time": 13,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566121,
+        "contentHash": "3f7ce879c441778cb77f950b5e52583b3b1a141ae3060f91799738ddf2699a5a",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-5",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-05-at-17.5s.png",
+        "time": 17.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566121,
+        "contentHash": "1d30488cdc370af8099e184850845025a1a6fe886a3effc65e62272b2f3a592c",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-6",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-06-at-20s.png",
+        "time": 20,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566122,
+        "contentHash": "f960946e8edbf49e7f6e16f77566777b67b9f98cecfc2465eaa1f2a9968634ec",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-7",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-07-at-25s.png",
+        "time": 25,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566122,
+        "contentHash": "6cdca821237fb5eff754b3b86070c67a331dd437ab733ccc5d32be0eb881de07",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-8",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-08-at-28.5s.png",
+        "time": 28.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566122,
+        "contentHash": "2f784460619212c9ccbe83016c8f2abeb7a44396069b1511dc63aaab59d46297",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "22e3485d-04dd-4e95-aa70-a01548148a51-9",
+        "image": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep10-platanos\\.hyperframes\\artifacts\\snapshots\\83635d12-ad82-4c73-bfea-aeda7e882e46\\frame-09-at-32.75s.png",
+        "time": 32.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797185566123,
+        "contentHash": "9cc018b640a53d4bf2d1b388766245998f5d0ba473935be106f009c755ad8015",
+        "revision": null,
+        "inputFingerprint": "97f02980ac2fbe448c7f20bd7998569a7b40b0b634125a348aa3ef6e8a1b6357",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "4f57118e-a5c0-4c0e-aa3f-145d68fa434b",
+      "completedAt": 1797185941482,
+      "output": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\03-publicar\\ep10-platanos.mp4",
+      "status": "completed",
+      "revision": "75ebba5d-056f-4da5-a6b2-26b103801743"
+    },
+    "retainedRevisions": [
+      "75ebba5d-056f-4da5-a6b2-26b103801743"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

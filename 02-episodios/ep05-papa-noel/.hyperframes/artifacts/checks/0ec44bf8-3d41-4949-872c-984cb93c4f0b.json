@@ -1,0 +1,325 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "negative_z_index",
+        "severity": "warning",
+        "message": "`z-index: -1` paints the element behind its nearest stacking context's own content. With no stacking-context ancestor that context is the composition root itself, so an opaque background there hides it entirely: in the DOM, laid out, and absent from the picture. A transparent root leaves it visible. Siblings at `z-index: 0` or above are unaffected.",
+        "selector": ".cap-bg",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\02-episodios\\ep05-papa-noel\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Give the element's parent a stacking context - `isolation: isolate` is the cheapest, and `transform`, `filter`, `opacity` below 1, `contain: paint` and `will-change` all work too. The negative-z child then paints above that parent's background and renders normally. Or express paint order through DOM order - an earlier sibling paints behind a later one - and raise the elements that should sit in front rather than lowering this one."
+      },
+      {
+        "code": "composition_unmounted",
+        "severity": "warning",
+        "message": "compositions/n1b-gancho.html is not mounted from index.html, so it is not in the video.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "compositions/n1b-gancho.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Mount it with data-composition-src, or delete it if unused."
+      }
+    ],
+    "filesScanned": 8
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 3,
+    "findings": [
+      {
+        "selector": "#n2-r1 > div:nth-of-type(1) > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/n2-cuentas.html",
+        "bbox": {
+          "x": 300,
+          "y": 286,
+          "width": 417.31,
+          "height": 174
+        },
+        "time": 6.667,
+        "rect": {
+          "left": 300,
+          "top": 286,
+          "right": 717.31,
+          "bottom": 460,
+          "width": 417.31,
+          "height": 174
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1.000 MILLONES",
+        "message": "<b> \"1.000 MILLONES\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.667,
+        "lastSeen": 11.111,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          6.667,
+          11.111
+        ]
+      },
+      {
+        "selector": "#n3-speed > b:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/n3-velocidad.html",
+        "bbox": {
+          "x": 303.72,
+          "y": 284,
+          "width": 400.55,
+          "height": 171
+        },
+        "time": 20,
+        "rect": {
+          "left": 303.72,
+          "top": 284,
+          "right": 704.27,
+          "bottom": 455,
+          "width": 400.55,
+          "height": 171
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "9.000",
+        "message": "<b> \"9.000\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20,
+        "lastSeen": 20,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 2.222,
+        "selector": "#n1-l1",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 135.84,
+          "top": 301,
+          "right": 872.14,
+          "bottom": 470,
+          "width": 736.3,
+          "height": 169
+        },
+        "containerSelector": "#n1-l2 > span:nth-of-type(1)",
+        "text": "¿QUÉ TAN RÁPIDO VA",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.5,
+        "dataAttributes": {},
+        "sourceFile": "compositions/n1-gancho.html",
+        "bbox": {
+          "x": 135.84,
+          "y": 301,
+          "width": 736.3,
+          "height": 169
+        },
+        "firstSeen": 2.222,
+        "lastSeen": 2.222,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.222
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 33.333,
+        "selector": "#s6-planet",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 639.99,
+          "top": 1349.99,
+          "right": 1540.18,
+          "bottom": 2250.18,
+          "width": 900.2,
+          "height": 900.2
+        },
+        "containerSelector": "#s6-pregunta > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 460.18,
+          "bottom": 330.18
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6-pregunta.html",
+        "bbox": {
+          "x": 639.99,
+          "y": 1349.99,
+          "width": 900.2,
+          "height": 900.2
+        },
+        "firstSeen": 33.333,
+        "lastSeen": 33.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          33.333
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 33.333,
+        "selector": "#s6-planet",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 639.99,
+          "top": 1349.99,
+          "right": 1540.18,
+          "bottom": 2250.18,
+          "width": 900.2,
+          "height": 900.2
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 460.18,
+          "bottom": 330.18
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6-pregunta.html",
+        "bbox": {
+          "x": 639.99,
+          "y": 1349.99,
+          "width": 900.2,
+          "height": 900.2
+        },
+        "firstSeen": 33.333,
+        "lastSeen": 33.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          33.333
+        ]
+      }
+    ],
+    "duration": 40,
+    "samples": [
+      2.222,
+      6.667,
+      11.111,
+      15.556,
+      20,
+      24.444,
+      28.889,
+      33.333,
+      37.778,
+      39.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 5,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.222,
+      11.111,
+      20,
+      28.889,
+      37.778
+    ],
+    "checked": 23,
+    "passed": 23
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 320
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

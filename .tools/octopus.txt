@@ -1,0 +1,12 @@
+<g stroke="#FF7A59" stroke-width="34" stroke-linecap="round" fill="none">
+          <path d="M-100 10 Q-190 110 -150 190 Q-130 230 -175 255"/>
+          <path d="M-60 30 Q-110 140 -80 220 Q-70 260 -105 285"/>
+          <path d="M-20 40 Q-40 160 -20 240 Q-10 280 -40 300"/>
+          <path d="M20 40 Q40 160 20 240 Q10 280 40 300"/>
+          <path d="M60 30 Q110 140 80 220 Q70 260 105 285"/>
+          <path d="M100 10 Q190 110 150 190 Q130 230 175 255"/>
+        </g>
+        <ellipse cx="0" cy="-90" rx="125" ry="145" fill="#FF7A59"/>
+        <ellipse cx="-40" cy="-150" rx="30" ry="40" fill="#FF9C80"/>
+        <circle cx="-48" cy="-30" r="24" fill="#F4F1EA"/><circle cx="48" cy="-30" r="24" fill="#F4F1EA"/>
+        <circle cx="-44" cy="-26" r="11" fill="#0B1026"/><circle cx="52" cy="-26" r="11" fill="#0B1026"/>

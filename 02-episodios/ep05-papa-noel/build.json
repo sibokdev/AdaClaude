@@ -1,0 +1,7 @@
+{
+ "scenes": [["n1-gancho",0,3.55],["n2-cuentas",3.55,10.25],["n3-velocidad",13.8,10.2],["n4-fuego",24.0,8.7],["s6-pregunta",32.7,3.8],["s7-outro",36.5,3.5]],
+ "fixes": {"usos": "husos", "9,000": "9.000", "Délo": "Te leo", "nochebuena?": "Nochebuena?"},
+ "sfx": [["pop",4.9],["pop",9.1],["impact",11.6],["swish",15.85],["impact",17.9],["impact",20.95],["swish",25.5],["impact",27.85],["sparkle",30.4],["pop",31.95],["pop",33.68],["pop",34.48],["pop",35.12]],
+ "s6": {"bg":"#00E5FF","l1":"¿GALLETAS","l2":"O LECHE?","bubble":2.42,"l2t":0.4,"chips":[{"text":"GALLETAS","bg":"#C8843A","color":"#F4F1EA","t":0.95},{"text":"LECHE","bg":"#F4F1EA","color":"#0B1026","t":1.75}],"planet":["#D7263D","#0E5A3A"]},
+ "variants": {"b": {"firstScene":["n1b-gancho",0,4.6],"hookVoice":"gancho-b","cut":3.55,"shift":1.05,"sfx":[["impact",2.16]]}}
+}

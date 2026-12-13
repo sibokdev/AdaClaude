@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #12153A; font-family: "Montserrat", sans-serif; }
+    #r4-art { position: absolute; left: 0; top: 90px; width: 1080px; height: 1920px; }
+    #r4-flash { position: absolute; inset: 0; background: #DDF9FF; opacity: 0; }
+    #r4-kicker { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 800; font-size: 46px; letter-spacing: .14em; color: #F4F1EA; }
+    #r4-head { position: absolute; left: 120px; right: 192px; top: 360px; text-align: center; font-weight: 900; font-size: 92px; line-height: 1.02; letter-spacing: -0.02em; color: #F4F1EA; }
+    #r4-head .acc { color: #0B1026; background: #FFD23F; padding: 0 16px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="r4-oyes" data-width="1080" data-height="1920">
+    <svg id="r4-art" viewBox="0 0 1080 1920">
+      <!-- window to the storm -->
+      <rect x="560" y="620" width="400" height="560" rx="16" fill="#2A2E5E" stroke="#F4F1EA" stroke-width="18"/>
+      <line x1="760" y1="620" x2="760" y2="1180" stroke="#F4F1EA" stroke-width="14"/>
+      <line x1="560" y1="900" x2="960" y2="900" stroke="#F4F1EA" stroke-width="14"/>
+      <path id="r4-bolt" d="M 860 650 L 820 780 L 880 800 L 830 950 L 900 970 L 850 1150" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+      <!-- sound reaching the listener -->
+      <g id="r4-waves" fill="none" stroke="#00E5FF" stroke-width="14" stroke-linecap="round">
+        <path class="r4-w" d="M 520 820 Q 470 900 520 980"/>
+        <path class="r4-w" d="M 470 780 Q 400 900 470 1020"/>
+        <path class="r4-w" d="M 420 740 Q 330 900 420 1060"/>
+      </g>
+      <!-- listener, side view -->
+      <g fill="#F4F1EA">
+        <circle cx="230" cy="880" r="110"/>
+        <path d="M 120 1180 Q 120 1010 230 1000 Q 340 1010 340 1180 L 340 1300 L 120 1300 Z"/>
+        <ellipse cx="320" cy="890" rx="22" ry="34" fill="#C9C4B8"/>
+      </g>
+    </svg>
+    <div id="r4-flash"></div>
+    <div id="r4-kicker">LO QUE OYES ES</div>
+    <div id="r4-head">AIRE <span class="acc">MÁS CALIENTE</span> QUE EL SOL</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#r4-flash", { opacity: 0.45 }, 0.85);
+      tl.to("#r4-flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 0.9);
+      tl.fromTo("#r4-bolt", { opacity: 0 }, { opacity: 1, duration: 0.05 }, 0.85);
+      tl.to("#r4-bolt", { opacity: 0.15, duration: 0.6, ease: "power2.in" }, 1.6);
+      // waves travel from the window to the ear ("oyes")
+      document.querySelectorAll(".r4-w").forEach((w, i) => {
+        tl.fromTo(w, { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 1.4 + i * 0.15);
+      });
+      tl.fromTo("#r4-kicker", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 1.3);
+      tl.fromTo("#r4-head", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 2.2);
+      window.__timelines["r4-oyes"] = tl;
+    })();
+  </script>
+</template>

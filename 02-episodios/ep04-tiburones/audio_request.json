@@ -1,0 +1,15 @@
+{
+ "provider": "gemini",
+ "voice": "Alnilam",
+ "lang": "es",
+ "style": "Narrador de documentales de ciencia en español latino neutro: voz grave, cálida y segura, ritmo ágil, con asombro contenido.",
+ "lines": [
+  {
+   "id": "narracion",
+   "text": "Los tiburones son más antiguos que los árboles. Hace unos cuatrocientos cincuenta millones de años ya nadaban en el océano, mientras en tierra firme solo había musgos de unos centímetros. Los primeros árboles aparecieron unos sesenta millones de años después. Desde entonces, los tiburones sobrevivieron a cinco extinciones masivas, incluida la que acabó con los dinosaurios. Ojo: los tiburones de hoy son más jóvenes, pero su linaje es más viejo que cualquier bosque. ¿Qué animal crees que es todavía más antiguo? Te leo en los comentarios."
+  }
+ ],
+ "bgm": {
+  "mode": "none"
+ }
+}

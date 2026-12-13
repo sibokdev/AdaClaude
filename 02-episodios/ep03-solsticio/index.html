@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --noche: #0B1026; --cian: #00E5FF; --amarillo: #FFD23F; --blanco: #F4F1EA; --font-display: "Montserrat", sans-serif; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--noche); }
+      #root { width: 100%; height: 100%; position: relative; font-family: var(--font-display); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="35.1" data-width="1080" data-height="1920">
+      <!-- scenes: one lane, back to back -->
+      <div id="e1-gancho" class="clip" data-composition-id="e1-gancho" data-composition-src="compositions/e1-gancho.html" data-start="0" data-duration="7" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="e2-mito" class="clip" data-composition-id="e2-mito" data-composition-src="compositions/e2-mito.html" data-start="7" data-duration="4.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="e3-tierra" class="clip" data-composition-id="e3-tierra" data-composition-src="compositions/e3-tierra.html" data-start="11.1" data-duration="9.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="e4-solsticio" class="clip" data-composition-id="e4-solsticio" data-composition-src="compositions/e4-solsticio.html" data-start="21" data-duration="6.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s6-pregunta" class="clip" data-composition-id="s6-pregunta" data-composition-src="compositions/s6-pregunta.html" data-start="27.5" data-duration="4.1" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s7-outro" class="clip" data-composition-id="s7-outro" data-composition-src="compositions/s7-outro.html" data-start="31.6" data-duration="3.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- captions -->
+      <div id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="31.6" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 20"></div>
+
+      <!-- voice (Gemini TTS, Alnilam) and music -->
+      <audio id="voz" class="clip" src="assets/voice/narracion.wav" data-start="0" data-duration="31.44" data-track-index="8" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/bgm/track.mp3" data-start="0" data-duration="35.1" data-media-start="8.2" data-track-index="9" data-volume="0.14" data-fade-in="0.3" data-fade-out="1.2"></audio>
+
+      <!-- sound effects: each peak lands one frame after its picture -->
+      <audio id="sfx-pop-frio" class="clip" src="assets/sfx/pop.mp3" data-start="5.81" data-duration="0.7" data-track-index="10" data-volume="0.55"></audio>
+      <audio id="sfx-cut-mito" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="6.87" data-duration="0.57" data-track-index="10" data-volume="0.45"></audio>
+      <audio id="sfx-tacha" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="8.42" data-duration="0.57" data-track-index="11" data-volume="0.4"></audio>
+      <audio id="sfx-pop-inclina" class="clip" src="assets/sfx/pop.mp3" data-start="9.81" data-duration="0.7" data-track-index="10" data-volume="0.6"></audio>
+      <audio id="sfx-cut-tierra" class="clip" src="assets/sfx/whoosh.mp3" data-start="10.97" data-duration="0.57" data-track-index="10" data-volume="0.45"></audio>
+      <audio id="sfx-pop-23" class="clip" src="assets/sfx/pop.mp3" data-start="12.91" data-duration="0.7" data-track-index="10" data-volume="0.55"></audio>
+      <audio id="sfx-pop-norte" class="clip" src="assets/sfx/pop.mp3" data-start="15.31" data-duration="0.7" data-track-index="10" data-volume="0.4"></audio>
+      <audio id="sfx-sol" class="clip" src="assets/sfx/whoosh.mp3" data-start="16.07" data-duration="0.57" data-track-index="11" data-volume="0.4"></audio>
+      <audio id="sfx-dia-corto" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="19.62" data-duration="0.57" data-track-index="11" data-volume="0.35"></audio>
+      <audio id="sfx-cut-solsticio" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="20.87" data-duration="0.57" data-track-index="10" data-volume="0.45"></audio>
+      <audio id="sfx-pop-21" class="clip" src="assets/sfx/pop.mp3" data-start="21.5" data-duration="0.7" data-track-index="10" data-volume="0.6"></audio>
+      <audio id="sfx-solsticio" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="22.56" data-duration="1.5" data-track-index="11" data-volume="0.6"></audio>
+      <audio id="sfx-banda-norte" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="23.57" data-duration="0.57" data-track-index="10" data-volume="0.4"></audio>
+      <audio id="sfx-pop-corto" class="clip" src="assets/sfx/pop.mp3" data-start="24.11" data-duration="0.7" data-track-index="11" data-volume="0.55"></audio>
+      <audio id="sfx-banda-sur" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="25.57" data-duration="0.57" data-track-index="10" data-volume="0.4"></audio>
+      <audio id="sfx-pop-largo" class="clip" src="assets/sfx/pop.mp3" data-start="26.11" data-duration="0.7" data-track-index="11" data-volume="0.55"></audio>
+      <audio id="sfx-cut-pregunta" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="26.83" data-duration="1.4" data-media-start="1.8" data-track-index="11" data-volume="0.4"></audio>
+      <audio id="sfx-pop-frio2" class="clip" src="assets/sfx/pop.mp3" data-start="28.77" data-duration="0.7" data-track-index="10" data-volume="0.5"></audio>
+      <audio id="sfx-pop-calor" class="clip" src="assets/sfx/pop.mp3" data-start="29.41" data-duration="0.7" data-track-index="11" data-volume="0.5"></audio>
+      <audio id="sfx-bubble" class="clip" src="assets/sfx/pop.mp3" data-start="30.07" data-duration="0.7" data-track-index="10" data-volume="0.5"></audio>
+      <audio id="sfx-cut-outro" class="clip" src="assets/sfx/whoosh-cinematic.mp3" data-start="30.93" data-duration="1.4" data-media-start="1.8" data-track-index="10" data-volume="0.4"></audio>
+      <audio id="sfx-sparkle" class="clip" src="assets/sfx/sparkle.mp3" data-start="32.36" data-duration="1.7" data-track-index="11" data-volume="0.5"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

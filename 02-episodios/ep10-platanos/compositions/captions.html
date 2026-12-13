@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .cap-group { position: absolute; left: 120px; width: 660px; bottom: 680px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 6px 4px; opacity: 0; visibility: hidden; overflow: visible; }
+    .cap-word { position: relative; isolation: isolate; display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; letter-spacing: .01em; padding: 6px 12px 8px; color: #F4F1EA; -webkit-text-stroke: 12px #0B1026; paint-order: stroke fill; }
+    .cap-bg { position: absolute; inset: 0; background: #FFD23F; border-radius: 10px; opacity: 0; transform: scaleX(0); transform-origin: 0% 50%; z-index: -1; }
+    .cap-txt { position: relative; z-index: 1; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-container"></div>
+  </div>
+  <script>
+    (function () {
+      // word timings from the HeyGen voiceover (assets/voice/narracion.words.json)
+      const WORDS = [{"text":"¿Mito","start":0.16,"end":0.64},{"text":"o","start":0.64,"end":0.88},{"text":"realidad?","start":0.88,"end":1.76},{"text":"¿Los","start":1.76,"end":2.08},{"text":"plátanos","start":2.08,"end":2.64},{"text":"son","start":2.88,"end":3.04},{"text":"radiactivos?","start":3.04,"end":4.32},{"text":"Realidad.","start":4.64,"end":5.76},{"text":"Tienen","start":5.76,"end":6.24},{"text":"potasio,","start":6.24,"end":6.96},{"text":"y","start":6.96,"end":7.2},{"text":"una","start":7.2,"end":7.44},{"text":"pequeñísima","start":7.44,"end":8.16},{"text":"parte","start":8.16,"end":8.48},{"text":"es","start":8.48,"end":8.64},{"text":"potasio","start":8.64,"end":9.28},{"text":"40,","start":9.28,"end":9.92},{"text":"que","start":9.92,"end":10.16},{"text":"es","start":10.16,"end":10.32},{"text":"radiactivo.","start":10.32,"end":11.44},{"text":"Pero","start":11.44,"end":11.68},{"text":"tranquilo,","start":11.84,"end":12.64},{"text":"un","start":12.88,"end":13.12},{"text":"plátano","start":13.12,"end":13.68},{"text":"te","start":13.68,"end":13.84},{"text":"da","start":13.84,"end":14},{"text":"una","start":14,"end":14.16},{"text":"dosis","start":14.16,"end":14.56},{"text":"diminuta,","start":14.56,"end":15.36},{"text":"cientos","start":15.6,"end":16.08},{"text":"de","start":16.08,"end":16.16},{"text":"veces","start":16.16,"end":16.48},{"text":"menor","start":16.48,"end":16.72},{"text":"que","start":16.72,"end":16.88},{"text":"un","start":16.88,"end":17.04},{"text":"vuelo","start":17.04,"end":17.44},{"text":"en","start":17.44,"end":17.6},{"text":"avión.","start":17.6,"end":18.32},{"text":"Además,","start":18.32,"end":19.04},{"text":"tu","start":19.04,"end":19.2},{"text":"cuerpo","start":19.2,"end":19.6},{"text":"mantiene","start":19.6,"end":20},{"text":"su","start":20,"end":20.16},{"text":"potasio","start":20.16,"end":20.64},{"text":"estable","start":20.64,"end":21.04},{"text":"y","start":21.04,"end":21.12},{"text":"elimina","start":21.12,"end":21.6},{"text":"el","start":21.6,"end":21.76},{"text":"que","start":21.76,"end":21.92},{"text":"sobra.","start":21.92,"end":22.64},{"text":"De","start":22.64,"end":22.8},{"text":"hecho,","start":22.8,"end":23.44},{"text":"tú","start":23.44,"end":23.68},{"text":"también","start":23.68,"end":24},{"text":"eres","start":24,"end":24.4},{"text":"un","start":24.4,"end":24.56},{"text":"poquito","start":24.56,"end":24.96},{"text":"radiactivo.","start":24.96,"end":25.84},{"text":"¿Qué","start":25.84,"end":26.24},{"text":"otro","start":26.24,"end":26.48},{"text":"mito","start":26.48,"end":26.8},{"text":"quieres","start":26.8,"end":27.12},{"text":"que","start":27.12,"end":27.28},{"text":"revisemos?","start":27.28,"end":28.08},{"text":"Te","start":28.08,"end":28.24},{"text":"leo","start":28.24,"end":28.64},{"text":"en","start":28.64,"end":28.72},{"text":"los","start":28.72,"end":28.8},{"text":"comentarios.","start":28.8,"end":29.28}];
+      const RAW_GROUPS = [[0,2],[3,4],[5,6],[7,7],[8,9],[10,12],[13,15],[16,16],[17,19],[20,20],[21,21],[22,24],[25,27],[28,28],[29,31],[32,34],[35,37],[38,38],[39,41],[42,44],[45,47],[48,49],[50,51],[52,54],[55,57],[58,60],[61,63],[64,66],[67,68]];
+      const canvas = document.createElement("canvas"); const ctx = canvas.getContext("2d");
+      function fit(text) { let s = 68; while (s > 44) { ctx.font = "800 " + s + "px Montserrat"; if (ctx.measureText(text).width + 60 <= 640) return s; s -= 2; } return 44; }
+      const container = document.getElementById("cap-container");
+      const tl = gsap.timeline({ paused: true });
+      RAW_GROUPS.forEach(([a, b], gi) => {
+        const nextStart = gi + 1 < RAW_GROUPS.length ? WORDS[RAW_GROUPS[gi + 1][0]].start : Infinity;
+        const gStart = Math.max(0.1, WORDS[a].start - 0.05);
+        const gEnd = Math.min(WORDS[b].end + 0.4, nextStart - 0.06);
+        const words = WORDS.slice(a, b + 1);
+        const size = fit(words.map(w => w.text.toUpperCase()).join(" "));
+        const grp = document.createElement("div"); grp.className = "cap-group"; grp.id = "cap-g" + gi;
+        words.forEach((w, k) => {
+          const wi = a + k;
+          const el = document.createElement("span"); el.className = "cap-word"; el.id = "cap-w" + wi; el.style.fontSize = size + "px";
+          const bg = document.createElement("span"); bg.className = "cap-bg"; bg.id = "cap-b" + wi;
+          const tx = document.createElement("span"); tx.className = "cap-txt"; tx.textContent = w.text.toUpperCase();
+          el.appendChild(bg); el.appendChild(tx); grp.appendChild(el);
+        });
+        container.appendChild(grp);
+        tl.set(grp, { visibility: "visible" }, gStart);
+        tl.fromTo(grp, { opacity: 0, scale: 0.92, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.12, ease: "power2.out" }, gStart);
+        words.forEach((w, k) => {
+          const wi = a + k;
+          const bg = document.getElementById("cap-b" + wi), el = document.getElementById("cap-w" + wi);
+          tl.to(bg, { opacity: 1, scaleX: 1, duration: Math.min(0.12, w.end - w.start), ease: "power2.out" }, w.start);
+          tl.to(el, { color: "#0B1026", webkitTextStrokeColor: "#FFD23F", duration: 0.06 }, w.start);
+          tl.to(bg, { opacity: 0, duration: 0.08, ease: "power2.in" }, Math.max(w.start + 0.13, Math.min(w.end, gEnd - 0.1)));
+          tl.to(el, { color: "#F4F1EA", webkitTextStrokeColor: "#0B1026", duration: 0.06 }, Math.max(w.start + 0.13, Math.min(w.end, gEnd - 0.1)));
+        });
+        tl.to(grp, { opacity: 0, duration: 0.08, ease: "power2.in" }, gEnd - 0.08);
+        tl.set(grp, { opacity: 0, visibility: "hidden" }, gEnd);
+      });
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

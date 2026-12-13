@@ -1,0 +1,476 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "negative_z_index",
+        "severity": "warning",
+        "message": "`z-index: -1` paints the element behind its nearest stacking context's own content. With no stacking-context ancestor that context is the composition root itself, so an opaque background there hides it entirely: in the DOM, laid out, and absent from the picture. A transparent root leaves it visible. Siblings at `z-index: 0` or above are unaffected.",
+        "selector": ".cap-bg",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\alfre\\OneDrive\\Escritorio\\Ada Claude\\dato-cuantico\\compositions\\captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Give the element's parent a stacking context - `isolation: isolate` is the cheapest, and `transform`, `filter`, `opacity` below 1, `contain: paint` and `will-change` all work too. The negative-z child then paints above that parent's background and renders normally. Or express paint order through DOM order - an earlier sibling paints behind a later one - and raise the elements that should sit in front rather than lowering this one."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 7,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 1.872,
+        "selector": "#s1-venus",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -22.5,
+          "top": 407.5,
+          "right": 1102.5,
+          "bottom": 1532.5,
+          "width": 1125,
+          "height": 1125
+        },
+        "containerSelector": "#s1-cumple > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 22.5,
+          "right": 22.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1-cumple.html",
+        "bbox": {
+          "x": -22.5,
+          "y": 407.5,
+          "width": 1125,
+          "height": 1125
+        },
+        "firstSeen": 1.872,
+        "lastSeen": 1.872,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.872
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 1.872,
+        "selector": "#s1-venus",
+        "message": "SVG graphic extends outside the composition canvas.",
+        "rect": {
+          "left": -10,
+          "top": 420,
+          "right": 1090,
+          "bottom": 1520,
+          "width": 1100,
+          "height": 1100
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move or resize the SVG inward, or mark intentional off-canvas art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 10,
+          "right": 10
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1-cumple.html",
+        "bbox": {
+          "x": -10,
+          "y": 420,
+          "width": 1100,
+          "height": 1100
+        },
+        "firstSeen": 1.872,
+        "lastSeen": 1.872,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.872
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.617,
+        "selector": "#s2-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -11.07,
+          "top": -12.71,
+          "right": 1091.07,
+          "bottom": 1946.65,
+          "width": 1102.14,
+          "height": 1959.36
+        },
+        "containerSelector": "#s2-orbita > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 11.07,
+          "right": 11.07,
+          "top": 12.71,
+          "bottom": 26.65
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2-orbita.html",
+        "bbox": {
+          "x": -11.07,
+          "y": -12.71,
+          "width": 1102.14,
+          "height": 1959.36
+        },
+        "firstSeen": 5.617,
+        "lastSeen": 13.106,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.617,
+          13.106
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 5.617,
+        "selector": "#s2-sun",
+        "message": "SVG graphic extends outside the composition canvas.",
+        "rect": {
+          "left": 9.34,
+          "top": -808.7,
+          "right": 1070.66,
+          "bottom": 252.62,
+          "width": 1061.32,
+          "height": 1061.32
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move or resize the SVG inward, or mark intentional off-canvas art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "top": 808.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2-orbita.html",
+        "bbox": {
+          "x": 9.34,
+          "y": -808.7,
+          "width": 1061.32,
+          "height": 1061.32
+        },
+        "firstSeen": 5.617,
+        "lastSeen": 9.361,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.617,
+          9.361
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 13.106,
+        "selector": "#s2-c2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": 20,
+          "right": 1080,
+          "bottom": 1940,
+          "width": 1080,
+          "height": 1920
+        },
+        "containerSelector": "#s2-orbita > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 20
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2-orbita.html",
+        "bbox": {
+          "x": 0,
+          "y": 20,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 13.106,
+        "lastSeen": 13.106,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.106
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 28.083,
+        "selector": "#s6-planet",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 640,
+          "top": 1350,
+          "right": 1540,
+          "bottom": 2250,
+          "width": 900,
+          "height": 900
+        },
+        "containerSelector": "#s6-pregunta > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 460,
+          "bottom": 330
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6-pregunta.html",
+        "bbox": {
+          "x": 640,
+          "y": 1350,
+          "width": 900,
+          "height": 900
+        },
+        "firstSeen": 28.083,
+        "lastSeen": 28.083,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.083
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 28.083,
+        "selector": "#s6-planet",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 640,
+          "top": 1350,
+          "right": 1540,
+          "bottom": 2250,
+          "width": 900,
+          "height": 900
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 460,
+          "bottom": 330
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6-pregunta.html",
+        "bbox": {
+          "x": 640,
+          "y": 1350,
+          "width": 900,
+          "height": 900
+        },
+        "firstSeen": 28.083,
+        "lastSeen": 28.083,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.083
+        ]
+      }
+    ],
+    "duration": 33.7,
+    "samples": [
+      1.872,
+      5.617,
+      9.361,
+      13.106,
+      16.85,
+      20.594,
+      24.339,
+      28.083,
+      31.828,
+      33.667
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 7,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.96:1; WCAG AA requires 3:1.",
+        "text": "GIRA",
+        "fg": "rgb(174,145,55)",
+        "bg": "rgb(122,52,21)",
+        "ratio": 2.96,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(175,146,57)",
+        "large": true,
+        "selector": "div > div:nth-of-type(8) > div > div > div:nth-of-type(20) > span:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 153.71975708007812,
+          "y": 1156.3443603515625,
+          "width": 181.16043090820312,
+          "height": 82.65966796875
+        },
+        "time": 16.85,
+        "times": [
+          16.85
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.872,
+      9.361,
+      16.85,
+      24.339,
+      31.828
+    ],
+    "checked": 24,
+    "passed": 23
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 is covered by #s1-cumple > div:nth-of-type(1): an opaque element over the canvas hides every other clip, and the first frame is the thumbnail on social players. Move it below the content; see canvas_covered.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 270
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

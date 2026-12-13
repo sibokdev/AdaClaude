@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: radial-gradient(circle at 50% 50%, #26205E 0%, #0B1026 65%); font-family: "Montserrat", sans-serif; }
+    #a1-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #a1-k { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 900; font-size: 60px; color: #C9CEE6; letter-spacing: .04em; }
+    #a1-big { position: absolute; left: 120px; right: 192px; top: 380px; text-align: center; font-weight: 900; line-height: 1; color: #F4F1EA; }
+    #a1-big b { display: block; font-size: 84px; color: #FFD23F; white-space: nowrap; }
+    #a1-big small { display: block; font-size: 44px; margin-top: 10px; }
+    #a1-days { position: absolute; left: 120px; right: 300px; top: 1010px; text-align: center; font-weight: 900; font-size: 52px; color: #0B1026; }
+    #a1-days span { background: #F4F1EA; padding: 4px 18px; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="a1-mercurio" data-width="1080" data-height="1920">
+    <svg id="a1-art" viewBox="0 0 1080 1920">
+      <ellipse cx="500" cy="770" rx="270" ry="150" fill="none" stroke="#F4F1EA" stroke-width="3" stroke-dasharray="10 12" opacity=".45"/>
+      <circle cx="500" cy="770" r="70" fill="#FFD23F"/><circle cx="500" cy="770" r="100" fill="#FFD23F" opacity=".2"/>
+      <g id="a1-fw" stroke-linecap="round" stroke-width="7" opacity="0">
+        <path d="M770 650 v-50 M770 650 l35 -35 M770 650 h50 M770 650 l35 35 M770 650 l-35 -35 M770 650 h-50" stroke="#FFD23F"/>
+        <path d="M230 900 v-40 M230 900 l28 -28 M230 900 h40 M230 900 l-28 -28 M230 900 h-40 M230 900 l28 28" stroke="#FF3D6E"/>
+      </g>
+      <circle id="a1-merc" cx="770" cy="770" r="30" fill="#A7A9B8"/>
+    </svg>
+    <div id="a1-k">EN MERCURIO</div>
+    <div id="a1-big"><b>4 AÑOS NUEVOS</b><small>CADA AÑO TERRESTRE</small></div>
+    <div id="a1-days"><span>1 AÑO = 88 DÍAS</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const m = document.getElementById("a1-merc"), o = { a: 0 };
+      tl.fromTo(o, { a: 0 }, { a: Math.PI * 2 * 3.6, duration: 8, ease: "none", onUpdate: () => {
+        m.setAttribute("cx", 500 + 270 * Math.cos(o.a)); m.setAttribute("cy", 770 - 150 * Math.sin(o.a)); } }, 0);
+      // "más de cuatro veces al año"
+      tl.fromTo("#a1-big", { scale: 1 }, { scale: 1.12, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, 2.4);
+      [2.2, 4.4, 6.6].forEach(t => {
+        tl.fromTo("#a1-fw", { opacity: 1, scale: 0.3, svgOrigin: "500 770" }, { opacity: 0, scale: 1.1, svgOrigin: "500 770", duration: 0.7, ease: "power2.out", immediateRender: false }, t);
+      });
+      // "un año dura solo ochenta y ocho días"
+      tl.fromTo("#a1-days", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 6.4);
+      window.__timelines["a1-mercurio"] = tl;
+    })();
+  </script>
+</template>

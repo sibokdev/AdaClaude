@@ -1,0 +1,8 @@
+{
+  "provider": "gemini",
+  "voice": "Charon",
+  "lang": "es",
+  "style": "Narrador de documentales de ciencia en español latino neutro: voz grave, cálida y segura, ritmo ágil, con asombro contenido.",
+  "lines": [ { "id": "g-charon", "text": "Esto dura menos de un segundo, y es cinco veces más caliente que el Sol. Un rayo calienta el aire a su paso hasta unos treinta mil grados." } ],
+  "bgm": { "mode": "none" }
+}

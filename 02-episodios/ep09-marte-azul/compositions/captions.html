@@ -1,0 +1,52 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .cap-group { position: absolute; left: 120px; width: 660px; bottom: 680px; display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 6px 4px; opacity: 0; visibility: hidden; overflow: visible; }
+    .cap-word { position: relative; isolation: isolate; display: inline-block; font-family: "Montserrat", sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; letter-spacing: .01em; padding: 6px 12px 8px; color: #F4F1EA; -webkit-text-stroke: 12px #0B1026; paint-order: stroke fill; }
+    .cap-bg { position: absolute; inset: 0; background: #FFD23F; border-radius: 10px; opacity: 0; transform: scaleX(0); transform-origin: 0% 50%; z-index: -1; }
+    .cap-txt { position: relative; z-index: 1; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-container"></div>
+  </div>
+  <script>
+    (function () {
+      // word timings from the HeyGen voiceover (assets/voice/narracion.words.json)
+      const WORDS = [{"text":"En","start":0,"end":0.24},{"text":"Marte,","start":0.24,"end":0.8},{"text":"el","start":0.8,"end":0.96},{"text":"cielo","start":0.96,"end":1.28},{"text":"es","start":1.28,"end":1.36},{"text":"rojizo","start":1.36,"end":2.16},{"text":"de","start":2.16,"end":2.32},{"text":"día","start":2.32,"end":2.48},{"text":"y","start":2.64,"end":2.8},{"text":"los","start":2.8,"end":2.96},{"text":"atardeceres","start":2.96,"end":3.92},{"text":"son","start":3.92,"end":4.24},{"text":"azules.","start":4.24,"end":5.12},{"text":"En","start":5.12,"end":5.28},{"text":"la","start":5.28,"end":5.44},{"text":"Tierra","start":5.44,"end":5.84},{"text":"pasa","start":5.84,"end":6.08},{"text":"al","start":6.08,"end":6.16},{"text":"revés.","start":6.24,"end":6.8},{"text":"El","start":6.8,"end":7.04},{"text":"aire","start":7.04,"end":7.36},{"text":"dispersa","start":7.36,"end":8},{"text":"la","start":8,"end":8.08},{"text":"luz","start":8.08,"end":8.32},{"text":"azul","start":8.32,"end":8.64},{"text":"y","start":8.64,"end":8.72},{"text":"el","start":8.72,"end":8.88},{"text":"atardecer","start":8.88,"end":9.6},{"text":"se","start":9.6,"end":9.76},{"text":"ve","start":9.76,"end":9.92},{"text":"rojo.","start":9.92,"end":10.56},{"text":"Pero","start":10.56,"end":10.8},{"text":"en","start":10.8,"end":10.96},{"text":"Marte,","start":10.96,"end":11.52},{"text":"el","start":11.52,"end":11.76},{"text":"polvo","start":11.76,"end":12.16},{"text":"es","start":12.16,"end":12.32},{"text":"tan","start":12.32,"end":12.56},{"text":"fino","start":12.56,"end":12.96},{"text":"que","start":13.04,"end":13.28},{"text":"deja","start":13.28,"end":13.6},{"text":"pasar","start":13.6,"end":13.92},{"text":"la","start":13.92,"end":14},{"text":"luz","start":14,"end":14.32},{"text":"azul","start":14.32,"end":14.72},{"text":"mejor","start":14.72,"end":14.96},{"text":"que","start":14.96,"end":15.12},{"text":"la","start":15.12,"end":15.28},{"text":"roja,","start":15.28,"end":15.84},{"text":"y","start":15.84,"end":16},{"text":"la","start":16,"end":16.24},{"text":"concentra","start":16.24,"end":16.8},{"text":"alrededor","start":16.8,"end":17.28},{"text":"del","start":17.28,"end":17.44},{"text":"Sol.","start":17.44,"end":17.84},{"text":"El","start":18.08,"end":18.24},{"text":"rover","start":18.24,"end":18.64},{"text":"Curiosity","start":18.8,"end":19.44},{"text":"lo","start":19.44,"end":19.6},{"text":"fotografió","start":19.6,"end":20.24},{"text":"en","start":20.24,"end":20.4},{"text":"2015.","start":20.4,"end":21.52},{"text":"¿Te","start":21.52,"end":21.76},{"text":"imaginas","start":21.84,"end":22.24},{"text":"ver","start":22.32,"end":22.48},{"text":"un","start":22.48,"end":22.64},{"text":"atardecer","start":22.64,"end":23.2},{"text":"azul?","start":23.2,"end":23.76},{"text":"Te","start":23.76,"end":23.92},{"text":"leo","start":23.92,"end":24.24},{"text":"en","start":24.24,"end":24.32},{"text":"los","start":24.32,"end":24.4},{"text":"comentarios.","start":24.4,"end":24.88}];
+      const RAW_GROUPS = [[0,1],[2,4],[5,7],[8,10],[11,12],[13,15],[16,18],[19,21],[22,24],[25,27],[28,30],[31,33],[34,36],[37,39],[40,42],[43,45],[46,48],[49,51],[52,54],[55,56],[57,59],[60,61],[62,64],[65,67],[68,70],[71,72]];
+      const canvas = document.createElement("canvas"); const ctx = canvas.getContext("2d");
+      function fit(text) { let s = 68; while (s > 44) { ctx.font = "800 " + s + "px Montserrat"; if (ctx.measureText(text).width + 60 <= 640) return s; s -= 2; } return 44; }
+      const container = document.getElementById("cap-container");
+      const tl = gsap.timeline({ paused: true });
+      RAW_GROUPS.forEach(([a, b], gi) => {
+        const nextStart = gi + 1 < RAW_GROUPS.length ? WORDS[RAW_GROUPS[gi + 1][0]].start : Infinity;
+        const gStart = Math.max(0.1, WORDS[a].start - 0.05);
+        const gEnd = Math.min(WORDS[b].end + 0.4, nextStart - 0.06);
+        const words = WORDS.slice(a, b + 1);
+        const size = fit(words.map(w => w.text.toUpperCase()).join(" "));
+        const grp = document.createElement("div"); grp.className = "cap-group"; grp.id = "cap-g" + gi;
+        words.forEach((w, k) => {
+          const wi = a + k;
+          const el = document.createElement("span"); el.className = "cap-word"; el.id = "cap-w" + wi; el.style.fontSize = size + "px";
+          const bg = document.createElement("span"); bg.className = "cap-bg"; bg.id = "cap-b" + wi;
+          const tx = document.createElement("span"); tx.className = "cap-txt"; tx.textContent = w.text.toUpperCase();
+          el.appendChild(bg); el.appendChild(tx); grp.appendChild(el);
+        });
+        container.appendChild(grp);
+        tl.set(grp, { visibility: "visible" }, gStart);
+        tl.fromTo(grp, { opacity: 0, scale: 0.92, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1, duration: 0.12, ease: "power2.out" }, gStart);
+        words.forEach((w, k) => {
+          const wi = a + k;
+          const bg = document.getElementById("cap-b" + wi), el = document.getElementById("cap-w" + wi);
+          tl.to(bg, { opacity: 1, scaleX: 1, duration: Math.min(0.12, w.end - w.start), ease: "power2.out" }, w.start);
+          tl.to(el, { color: "#0B1026", webkitTextStrokeColor: "#FFD23F", duration: 0.06 }, w.start);
+          tl.to(bg, { opacity: 0, duration: 0.08, ease: "power2.in" }, Math.max(w.start + 0.13, Math.min(w.end, gEnd - 0.1)));
+          tl.to(el, { color: "#F4F1EA", webkitTextStrokeColor: "#0B1026", duration: 0.06 }, Math.max(w.start + 0.13, Math.min(w.end, gEnd - 0.1)));
+        });
+        tl.to(grp, { opacity: 0, duration: 0.08, ease: "power2.in" }, gEnd - 0.08);
+        tl.set(grp, { opacity: 0, visibility: "hidden" }, gEnd);
+      });
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

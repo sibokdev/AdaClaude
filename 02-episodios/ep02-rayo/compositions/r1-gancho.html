@@ -1,0 +1,59 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1B1F4A; font-family: "Montserrat", sans-serif; }
+    #r1-sky { position: absolute; inset: 0; background: linear-gradient(180deg, #2A2E5E 0%, #1B1F4A 55%, #12153A 100%); }
+    #r1-flash { position: absolute; inset: 0; background: #DDF9FF; opacity: 0; }
+    #r1-clouds { position: absolute; left: -100px; top: -120px; width: 1280px; height: 700px; }
+    #r1-ground { position: absolute; left: 0; top: 1480px; width: 1080px; height: 440px; }
+    #r1-bolt { position: absolute; left: 0; top: 110px; width: 1080px; height: 1920px; overflow: visible; }
+    #r1-sun { position: absolute; left: 560px; top: 860px; width: 220px; height: 220px; border-radius: 50%; background: #FFD23F; box-shadow: 0 0 0 18px rgba(255, 210, 63, .3); }
+    #r1-sunlab { position: absolute; left: 560px; top: 948px; width: 220px; text-align: center; font-weight: 900; font-size: 44px; line-height: 44px; color: #0B1026; }
+    #r1-kicker { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 800; font-size: 46px; letter-spacing: .16em; color: #F4F1EA; }
+    #r1-head { position: absolute; left: 120px; right: 192px; top: 362px; text-align: center; font-weight: 900; font-size: 100px; line-height: 1; letter-spacing: -0.02em; color: #F4F1EA; }
+    #r1-head .acc { color: #0B1026; background: #FFD23F; padding: 0 18px; border-radius: 14px; }
+  </style>
+  <div id="root" data-composition-id="r1-gancho" data-width="1080" data-height="1920">
+    <div id="r1-sky"></div>
+    <div id="r1-flash"></div>
+    <svg id="r1-clouds" viewBox="0 0 1280 700">
+      <g fill="#3A3F78">
+        <ellipse cx="200" cy="420" rx="320" ry="170"/><ellipse cx="560" cy="460" rx="300" ry="160"/>
+        <ellipse cx="900" cy="430" rx="340" ry="170"/><ellipse cx="1180" cy="460" rx="260" ry="150"/>
+      </g>
+      <g fill="#2E3266">
+        <ellipse cx="380" cy="300" rx="360" ry="180"/><ellipse cx="820" cy="280" rx="380" ry="190"/>
+      </g>
+    </svg>
+    <svg id="r1-ground" viewBox="0 0 1080 440" preserveAspectRatio="none">
+      <path d="M0 440 L0 70 L160 20 L330 90 L520 30 L700 95 L880 25 L1080 80 L1080 440 Z" fill="#0E1030"/>
+    </svg>
+    <svg id="r1-bolt" viewBox="0 0 1080 1920">
+      <g id="r1-boltg" fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M 470 560 L 410 760 L 520 800 L 430 1030 L 560 1070 L 470 1300 L 540 1330 L 500 1520" stroke="#00E5FF" stroke-width="60" opacity=".35"/>
+        <path d="M 470 560 L 410 760 L 520 800 L 430 1030 L 560 1070 L 470 1300 L 540 1330 L 500 1520" stroke="#FFFFFF" stroke-width="22"/>
+        <path d="M 430 1030 L 330 1140 L 300 1260" stroke="#FFFFFF" stroke-width="10"/>
+      </g>
+    </svg>
+    <div id="r1-sun"></div>
+    <div id="r1-sunlab">SOL</div>
+    <div id="r1-kicker">UN RAYO ES</div>
+    <div id="r1-head"><span class="acc">5 VECES</span> MÁS CALIENTE QUE EL SOL</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // strike: on at frame 0 (thumbnail), flicker, hold
+      tl.set("#r1-flash", { opacity: 0.18 }, 0);
+      tl.to("#r1-flash", { opacity: 0, duration: 0.35, ease: "power2.out" }, 0.05);
+      tl.set("#r1-boltg", { opacity: 0.25 }, 0.45);
+      tl.set("#r1-boltg", { opacity: 1 }, 0.55);
+      tl.set("#r1-flash", { opacity: 0.35 }, 0.55);
+      tl.to("#r1-flash", { opacity: 0, duration: 0.3, ease: "power2.out" }, 0.6);
+      // slow camera push on the bolt while the line is read
+      tl.fromTo("#r1-bolt", { scale: 1, transformOrigin: "50% 60%" }, { scale: 1.06, duration: 5.1, ease: "power1.inOut" }, 0);
+      // "que el Sol": the Sun arrives beside the bolt, small next to it
+      tl.fromTo(["#r1-sun", "#r1-sunlab"], { x: 420, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 4.4);
+      window.__timelines["r1-gancho"] = tl;
+    })();
+  </script>
+</template>

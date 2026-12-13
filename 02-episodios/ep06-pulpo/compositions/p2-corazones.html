@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #FFE3D6; font-family: "Montserrat", sans-serif; }
+    #p2-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .p2-tag { position: absolute; font-weight: 900; line-height: 1; padding: 10px 16px; border-radius: 12px; font-size: 40px; }
+    #p2-t1 { left: 120px; top: 310px; background: #0B1026; color: #FFD23F; }
+    #p2-t2 { left: 420px; top: 1000px; background: #FF3D6E; color: #F4F1EA; }
+    #p2-k { position: absolute; left: 120px; right: 192px; top: 310px; text-align: right; font-weight: 800; font-size: 40px; color: #0B1026; letter-spacing: .1em; }
+  </style>
+  <div id="root" data-composition-id="p2-corazones" data-width="1080" data-height="1920">
+    <svg id="p2-art" viewBox="0 0 1080 1920">
+      <ellipse cx="540" cy="700" rx="260" ry="300" fill="#FF9C80"/>
+      <ellipse cx="540" cy="700" rx="260" ry="300" fill="none" stroke="#FF7A59" stroke-width="12"/>
+      <g id="p2-gills" fill="none" stroke="#7A3B2E" stroke-width="10" stroke-linecap="round">
+        <path d="M330 520 q-30 30 0 60 q30 30 0 60 q-30 30 0 60"/>
+        <path d="M750 520 q30 30 0 60 q-30 30 0 60 q30 30 0 60"/>
+      </g>
+      <g id="p2-bh1"><path d="M400 610 c-50 -38 -38 -82 0 -56 c38 -26 50 18 0 56 z" fill="#2D6BFF"/></g>
+      <g id="p2-bh2"><path d="M680 610 c-50 -38 -38 -82 0 -56 c38 -26 50 18 0 56 z" fill="#2D6BFF"/></g>
+      <g id="p2-sh"><path d="M540 860 c-90 -68 -70 -150 0 -100 c70 -50 90 32 0 100 z" fill="#FF3D6E"/></g>
+      <g id="p2-flow" fill="none" stroke="#2D6BFF" stroke-width="8" stroke-dasharray="14 12" stroke-linecap="round">
+        <path d="M400 640 Q470 720 520 760"/><path d="M680 640 Q610 720 560 760"/>
+      </g>
+      <g id="p2-out" fill="none" stroke="#FF3D6E" stroke-width="10" stroke-linecap="round">
+        <path d="M540 870 V960"/><path d="M500 860 L420 940"/><path d="M580 860 L660 940"/>
+      </g>
+    </svg>
+    <div id="p2-t1" class="p2-tag">2 → BRANQUIAS</div>
+    <div id="p2-t2" class="p2-tag">1 → CUERPO</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p2-art", { opacity: 0, scale: 0.9, transformOrigin: "50% 37%" }, { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }, 0);
+      // "Dos corazones bombean la sangre a las branquias"
+      tl.fromTo(["#p2-bh1", "#p2-bh2"], { scale: 0, svgOrigin: "540 590" }, { scale: 1, svgOrigin: "540 590", duration: 0.3, ease: "back.out(2)" }, 0.3);
+      tl.fromTo("#p2-t1", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25 }, 0.9);
+      tl.fromTo("#p2-gills", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.1);
+      tl.fromTo("#p2-flow", { strokeDashoffset: 0 }, { strokeDashoffset: -130, duration: 3.5, ease: "none" }, 2.1);
+      // "el tercero la reparte por todo el cuerpo"
+      tl.fromTo("#p2-sh", { scale: 0, svgOrigin: "540 810" }, { scale: 1, svgOrigin: "540 810", duration: 0.35, ease: "back.out(2)" }, 3.0);
+      tl.fromTo("#p2-t2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25 }, 3.1);
+      tl.fromTo("#p2-out", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 3.7);
+      tl.to("#p2-sh", { scale: 1.1, svgOrigin: "540 810", duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: 5 }, 3.6);
+      window.__timelines["p2-corazones"] = tl;
+    })();
+  </script>
+</template>

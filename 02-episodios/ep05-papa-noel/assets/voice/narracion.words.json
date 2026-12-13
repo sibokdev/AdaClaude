@@ -1,0 +1,457 @@
+[
+ {
+  "text": "¿Qué",
+  "start": 0,
+  "end": 0.32
+ },
+ {
+  "text": "tan",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "text": "rápido",
+  "start": 0.48,
+  "end": 0.8
+ },
+ {
+  "text": "tendría",
+  "start": 0.8,
+  "end": 1.2
+ },
+ {
+  "text": "que",
+  "start": 1.2,
+  "end": 1.36
+ },
+ {
+  "text": "ir",
+  "start": 1.36,
+  "end": 1.52
+ },
+ {
+  "text": "Papá",
+  "start": 1.52,
+  "end": 1.92
+ },
+ {
+  "text": "Noel",
+  "start": 1.92,
+  "end": 2.32
+ },
+ {
+  "text": "en",
+  "start": 2.32,
+  "end": 2.48
+ },
+ {
+  "text": "Nochebuena?",
+  "start": 2.48,
+  "end": 3.6
+ },
+ {
+  "text": "Supongamos",
+  "start": 3.6,
+  "end": 4.32
+ },
+ {
+  "text": "que",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "text": "visita",
+  "start": 4.48,
+  "end": 4.96
+ },
+ {
+  "text": "mil",
+  "start": 4.96,
+  "end": 5.2
+ },
+ {
+  "text": "millones",
+  "start": 5.44,
+  "end": 5.84
+ },
+ {
+  "text": "de",
+  "start": 5.84,
+  "end": 6.08
+ },
+ {
+  "text": "casas.",
+  "start": 6.08,
+  "end": 6.88
+ },
+ {
+  "text": "Gracias",
+  "start": 6.88,
+  "end": 7.28
+ },
+ {
+  "text": "a",
+  "start": 7.28,
+  "end": 7.44
+ },
+ {
+  "text": "los",
+  "start": 7.44,
+  "end": 7.6
+ },
+ {
+  "text": "husos",
+  "start": 7.6,
+  "end": 8
+ },
+ {
+  "text": "horarios,",
+  "start": 8,
+  "end": 8.64
+ },
+ {
+  "text": "tiene",
+  "start": 8.64,
+  "end": 8.96
+ },
+ {
+  "text": "unas",
+  "start": 8.96,
+  "end": 9.2
+ },
+ {
+  "text": "32",
+  "start": 9.2,
+  "end": 9.76
+ },
+ {
+  "text": "horas",
+  "start": 9.76,
+  "end": 10.08
+ },
+ {
+  "text": "de",
+  "start": 10.08,
+  "end": 10.24
+ },
+ {
+  "text": "noche.",
+  "start": 10.24,
+  "end": 10.8
+ },
+ {
+  "text": "Eso",
+  "start": 10.8,
+  "end": 11.12
+ },
+ {
+  "text": "son",
+  "start": 11.12,
+  "end": 11.36
+ },
+ {
+  "text": "casi",
+  "start": 11.36,
+  "end": 11.68
+ },
+ {
+  "text": "9.000",
+  "start": 11.68,
+  "end": 12.24
+ },
+ {
+  "text": "casas",
+  "start": 12.4,
+  "end": 12.8
+ },
+ {
+  "text": "por",
+  "start": 12.8,
+  "end": 13.04
+ },
+ {
+  "text": "segundo.",
+  "start": 13.04,
+  "end": 13.84
+ },
+ {
+  "text": "Si",
+  "start": 13.84,
+  "end": 14.16
+ },
+ {
+  "text": "entre",
+  "start": 14.16,
+  "end": 14.4
+ },
+ {
+  "text": "casa",
+  "start": 14.4,
+  "end": 14.72
+ },
+ {
+  "text": "y",
+  "start": 14.72,
+  "end": 14.88
+ },
+ {
+  "text": "casa",
+  "start": 14.88,
+  "end": 15.12
+ },
+ {
+  "text": "hubiera",
+  "start": 15.12,
+  "end": 15.6
+ },
+ {
+  "text": "solo",
+  "start": 15.6,
+  "end": 15.76
+ },
+ {
+  "text": "un",
+  "start": 15.92,
+  "end": 16.08
+ },
+ {
+  "text": "kilómetro,",
+  "start": 16.08,
+  "end": 16.88
+ },
+ {
+  "text": "viajaría",
+  "start": 16.88,
+  "end": 17.6
+ },
+ {
+  "text": "casi",
+  "start": 17.6,
+  "end": 18
+ },
+ {
+  "text": "9.000",
+  "start": 18,
+  "end": 18.64
+ },
+ {
+  "text": "kilómetros",
+  "start": 18.72,
+  "end": 19.44
+ },
+ {
+  "text": "por",
+  "start": 19.44,
+  "end": 19.68
+ },
+ {
+  "text": "segundo.",
+  "start": 19.68,
+  "end": 20.56
+ },
+ {
+  "text": "Unas",
+  "start": 20.56,
+  "end": 21.04
+ },
+ {
+  "text": "25.000",
+  "start": 21.04,
+  "end": 22
+ },
+ {
+  "text": "veces",
+  "start": 22.16,
+  "end": 22.48
+ },
+ {
+  "text": "la",
+  "start": 22.48,
+  "end": 22.64
+ },
+ {
+  "text": "velocidad",
+  "start": 22.64,
+  "end": 23.12
+ },
+ {
+  "text": "del",
+  "start": 23.12,
+  "end": 23.28
+ },
+ {
+  "text": "sonido.",
+  "start": 23.28,
+  "end": 24.16
+ },
+ {
+  "text": "A",
+  "start": 24.16,
+  "end": 24.4
+ },
+ {
+  "text": "esa",
+  "start": 24.4,
+  "end": 24.64
+ },
+ {
+  "text": "velocidad,",
+  "start": 24.64,
+  "end": 25.2
+ },
+ {
+  "text": "el",
+  "start": 25.2,
+  "end": 25.44
+ },
+ {
+  "text": "roce",
+  "start": 25.44,
+  "end": 25.76
+ },
+ {
+  "text": "con",
+  "start": 25.84,
+  "end": 26
+ },
+ {
+  "text": "el",
+  "start": 26,
+  "end": 26.16
+ },
+ {
+  "text": "aire",
+  "start": 26.16,
+  "end": 26.48
+ },
+ {
+  "text": "convertiría",
+  "start": 26.48,
+  "end": 27.04
+ },
+ {
+  "text": "el",
+  "start": 27.04,
+  "end": 27.12
+ },
+ {
+  "text": "trineo",
+  "start": 27.12,
+  "end": 27.6
+ },
+ {
+  "text": "en",
+  "start": 27.6,
+  "end": 27.68
+ },
+ {
+  "text": "una",
+  "start": 27.68,
+  "end": 27.92
+ },
+ {
+  "text": "bola",
+  "start": 27.92,
+  "end": 28.24
+ },
+ {
+  "text": "de",
+  "start": 28.24,
+  "end": 28.4
+ },
+ {
+  "text": "fuego.",
+  "start": 28.4,
+  "end": 29.2
+ },
+ {
+  "text": "Así",
+  "start": 29.2,
+  "end": 29.52
+ },
+ {
+  "text": "que,",
+  "start": 29.52,
+  "end": 30
+ },
+ {
+  "text": "sí,",
+  "start": 30,
+  "end": 30.56
+ },
+ {
+  "text": "Papá",
+  "start": 30.56,
+  "end": 31.04
+ },
+ {
+  "text": "Noel",
+  "start": 31.04,
+  "end": 31.6
+ },
+ {
+  "text": "necesita",
+  "start": 31.6,
+  "end": 32.08
+ },
+ {
+  "text": "magia.",
+  "start": 32.08,
+  "end": 32.8
+ },
+ {
+  "text": "¿Tú",
+  "start": 32.8,
+  "end": 33.04
+ },
+ {
+  "text": "le",
+  "start": 33.12,
+  "end": 33.28
+ },
+ {
+  "text": "dejas",
+  "start": 33.28,
+  "end": 33.68
+ },
+ {
+  "text": "galletas",
+  "start": 33.68,
+  "end": 34.24
+ },
+ {
+  "text": "o",
+  "start": 34.24,
+  "end": 34.48
+ },
+ {
+  "text": "leche?",
+  "start": 34.48,
+  "end": 35.12
+ },
+ {
+  "text": "Te",
+  "start": 35.12,
+  "end": 35.36
+ },
+ {
+  "text": "leo",
+  "start": 35.36,
+  "end": 35.6
+ },
+ {
+  "text": "en",
+  "start": 35.68,
+  "end": 35.76
+ },
+ {
+  "text": "los",
+  "start": 35.76,
+  "end": 35.84
+ },
+ {
+  "text": "comentarios.",
+  "start": 35.84,
+  "end": 36.24
+ }
+]

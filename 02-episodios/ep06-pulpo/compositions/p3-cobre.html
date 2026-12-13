@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0B1026; font-family: "Montserrat", sans-serif; }
+    #p3-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p3-title { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 900; font-size: 84px; line-height: 1; color: #F4F1EA; }
+    #p3-title span { color: #4D8BFF; }
+    .p3-col { position: absolute; top: 420px; width: 300px; text-align: center; font-weight: 900; color: #F4F1EA; font-size: 44px; }
+    #p3-c1 { left: 160px; } #p3-c2 { left: 580px; }
+    .p3-el { position: absolute; top: 640px; width: 300px; text-align: center; font-weight: 900; line-height: 1; }
+    .p3-el b { display: block; font-size: 96px; }
+    .p3-el small { display: block; font-size: 38px; margin-top: 6px; }
+    #p3-e1 { left: 160px; color: #F4F1EA; } #p3-e2 { left: 580px; color: #F4F1EA; }
+    #p3-o2 { position: absolute; left: 120px; right: 300px; top: 985px; text-align: center; font-weight: 900; font-size: 34px; white-space: nowrap; color: #0B1026; }
+    #p3-o2 span { background: #00E5FF; padding: 4px 16px; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="p3-cobre" data-width="1080" data-height="1920">
+    <svg id="p3-art" viewBox="0 0 1080 1920">
+      <g id="p3-v1"><rect x="200" y="490" width="220" height="380" rx="40" fill="#2D6BFF"/><rect x="200" y="490" width="220" height="380" rx="40" fill="none" stroke="#F4F1EA" stroke-width="8"/><rect x="230" y="520" width="30" height="200" rx="15" fill="#F4F1EA" opacity=".25"/></g>
+      <g id="p3-v2"><rect x="620" y="490" width="220" height="380" rx="40" fill="#D7263D"/><rect x="620" y="490" width="220" height="380" rx="40" fill="none" stroke="#F4F1EA" stroke-width="8"/><rect x="650" y="520" width="30" height="200" rx="15" fill="#F4F1EA" opacity=".25"/></g>
+      <g id="p3-bub" fill="none" stroke="#00E5FF" stroke-width="6">
+        <circle cx="270" cy="930" r="18"/><circle cx="350" cy="960" r="12"/><circle cx="690" cy="940" r="16"/><circle cx="770" cy="965" r="11"/>
+      </g>
+    </svg>
+    <div id="p3-title">SANGRE <span>AZUL</span></div>
+    <div id="p3-c1" class="p3-col">PULPO</div>
+    <div id="p3-c2" class="p3-col">TÚ</div>
+    <div id="p3-e1" class="p3-el"><b>Cu</b><small>COBRE</small></div>
+    <div id="p3-e2" class="p3-el"><b>Fe</b><small>HIERRO</small></div>
+    <div id="p3-o2"><span>PARA LLEVAR EL OXÍGENO</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p3-title", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.1);
+      // "usa cobre"
+      tl.fromTo(["#p3-v1", "#p3-c1"], { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 1.0);
+      tl.fromTo("#p3-e1", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 2.0);
+      // "en lugar de hierro"
+      tl.fromTo(["#p3-v2", "#p3-c2"], { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 2.8);
+      tl.fromTo("#p3-e2", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, 3.2);
+      // "para transportar el oxígeno"
+      tl.fromTo("#p3-bub", { opacity: 0, y: 40 }, { opacity: 1, y: -40, duration: 1.2, ease: "power1.out" }, 3.9);
+      tl.fromTo("#p3-o2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25 }, 4.0);
+      window.__timelines["p3-cobre"] = tl;
+    })();
+  </script>
+</template>

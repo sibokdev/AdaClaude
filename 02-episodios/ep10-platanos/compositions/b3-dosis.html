@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0B1026; font-family: "Montserrat", sans-serif; }
+    .b3-t { position: absolute; left: 120px; right: 192px; top: 305px; text-align: center; font-weight: 900; line-height: 1.05; color: #F4F1EA; }
+    #b3-t1 { font-size: 84px; color: #3DDC84; }
+    #b3-t2 { font-size: 64px; } #b3-t2 span { background: #FFD23F; color: #0B1026; padding: 0 14px; border-radius: 12px; }
+    .b3-row { position: absolute; left: 120px; width: 768px; }
+    .b3-lab { font-weight: 900; font-size: 40px; color: #F4F1EA; margin-bottom: 12px; }
+    .b3-lab small { color: #9AA3C7; font-size: 34px; }
+    .b3-bar { height: 80px; border-radius: 12px; transform-origin: 0% 50%; }
+    #b3-r1 { top: 560px; } #b3-r1 .b3-bar { width: 14px; background: #FFD23F; }
+    #b3-r2 { top: 760px; } #b3-r2 .b3-bar { width: 768px; background: #00E5FF; }
+  </style>
+  <div id="root" data-composition-id="b3-dosis" data-width="1080" data-height="1920">
+    <div id="b3-t1" class="b3-t">TRANQUILO</div>
+    <div id="b3-t2" class="b3-t"><span>CIENTOS DE VECES</span><br>MENOS</div>
+    <div id="b3-r1" class="b3-row"><div class="b3-lab">1 PLÁTANO <small>≈ 0,1 µSv</small></div><div class="b3-bar"></div></div>
+    <div id="b3-r2" class="b3-row"><div class="b3-lab">1 VUELO LARGO <small>≈ 40 µSv</small></div><div class="b3-bar"></div></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // "tranquilo"
+      tl.fromTo("#b3-t1", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 0.45);
+      // "un plátano te da una dosis diminuta"
+      tl.fromTo("#b3-r1", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, 1.75);
+      tl.fromTo("#b3-r1 .b3-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.3 }, 2.9);
+      // "cientos de veces menor"
+      tl.to("#b3-t1", { opacity: 0, duration: 0.12 }, 4.15);
+      tl.fromTo("#b3-t2", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)" }, 4.25);
+      // "que un vuelo en avión"
+      tl.fromTo("#b3-r2", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, 5.65);
+      tl.fromTo("#b3-r2 .b3-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power3.out" }, 5.75);
+      window.__timelines["b3-dosis"] = tl;
+    })();
+  </script>
+</template>

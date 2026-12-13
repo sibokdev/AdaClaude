@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #3A120E; font-family: "Montserrat", sans-serif; }
+    #a2-art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #a2-k { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; font-weight: 900; font-size: 60px; color: #FF8A5B; }
+    #a2-big { position: absolute; left: 120px; right: 192px; top: 380px; text-align: center; font-weight: 900; line-height: 1; color: #F4F1EA; }
+    #a2-big b { display: block; font-size: 140px; color: #FFD23F; }
+    #a2-big small { display: block; font-size: 38px; margin-top: 8px; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="a2-marte" data-width="1080" data-height="1920">
+    <svg id="a2-art" viewBox="0 0 1080 1920">
+      <circle id="a2-mars" cx="540" cy="920" r="150" fill="#D9542B"/>
+      <circle cx="485" cy="880" r="28" fill="#B8401E"/><circle cx="600" cy="970" r="20" fill="#B8401E"/><circle cx="590" cy="850" r="13" fill="#B8401E"/>
+      <g id="a2-cups">
+        <g id="a2-c1"><path d="M300 640 L340 640 L332 700 Q320 712 308 700 Z" fill="#FFD23F" opacity=".85"/><path d="M320 708 V760 M300 762 H340" stroke="#F4F1EA" stroke-width="6" stroke-linecap="round"/></g>
+        <g id="a2-c2"><path d="M740 640 L780 640 L772 700 Q760 712 748 700 Z" fill="#FFD23F" opacity=".85"/><path d="M760 708 V760 M740 762 H780" stroke="#F4F1EA" stroke-width="6" stroke-linecap="round"/></g>
+      </g>
+    </svg>
+    <div id="a2-k">EN MARTE</div>
+    <div id="a2-big"><b>687</b><small>DÍAS PARA VOLVER A BRINDAR</small></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#a2-mars", { scale: 0.85, svgOrigin: "540 920" }, { scale: 1, svgOrigin: "540 920", duration: 4.9, ease: "none" }, 0);
+      tl.fromTo("#a2-k", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 0.1);
+      // "seiscientos ochenta y siete días"
+      tl.fromTo("#a2-big", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 2.1);
+      // "para volver a brindar"
+      tl.fromTo("#a2-c1", { x: -120, rotation: 0, svgOrigin: "320 700" }, { x: 190, rotation: 18, svgOrigin: "320 700", duration: 0.5, ease: "power3.in" }, 3.8);
+      tl.fromTo("#a2-c2", { x: 120, rotation: 0, svgOrigin: "760 700" }, { x: -190, rotation: -18, svgOrigin: "760 700", duration: 0.5, ease: "power3.in" }, 3.8);
+      window.__timelines["a2-marte"] = tl;
+    })();
+  </script>
+</template>

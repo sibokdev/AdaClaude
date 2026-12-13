@@ -1,0 +1,5 @@
+{
+  "lang": "es",
+  "lines": [ { "id": "narracion", "audio": "assets/voice/narracion.wav" } ],
+  "bgm": { "mode": "retrieve", "query": "curious wonder ambient synth, gentle pulse building, bright, space documentary, 100 bpm" }
+}
