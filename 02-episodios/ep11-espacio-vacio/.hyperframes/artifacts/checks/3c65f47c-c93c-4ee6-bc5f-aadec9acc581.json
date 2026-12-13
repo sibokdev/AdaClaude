@@ -37,74 +37,9 @@
   "layout": {
     "ok": true,
     "errorCount": 0,
-    "warningCount": 2,
+    "warningCount": 0,
     "infoCount": 2,
     "findings": [
-      {
-        "selector": "#v2-n",
-        "dataAttributes": {},
-        "sourceFile": "compositions/v2-atomo.html",
-        "bbox": {
-          "x": 574,
-          "y": 828,
-          "width": 391.72,
-          "height": 47
-        },
-        "time": 5.8,
-        "rect": {
-          "left": 574,
-          "top": 828,
-          "right": 965.72,
-          "bottom": 875,
-          "width": 391.72,
-          "height": 47
-        },
-        "code": "outside_safe_zone",
-        "severity": "warning",
-        "text": "NÚCLEO DIMINUTO",
-        "message": "<div> \"NÚCLEO DIMINUTO\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
-        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 5.8,
-        "lastSeen": 9.667,
-        "occurrences": 2,
-        "heldMs": 0,
-        "times": [
-          5.8,
-          9.667
-        ]
-      },
-      {
-        "selector": "#v4-n",
-        "dataAttributes": {},
-        "sourceFile": "compositions/v4-terron.html",
-        "bbox": {
-          "x": 120,
-          "y": 305,
-          "width": 815.41,
-          "height": 112
-        },
-        "time": 21.267,
-        "rect": {
-          "left": 120,
-          "top": 305,
-          "right": 935.41,
-          "bottom": 417,
-          "width": 815.41,
-          "height": 112
-        },
-        "code": "outside_safe_zone",
-        "severity": "warning",
-        "text": "8.000 MILLONES",
-        "message": "<div> \"8.000 MILLONES\" is outside the safe area: YouTube Shorts (right edge).",
-        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 21.267,
-        "lastSeen": 21.267,
-        "occurrences": 1,
-        "heldMs": 0,
-        "times": [
-          21.267
-        ]
-      },
       {
         "code": "container_overflow",
         "severity": "info",
@@ -207,7 +142,7 @@
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
     "tolerance": 2,
-    "totalIssueCount": 4,
+    "totalIssueCount": 2,
     "truncated": false,
     "faceCheck": {
       "ran": true,

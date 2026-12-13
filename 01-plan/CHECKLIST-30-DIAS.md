@@ -54,37 +54,37 @@ Marca cada paso cambiando `[ ]` por `[x]`.
 ## Semana 2 — Medir y empezar a probar
 
 ### ep04 · mar 22 dic · Los tiburones son más antiguos que los árboles
-- [ ] Dato verificado
-- [ ] Guion
-- [ ] Voz
-- [ ] Animación
-- [ ] Revisión
-- [ ] MP4
-- [ ] Texto y hashtags
+- [x] Dato verificado
+- [x] Guion
+- [x] Voz
+- [x] Animación
+- [x] Revisión
+- [x] MP4
+- [x] Texto y hashtags
 - [ ] Publicado en TikTok
 - [ ] Publicado en Facebook
 - [ ] Métricas a 48 h
 
 ### ep05 · jue 24 dic · ¿Cuánto tardaría Papá Noel en repartir todos los regalos? — prueba A/B del gancho
-- [ ] Dato verificado
-- [ ] Guion
-- [ ] Voz
-- [ ] Animación
-- [ ] Revisión
-- [ ] MP4
-- [ ] Texto y hashtags
+- [x] Dato verificado
+- [x] Guion
+- [x] Voz
+- [x] Animación
+- [x] Revisión
+- [x] MP4
+- [x] Texto y hashtags
 - [ ] Publicado en TikTok
 - [ ] Publicado en Facebook
 - [ ] Métricas a 48 h
 
 ### ep06 · sáb 26 dic · El pulpo tiene tres corazones y sangre azul
-- [ ] Dato verificado
-- [ ] Guion
-- [ ] Voz
-- [ ] Animación
-- [ ] Revisión
-- [ ] MP4
-- [ ] Texto y hashtags
+- [x] Dato verificado
+- [x] Guion
+- [x] Voz
+- [x] Animación
+- [x] Revisión
+- [x] MP4
+- [x] Texto y hashtags
 - [ ] Publicado en TikTok
 - [ ] Publicado en Facebook
 - [ ] Métricas a 48 h
@@ -98,37 +98,37 @@ Marca cada paso cambiando `[ ]` por `[x]`.
 ## Semana 3 — Probar una cosa a la vez
 
 ### ep07 · mar 29 dic · Una cucharadita de estrella de neutrones pesaría miles de millones de toneladas
-- [ ] Dato verificado
-- [ ] Guion
-- [ ] Voz
-- [ ] Animación
-- [ ] Revisión
-- [ ] MP4
-- [ ] Texto y hashtags
+- [x] Dato verificado
+- [x] Guion
+- [x] Voz
+- [x] Animación
+- [x] Revisión
+- [x] MP4
+- [x] Texto y hashtags
 - [ ] Publicado en TikTok
 - [ ] Publicado en Facebook
 - [ ] Métricas a 48 h
 
 ### ep08 · jue 31 dic · Tu Año Nuevo en otros planetas (continuación de Venus)
-- [ ] Dato verificado
-- [ ] Guion
-- [ ] Voz
-- [ ] Animación
-- [ ] Revisión
-- [ ] MP4
-- [ ] Texto y hashtags
+- [x] Dato verificado
+- [x] Guion
+- [x] Voz
+- [x] Animación
+- [x] Revisión
+- [x] MP4
+- [x] Texto y hashtags
 - [ ] Publicado en TikTok
 - [ ] Publicado en Facebook
 - [ ] Métricas a 48 h
 
 ### ep09 · sáb 2 ene · En Marte los atardeceres son azules
-- [ ] Dato verificado
-- [ ] Guion
-- [ ] Voz
-- [ ] Animación
-- [ ] Revisión
-- [ ] MP4
-- [ ] Texto y hashtags
+- [x] Dato verificado
+- [x] Guion
+- [x] Voz
+- [x] Animación
+- [x] Revisión
+- [x] MP4
+- [x] Texto y hashtags
 - [ ] Publicado en TikTok
 - [ ] Publicado en Facebook
 - [ ] Métricas a 48 h
@@ -143,25 +143,25 @@ Marca cada paso cambiando `[ ]` por `[x]`.
 ## Semana 4 — Duplicar lo que gana
 
 ### ep10 · mar 5 ene · Los plátanos son (un poquito) radiactivos — formato "¿Mito o realidad?"
-- [ ] Dato verificado
-- [ ] Guion
-- [ ] Voz
-- [ ] Animación
-- [ ] Revisión
-- [ ] MP4
-- [ ] Texto y hashtags
+- [x] Dato verificado
+- [x] Guion
+- [x] Voz
+- [x] Animación
+- [x] Revisión
+- [x] MP4
+- [x] Texto y hashtags
 - [ ] Publicado en TikTok
 - [ ] Publicado en Facebook
 - [ ] Métricas a 48 h
 
 ### ep11 · jue 7 ene · Tu cuerpo es casi todo espacio vacío
-- [ ] Dato verificado
-- [ ] Guion
-- [ ] Voz
-- [ ] Animación
-- [ ] Revisión
-- [ ] MP4
-- [ ] Texto y hashtags
+- [x] Dato verificado
+- [x] Guion
+- [x] Voz
+- [x] Animación
+- [x] Revisión
+- [x] MP4
+- [x] Texto y hashtags
 - [ ] Publicado en TikTok
 - [ ] Publicado en Facebook
 - [ ] Métricas a 48 h
